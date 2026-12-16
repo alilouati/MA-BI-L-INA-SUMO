@@ -107,21 +107,21 @@ def _replay(args):
     lib = library()
     res = []
     for rec in recs:
-        row = {}
+        row, arr = {}, {}
         for J in env.agents:
-            costs = []
+            costs, arrs = [], []
             for s in range(len(lib)):
                 restore(env, rec)
                 ctrls = {K: default_ctrl(a) for K, a in env.agents.items()}
                 ctrls[J] = Guarded(StrategyCtrl(library()[s]), neighbour_mask(env.agents[J]))
                 for K, c in ctrls.items(): c.reset(env.agents[K])
                 hook = CostHook(env.agents[J], env)
-                end = env.t + H
+                end, a0 = env.t + H, env.arrived
                 while env.t < end:
                     env.step(ctrls, hook)
-                costs.append(hook.cost / H)
-            row[J] = costs
-        res.append({"scenario": name, "t": rec["t"], "cost": row})
+                costs.append(hook.cost / H); arrs.append(env.arrived - a0)
+            row[J], arr[J] = costs, arrs
+        res.append({"scenario": name, "t": rec["t"], "cost": row, "arrived": arr})
     env.close()
     tmp = Path(str(out) + ".tmp"); tmp.write_text(json.dumps(res)); tmp.rename(out)
 
@@ -169,7 +169,11 @@ def finalise(H=900, N=16):
     pools, tables = {}, {}
     for J in agents:
         X = [r["agents"][J] for r in recs]
-        cost = np.array([key[(r["scenario"], r["t"])]["cost"][J] for r in recs])
+        # replay outcome = vehicles that left the NETWORK within H (the TRC 2017 KPI); the neighbourhood
+        # queue-seconds only break ties. Under oversaturation the queue cost of a 900-s window misses the
+        # long-run effect of starving an approach, throughput does not (checked against closed-loop runs).
+        q = np.array([key[(r["scenario"], r["t"])]["cost"][J] for r in recs])
+        cost = -np.array([key[(r["scenario"], r["t"])]["arrived"][J] for r in recs], float) + 1e-4 * q
         idx, D = condense(X, N)
         best = cost.argmin(1)
         abs_ = [{**X[i], "strategy": int(best[i]), "strategy_name": LIB_NAMES[best[i]],
@@ -183,7 +187,7 @@ def finalise(H=900, N=16):
         share = np.bincount(best, minlength=len(LIB_NAMES))
         print(J, "states", len(X), "theta2", round(theta2, 1), "best-strategy share",
               {LIB_NAMES[i]: int(c) for i, c in enumerate(share) if c}, "| pool:", [a["strategy_name"] for a in abs_])
-        print("   mean cost per strategy", dict(zip(LIB_NAMES, cost.mean(0).round(1))))
+        print("   mean vehicles out per strategy", dict(zip(LIB_NAMES, (-cost).mean(0).round(1))))
     (OUT / "pools.json").write_text(json.dumps(pools, indent=1))
     (OUT / "tables.json").write_text(json.dumps(tables))
 

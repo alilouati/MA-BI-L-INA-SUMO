@@ -4,7 +4,7 @@ cd "$(dirname "$0")/.."
 R=results/paperB
 L=$R/queue.log
 log(){ echo "$(date -u +%FT%TZ) $*" >> $L; }
-until grep -q POOL_DONE $R/pool_replay.log 2>/dev/null; do bash experiments/paperB_pool_queue.sh; sleep 5; done
+until grep -q POOL2_DONE $R/pool_replay.log 2>/dev/null; do bash experiments/paperB_pool_queue.sh; sleep 5; done
 [ -f $R/rl_stats.json ] || { log rlstats; python manet/rlstats.py >> $L 2>&1; }
 run_design(){ # algo-name comm seed
   f=$R/design_$1_s$3.json
