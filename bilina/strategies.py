@@ -63,7 +63,7 @@ class GapActuated(Strategy):
         a = APPROACHES[k]
         for l in (0, 1):
             lane = f"{a}_in_{l}"
-            L = traci.lane.getLength(lane)
+            L = env.lane_length(lane) if hasattr(env, "lane_length") else traci.lane.getLength(lane)
             for v in env.lane_vehicles(lane):
                 if traci.vehicle.getSpeed(v) > 2.0 and L - traci.vehicle.getLanePosition(v) < self.det:
                     return True
