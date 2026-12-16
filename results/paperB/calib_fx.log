@@ -1,0 +1,12 @@
+{"scenario": "S1", "controller": "FX240", "scale": 0.6, "generated": 34671, "finished": 27268, "avg_delay": 464.77988886903705, "delay_per_generated_veh": 2235.3259885783505, "teleports": 2, "wall_s": 42.6}
+{"scenario": "S1", "controller": "FX120", "scale": 0.6, "generated": 34671, "finished": 23206, "avg_delay": 574.7493307152407, "delay_per_generated_veh": 3375.170030861527, "teleports": 6, "wall_s": 48.2}
+{"scenario": "S1", "controller": "FX120", "scale": 0.8, "generated": 46093, "finished": 22024, "avg_delay": 824.4558873913044, "delay_per_generated_veh": 5485.948216648949, "teleports": 45, "wall_s": 75.6}
+{"scenario": "S1", "controller": "FX240", "scale": 0.8, "generated": 46093, "finished": 25745, "avg_delay": 647.5017218270311, "delay_per_generated_veh": 4610.535389972447, "teleports": 29, "wall_s": 68.2}
+{"scenario": "S2", "controller": "FX120", "scale": 0.6, "generated": 51723, "finished": 21899, "avg_delay": 879.7491071506383, "delay_per_generated_veh": 6131.445067764825, "teleports": 35, "wall_s": 89.1}
+{"scenario": "S2", "controller": "FX240", "scale": 0.6, "generated": 51723, "finished": 24868, "avg_delay": 763.0499733642155, "delay_per_generated_veh": 5540.273718461805, "teleports": 50, "wall_s": 83.9}
+{"scenario": "S2", "controller": "FX120", "scale": 0.8, "generated": 69154, "finished": 21837, "avg_delay": 903.2766098211553, "delay_per_generated_veh": 7291.724696185325, "teleports": 59, "wall_s": 121.1}
+{"scenario": "S2", "controller": "FX240", "scale": 0.8, "generated": 69154, "finished": 24988, "avg_delay": 785.7576201987645, "delay_per_generated_veh": 6814.465456661944, "teleports": 53, "wall_s": 112.7}
+{"scenario": "S3", "controller": "FX120", "scale": 0.6, "generated": 51723, "finished": 16429, "avg_delay": 1132.0410487512147, "delay_per_generated_veh": 7629.361081337123, "teleports": 240, "wall_s": 92.3}
+{"scenario": "S3", "controller": "FX240", "scale": 0.6, "generated": 51723, "finished": 18658, "avg_delay": 987.4715358500127, "delay_per_generated_veh": 7248.640445063125, "teleports": 247, "wall_s": 96.1}
+{"scenario": "S3", "controller": "FX240", "scale": 0.8, "generated": 69154, "finished": 18691, "avg_delay": 1012.2133302947433, "delay_per_generated_veh": 8134.109339589901, "teleports": 249, "wall_s": 176.0}
+{"scenario": "S3", "controller": "FX120", "scale": 0.8, "generated": 69154, "finished": 16438, "avg_delay": 1161.6329531393217, "delay_per_generated_veh": 8409.723409781069, "teleports": 237, "wall_s": 188.0}

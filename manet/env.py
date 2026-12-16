@@ -138,12 +138,12 @@ class Agent:
 
 class MultiEnv:
     def __init__(self, scenario: MAScenario, seed=0, workdir=None, gui=False, queue_sample=10,
-                 native_program=None, extra_args=(), teleport=600):
+                 native_program=None, extra_args=(), teleport=600, end=None):
         self.sc, self.seed, self.gui = scenario, seed, gui
         self.work = Path(workdir or tempfile.mkdtemp(prefix="ma_"))
         self.work.mkdir(parents=True, exist_ok=True)
         self.queue_sample, self.native_program = queue_sample, native_program
-        self.extra_args, self.teleport = list(extra_args), teleport
+        self.extra_args, self.teleport, self.end = list(extra_args), teleport, end
         self.T = topo(scenario.net)
         self.net = NETDIR / f"{scenario.net}.net.xml"
 
@@ -157,7 +157,7 @@ class MultiEnv:
                 "--seed", str(self.seed), "--no-step-log", "true", "--no-warnings", "true",
                 "--time-to-teleport", str(self.teleport), "--tripinfo-output", str(self.tripinfo),
                 "--tripinfo-output.write-unfinished", "true", "--tripinfo-output.write-undeparted", "true",
-                "--duration-log.disable", "true", "--end", str(self.sc.duration)]
+                "--duration-log.disable", "true", "--end", str(self.end or self.sc.duration)]
         if self.native_program:
             args += ["-a", str(self.native_program)]
         traci.start(args + self.extra_args)
