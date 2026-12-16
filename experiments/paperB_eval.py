@@ -117,13 +117,14 @@ def main():
     jobs.sort(key=lambda j: order.get(j[1], 9))
     print(len(jobs), "runs to do", flush=True)
     new = not CSV.exists()
-    with Pool(a.procs, maxtasksperchild=20) as p, open(CSV, "a", newline="") as f:
-        w = csv.DictWriter(f, FIELDS)
-        if new: w.writeheader()
+    if new:
+        with open(CSV, "w", newline="") as f: csv.DictWriter(f, FIELDS).writeheader()
+    with Pool(a.procs, maxtasksperchild=20) as p:
         for r in p.imap_unordered(job, jobs):
             if "error" in r:
                 print("ERROR", r, flush=True); continue
-            w.writerow(r); f.flush()
+            # open and close per row: the project mount keeps a file only once it is closed (container restarts)
+            with open(CSV, "a", newline="") as f: csv.DictWriter(f, FIELDS).writerow(r)
             print(r["controller"], r["scenario"], r["seed"], round(r["delay_per_generated_veh"], 1), flush=True)
 
 

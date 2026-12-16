@@ -22,16 +22,22 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("kind"); ap.add_argument("--episodes", type=int, default=120)
     ap.add_argument("--seed", type=int, default=0); ap.add_argument("--val-every", type=int, default=10)
+    ap.add_argument("--ckpt-every", type=int, default=5)
     a = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     path = OUT / f"{a.kind}_seed{a.seed}.pt"
     logp = OUT / f"{a.kind}_seed{a.seed}_trainlog.json"
     if logp.exists() and json.loads(logp.read_text()).get("done"):
         print("already trained"); return
-    core = make(a.kind, a.seed)
+    ckpt = OUT / f"{a.kind}_seed{a.seed}_ckpt.pt"
     names = ["L2", "L3", "L4"]
-    log, best = [], float("inf")
-    for ep in range(a.episodes):
+    if ckpt.exists():   # resume after a container restart (whole learner incl. optimiser and replay buffer)
+        d = torch.load(ckpt, weights_only=False)
+        core, log, best, start = d["core"], d["log"], d["best"], d["ep"] + 1
+        print(f"resumed at episode {start}", flush=True)
+    else:
+        core, log, best, start = make(a.kind, a.seed), [], float("inf"), 0
+    for ep in range(start, a.episodes):
         if hasattr(core, "eps"): core.eps = max(0.05, 1.0 - ep / (0.5 * a.episodes))
         core.training = True
         t0 = time.time()
@@ -44,6 +50,9 @@ def main():
             if v < best:
                 best = v; core.save(path); row["saved"] = True
         log.append(row); print(json.dumps(row), flush=True)
+        if (ep + 1) % a.ckpt_every == 0:
+            tmp = ckpt.with_suffix(".tmp")
+            torch.save({"core": core, "log": log, "best": best, "ep": ep}, tmp); tmp.replace(ckpt)
     if best == float("inf"): core.save(path)
     logp.write_text(json.dumps({"done": True, "best_val": best, "log": log}, indent=1))
 
