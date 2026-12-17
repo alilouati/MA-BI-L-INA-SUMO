@@ -23,13 +23,14 @@ def a12(x, y):
 
 
 def main():
-    df = pd.read_csv(OUT / "eval.csv").drop_duplicates(["controller", "scenario", "seed"], keep="last")
+    df = pd.read_csv(OUT / "eval.csv").drop_duplicates(["controller", "scenario", "seed"], keep="last").replace({"controller": {"BI-L-INA (Paper A)": "BI-L-INA (single)"}})
     scen = [s for s in ["S1", "S2", "S3", "S4", "S5", "S6", "S7"] if s in set(df.scenario)]
     ctrls = sorted(set(df.controller))
     # keep only blocks (scenario, seed) where every controller ran
     full = df.groupby(["scenario", "seed"]).controller.nunique()
     blocks = full[full == len(ctrls)].index
     d = df.set_index(["scenario", "seed"]).loc[blocks].reset_index()
+    scen = [x for x in scen if x in set(d.scenario)]
     d["rank"] = d.groupby(["scenario", "seed"])[M].rank()
     mean = d.pivot_table(index="controller", columns="scenario", values=M, aggfunc="mean")[scen]
     fin = d.pivot_table(index="controller", columns="scenario", values="finished", aggfunc="mean")[scen]
@@ -57,6 +58,17 @@ def main():
     summ = st.groupby("vs").agg(better=("verdict", lambda v: (v == "better").sum()), tie=("verdict", lambda v: (v == "tie").sum()),
                                 worse=("verdict", lambda v: (v == "worse").sum()), mean_diff_pct=("diff_pct", "mean"))
     R = d.pivot_table(index=["scenario", "seed"], columns="controller", values=M)
+    # pooled test over all (scenario, seed) blocks: relative difference so that long scenarios do not dominate
+    pooled = []
+    for c in ctrls:
+        if c == OURS: continue
+        rel = (R[OURS] - R[c]) / R[c]
+        p = stats.wilcoxon(rel).pvalue if (rel != 0).any() else 1.0
+        pooled.append({"vs": c, "mean_rel_diff_pct": 100 * rel.mean(), "wins": int((rel < 0).sum()), "losses": int((rel > 0).sum()),
+                       "p": p, "win_share": float(((rel < 0).sum() + 0.5 * (rel == 0).sum()) / len(rel))})
+    pooled = pd.DataFrame(pooled); pooled["p_holm"] = holm(pooled.p.values)
+    pooled = pooled.sort_values("mean_rel_diff_pct", ascending=False)
+    pooled.to_csv(OUT / "stats_pooled.csv", index=False)
     fr = stats.friedmanchisquare(*[R[c] for c in R.columns])
     info = {"blocks": int(len(blocks)), "controllers": len(ctrls), "friedman_chi2": float(fr.statistic), "friedman_p": float(fr.pvalue)}
     (OUT / "stats.json").write_text(json.dumps(info, indent=1))
@@ -66,6 +78,7 @@ def main():
         f.write("\n\n## Delay of vehicles that entered (s)\n\n" + ind.loc[mean.index].round(1).to_markdown())
         f.write("\n\n## Teleports per run\n\n" + tele.loc[mean.index].round(1).to_markdown())
         f.write(f"\n\n## {OURS} vs each controller (Wilcoxon + Holm per scenario)\n\n" + summ.round(2).to_markdown() + "\n")
+        f.write(f"\n\n## {OURS} vs each controller, pooled over all blocks (Wilcoxon on relative difference + Holm)\n\n" + pooled.round(4).to_markdown(index=False) + "\n")
     mean.to_csv(OUT / "table_delay.csv"); fin.loc[mean.index].to_csv(OUT / "table_finished.csv")
     ind.loc[mean.index].to_csv(OUT / "table_delay_entered.csv")
     # critical-difference diagram (Nemenyi, alpha = 0.05)

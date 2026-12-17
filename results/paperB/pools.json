@@ -28,8 +28,8 @@
      2,
      12
     ],
-    "strategy": 6,
-    "strategy_name": "MP60",
+    "strategy": 8,
+    "strategy_name": "MP45+A2",
     "state": "L2@5160"
    },
    {
@@ -59,8 +59,8 @@
      3,
      12
     ],
-    "strategy": 16,
-    "strategy_name": "ACT90",
+    "strategy": 2,
+    "strategy_name": "FT55",
     "state": "L2@120"
    },
    {
@@ -90,8 +90,8 @@
      3,
      12
     ],
-    "strategy": 13,
-    "strategy_name": "LQF60",
+    "strategy": 8,
+    "strategy_name": "MP45+A2",
     "state": "L4@1440"
    },
    {
@@ -121,8 +121,8 @@
      0,
      12
     ],
-    "strategy": 10,
-    "strategy_name": "MP45+A4",
+    "strategy": 7,
+    "strategy_name": "MP45+A1",
     "state": "L4@4560"
    },
    {
@@ -152,8 +152,8 @@
      2,
      12
     ],
-    "strategy": 13,
-    "strategy_name": "LQF60",
+    "strategy": 16,
+    "strategy_name": "ACT90",
     "state": "L3@360"
    },
    {
@@ -183,8 +183,8 @@
      0,
      12
     ],
-    "strategy": 13,
-    "strategy_name": "LQF60",
+    "strategy": 8,
+    "strategy_name": "MP45+A2",
     "state": "L3@960"
    },
    {
@@ -214,8 +214,8 @@
      3,
      12
     ],
-    "strategy": 13,
-    "strategy_name": "LQF60",
+    "strategy": 8,
+    "strategy_name": "MP45+A2",
     "state": "L2@480"
    },
    {
@@ -245,8 +245,8 @@
      0,
      12
     ],
-    "strategy": 15,
-    "strategy_name": "ACT60",
+    "strategy": 16,
+    "strategy_name": "ACT90",
     "state": "L3@240"
    },
    {
@@ -276,8 +276,8 @@
      0,
      12
     ],
-    "strategy": 7,
-    "strategy_name": "MP45+A1",
+    "strategy": 8,
+    "strategy_name": "MP45+A2",
     "state": "L4@2040"
    },
    {
@@ -338,8 +338,8 @@
      2,
      12
     ],
-    "strategy": 11,
-    "strategy_name": "LQF30",
+    "strategy": 6,
+    "strategy_name": "MP60",
     "state": "L4@3240"
    },
    {
@@ -369,8 +369,8 @@
      0,
      12
     ],
-    "strategy": 14,
-    "strategy_name": "ACT45",
+    "strategy": 15,
+    "strategy_name": "ACT60",
     "state": "L1@480"
    },
    {
@@ -400,8 +400,8 @@
      1,
      12
     ],
-    "strategy": 7,
-    "strategy_name": "MP45+A1",
+    "strategy": 5,
+    "strategy_name": "MP45",
     "state": "L2@4320"
    },
    {
@@ -431,8 +431,8 @@
      2,
      12
     ],
-    "strategy": 11,
-    "strategy_name": "LQF30",
+    "strategy": 1,
+    "strategy_name": "FT40",
     "state": "L4@1920"
    },
    {
@@ -462,8 +462,8 @@
      0,
      12
     ],
-    "strategy": 6,
-    "strategy_name": "MP60",
+    "strategy": 8,
+    "strategy_name": "MP45+A2",
     "state": "L2@1680"
    },
    {
@@ -493,8 +493,8 @@
      3,
      12
     ],
-    "strategy": 7,
-    "strategy_name": "MP45+A1",
+    "strategy": 8,
+    "strategy_name": "MP45+A2",
     "state": "L2@5280"
    }
   ],
@@ -562,8 +562,8 @@
      2,
      12
     ],
-    "strategy": 16,
-    "strategy_name": "ACT90",
+    "strategy": 12,
+    "strategy_name": "LQF45",
     "state": "L1@120"
    },
    {
@@ -593,8 +593,8 @@
      2,
      12
     ],
-    "strategy": 13,
-    "strategy_name": "LQF60",
+    "strategy": 2,
+    "strategy_name": "FT55",
     "state": "L4@2040"
    },
    {
@@ -655,8 +655,8 @@
      3,
      12
     ],
-    "strategy": 7,
-    "strategy_name": "MP45+A1",
+    "strategy": 13,
+    "strategy_name": "LQF60",
     "state": "L3@840"
    },
    {
@@ -686,8 +686,8 @@
      1,
      12
     ],
-    "strategy": 13,
-    "strategy_name": "LQF60",
+    "strategy": 4,
+    "strategy_name": "MP30",
     "state": "L4@1920"
    },
    {
@@ -748,8 +748,8 @@
      2,
      12
     ],
-    "strategy": 15,
-    "strategy_name": "ACT60",
+    "strategy": 16,
+    "strategy_name": "ACT90",
     "state": "L2@5520"
    },
    {
@@ -779,8 +779,8 @@
      0,
      12
     ],
-    "strategy": 7,
-    "strategy_name": "MP45+A1",
+    "strategy": 16,
+    "strategy_name": "ACT90",
     "state": "L3@1440"
    },
    {
@@ -810,8 +810,8 @@
      0,
      12
     ],
-    "strategy": 7,
-    "strategy_name": "MP45+A1",
+    "strategy": 6,
+    "strategy_name": "MP60",
     "state": "L3@600"
    },
    {
@@ -872,8 +872,8 @@
      1,
      12
     ],
-    "strategy": 12,
-    "strategy_name": "LQF45",
+    "strategy": 3,
+    "strategy_name": "MP20",
     "state": "L2@600"
    },
    {
@@ -903,8 +903,8 @@
      3,
      12
     ],
-    "strategy": 10,
-    "strategy_name": "MP45+A4",
+    "strategy": 16,
+    "strategy_name": "ACT90",
     "state": "L3@1680"
    },
    {
@@ -965,8 +965,8 @@
      2,
      12
     ],
-    "strategy": 13,
-    "strategy_name": "LQF60",
+    "strategy": 7,
+    "strategy_name": "MP45+A1",
     "state": "L2@1560"
    },
    {
@@ -996,8 +996,8 @@
      3,
      12
     ],
-    "strategy": 13,
-    "strategy_name": "LQF60",
+    "strategy": 5,
+    "strategy_name": "MP45",
     "state": "L4@2160"
    }
   ],
@@ -1065,8 +1065,8 @@
      2,
      12
     ],
-    "strategy": 4,
-    "strategy_name": "MP30",
+    "strategy": 10,
+    "strategy_name": "MP45+A4",
     "state": "L4@2280"
    },
    {
@@ -1127,8 +1127,8 @@
      2,
      12
     ],
-    "strategy": 8,
-    "strategy_name": "MP45+A2",
+    "strategy": 15,
+    "strategy_name": "ACT60",
     "state": "L4@720"
    },
    {
@@ -1158,8 +1158,8 @@
      0,
      12
     ],
-    "strategy": 9,
-    "strategy_name": "MP45+A3",
+    "strategy": 13,
+    "strategy_name": "LQF60",
     "state": "L3@1080"
    },
    {
@@ -1220,8 +1220,8 @@
      3,
      12
     ],
-    "strategy": 15,
-    "strategy_name": "ACT60",
+    "strategy": 16,
+    "strategy_name": "ACT90",
     "state": "L4@3960"
    },
    {
@@ -1282,8 +1282,8 @@
      3,
      12
     ],
-    "strategy": 9,
-    "strategy_name": "MP45+A3",
+    "strategy": 15,
+    "strategy_name": "ACT60",
     "state": "L2@1320"
    },
    {
@@ -1313,8 +1313,8 @@
      0,
      12
     ],
-    "strategy": 12,
-    "strategy_name": "LQF45",
+    "strategy": 6,
+    "strategy_name": "MP60",
     "state": "L4@2040"
    },
    {
@@ -1344,8 +1344,8 @@
      2,
      12
     ],
-    "strategy": 13,
-    "strategy_name": "LQF60",
+    "strategy": 10,
+    "strategy_name": "MP45+A4",
     "state": "L4@1560"
    },
    {
@@ -1375,8 +1375,8 @@
      3,
      12
     ],
-    "strategy": 13,
-    "strategy_name": "LQF60",
+    "strategy": 10,
+    "strategy_name": "MP45+A4",
     "state": "L4@1680"
    },
    {
@@ -1406,8 +1406,8 @@
      2,
      12
     ],
-    "strategy": 10,
-    "strategy_name": "MP45+A4",
+    "strategy": 16,
+    "strategy_name": "ACT90",
     "state": "L2@2640"
    },
    {
@@ -1437,8 +1437,8 @@
      3,
      12
     ],
-    "strategy": 5,
-    "strategy_name": "MP45",
+    "strategy": 6,
+    "strategy_name": "MP60",
     "state": "L2@5160"
    },
    {
@@ -1499,8 +1499,8 @@
      2,
      12
     ],
-    "strategy": 15,
-    "strategy_name": "ACT60",
+    "strategy": 7,
+    "strategy_name": "MP45+A1",
     "state": "L3@1560"
    }
   ],

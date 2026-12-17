@@ -113,8 +113,8 @@ def main():
             for r in csv.DictReader(f): done.add((r["controller"], r["scenario"], int(r["seed"])))
     jobs = [(c, s, k) for s in scens for c in ctrls for k in SEEDS[s] if (c, s, k) not in done]
     # long runs first so the pool stays busy at the end
-    order = {"S4": 0, "S3": 1, "S2": 2, "S1": 3}
-    jobs.sort(key=lambda j: order.get(j[1], 9))
+    order = {"S1": 0, "S5": 1, "S6": 2, "S2": 3, "S7": 4, "S3": 5, "S4": 9}   # fast corridor runs first, the 8-h grid S4 last
+    jobs.sort(key=lambda j: (j[2] >= 105, j[1] in ("S3", "S4") and j[2] >= 103, j[1] == "S4", order.get(j[1], 8)))   # S3/S4: seeds 100-102 first
     print(len(jobs), "runs to do", flush=True)
     new = not CSV.exists()
     if new:
