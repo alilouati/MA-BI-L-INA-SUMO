@@ -3,9 +3,11 @@ import json, sys, shutil
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from style import plt, NAVY, BLUE, MID, LIGHT, PALE, INK, GREY, OUT
 import matplotlib.image as mpimg
+sys.path.insert(0, "/mnt/project-files/bi-level-ina/sumo")
+from bilina.strategies import LIB_NAMES as LIB
 from matplotlib.patches import Patch, FancyBboxPatch
 
-RAW = "/mnt/project-files/bi-level-ina/paperB/figures/raw/"
+RAW = "/mnt/project-files/bi-level-ina/paperB/figures/" + __import__("os").environ.get("RAWDIR", "raw") + "/"
 FIG = "/mnt/project-files/bi-level-ina/paperB/figures/"
 RED = "#c81e1e"
 APP = ["A1 (N)", "A2 (E)", "A3 (S)", "A4 (W)"]
@@ -55,7 +57,9 @@ def zooms(prefix, ts, Js, nb, info, out, ncols, scen, broken=True):
             tag(ax, *pos[a], f"{APP[a]}  q={q[a]}", fs=6.5)
         n = nb[J]
         nbs = ", ".join(v for v in (n["N"], n["E"], n["S"], n["W"]) if v.startswith("J"))
-        ax.set_title(f"({chr(97 + k)}) agent {J}   neighbours: {nbs}", fontsize=8, color=INK, loc="left")
+        r = info[f"{RAW}{prefix}_t{t}.png"]["responses"].get(J)
+        resp = "" if not r else ("   response: ACT90 (default)" if r[1] < 0 else f"   response: {LIB[r[2]]} (antibody {r[1]})")
+        ax.set_title(f"({chr(97 + k)}) agent {J}   neighbours: {nbs}{resp}", fontsize=7.5, color=INK, loc="left")
         ax.annotate("stop line /\nsignal head", xy=(555, 410), xytext=(230, 650), fontsize=6, color=BLUE,
                     arrowprops=dict(arrowstyle="->", color=BLUE, lw=0.7))
     for ax in axs[len(Js):]:
@@ -68,6 +72,7 @@ def zooms(prefix, ts, Js, nb, info, out, ncols, scen, broken=True):
     fig.savefig(FIG + out, bbox_inches="tight", dpi=250); plt.close(fig)
 
 
+CTRL = __import__("os").environ.get("CTRL", "ACT90")
 if __name__ == "__main__":
     i1 = json.load(open(RAW + "N1_S1_info.json")); i2 = json.load(open(RAW + "N2_S4_info.json"))
     nb1 = json.load(open("network/N1.topo.json"))["nb"]; nb2 = json.load(open("network/N2.topo.json"))["nb"]
@@ -75,13 +80,13 @@ if __name__ == "__main__":
     e1 = {"N0": (472, 232), "N1": (893, 232), "N2": (1314, 232), "S0": (472, 955), "S1": (893, 955),
           "S2": (1314, 955), "W0": (38, 570), "E0": (1745, 570)}
     full("N1_S1", 1500, (20, 1775, 215, 975), J1, e1,
-         "Corridor N1, scenario S1 (1200 veh/h per entry), t = 1500 s, 769 vehicles in the network",
+         f"Corridor N1, scenario S1 (1200 veh/h per entry), {CTRL}, t = 1500 s, {i1[RAW + 'N1_S1_t1500.png']['vehicles']} vehicles in the network",
          "screen_N1_full.png", [("J00", "J01"), ("J01", "J02")], False)
     J2 = {"J00": (614, 480), "J01": (893, 480), "J02": (1172, 480), "J10": (614, 708), "J11": (893, 708), "J12": (1172, 708)}
     e2 = {"N0": (614, 235), "N1": (893, 235), "N2": (1172, 235), "S0": (614, 952), "S1": (893, 952),
           "S2": (1172, 952), "W0": (318, 458), "W1": (318, 686), "E0": (1470, 458), "E1": (1470, 686)}
     full("N2_S4", 1800, (300, 1495, 220, 970), J2, e2,
-         "Grid N2, scenario S4 (1800 veh/h per entry, N/S/W approaches blocked 900-8100 s), t = 1800 s, 1826 vehicles",
+         f"Grid N2, scenario S4 (N/S/W approaches blocked 900-8100 s), {CTRL}, t = 1800 s, {i2[RAW + 'N2_S4_t1800.png']['vehicles']} vehicles",
          "screen_N2_full.png", [("J00", "J01"), ("J01", "J02"), ("J10", "J11"), ("J11", "J12"),
                                 ("J00", "J10"), ("J01", "J11"), ("J02", "J12")], True)
     zooms("N1_S1", [1501, 1502, 1503], ["J00", "J01", "J02"], nb1, i1, "screen_N1_agents.png", 3,
