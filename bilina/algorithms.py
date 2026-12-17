@@ -90,6 +90,8 @@ class LowerLevel:
         self.budget_per_run = []
 
     def _tour(self, pop):
+        if len(pop) < 2:        # tiny U (e.g. K=1) can leave a single distinct network after de-duplication
+            return pop[0]
         a, b = self.rng.sample(pop, 2)
         return a if a[0] >= b[0] else b
 
