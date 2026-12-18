@@ -1,0 +1,738 @@
+{
+ "done": true,
+ "best_val": 1421.04650787855,
+ "log": [
+  {
+   "ep": 0,
+   "scenario": "L2",
+   "delay": 1489.8,
+   "wall": 15.1
+  },
+  {
+   "ep": 1,
+   "scenario": "L3",
+   "delay": 438.5,
+   "wall": 2.9
+  },
+  {
+   "ep": 2,
+   "scenario": "L4",
+   "delay": 1673.1,
+   "wall": 14.6
+  },
+  {
+   "ep": 3,
+   "scenario": "L2",
+   "delay": 1399.0,
+   "wall": 13.7
+  },
+  {
+   "ep": 4,
+   "scenario": "L3",
+   "delay": 438.7,
+   "wall": 3.3
+  },
+  {
+   "ep": 5,
+   "scenario": "L4",
+   "delay": 1552.0,
+   "wall": 13.3
+  },
+  {
+   "ep": 6,
+   "scenario": "L2",
+   "delay": 1505.9,
+   "wall": 15.0
+  },
+  {
+   "ep": 7,
+   "scenario": "L3",
+   "delay": 448.2,
+   "wall": 3.3
+  },
+  {
+   "ep": 8,
+   "scenario": "L4",
+   "delay": 1537.6,
+   "wall": 13.9
+  },
+  {
+   "ep": 9,
+   "scenario": "L2",
+   "delay": 1540.0,
+   "wall": 15.9
+  },
+  {
+   "ep": 10,
+   "scenario": "L3",
+   "delay": 394.8,
+   "wall": 3.0
+  },
+  {
+   "ep": 11,
+   "scenario": "L4",
+   "delay": 1614.9,
+   "wall": 14.2
+  },
+  {
+   "ep": 12,
+   "scenario": "L2",
+   "delay": 1430.0,
+   "wall": 15.3
+  },
+  {
+   "ep": 13,
+   "scenario": "L3",
+   "delay": 432.1,
+   "wall": 3.4
+  },
+  {
+   "ep": 14,
+   "scenario": "L4",
+   "delay": 1610.8,
+   "wall": 14.8
+  },
+  {
+   "ep": 15,
+   "scenario": "L2",
+   "delay": 1398.2,
+   "wall": 13.6
+  },
+  {
+   "ep": 16,
+   "scenario": "L3",
+   "delay": 439.3,
+   "wall": 3.2
+  },
+  {
+   "ep": 17,
+   "scenario": "L4",
+   "delay": 1573.8,
+   "wall": 13.9
+  },
+  {
+   "ep": 18,
+   "scenario": "L2",
+   "delay": 1392.6,
+   "wall": 14.6
+  },
+  {
+   "ep": 19,
+   "scenario": "L3",
+   "delay": 379.1,
+   "wall": 2.7
+  },
+  {
+   "ep": 20,
+   "scenario": "L4",
+   "delay": 1491.1,
+   "wall": 13.9
+  },
+  {
+   "ep": 21,
+   "scenario": "L2",
+   "delay": 1333.0,
+   "wall": 14.5
+  },
+  {
+   "ep": 22,
+   "scenario": "L3",
+   "delay": 419.0,
+   "wall": 3.9
+  },
+  {
+   "ep": 23,
+   "scenario": "L4",
+   "delay": 1598.2,
+   "wall": 14.7
+  },
+  {
+   "ep": 24,
+   "scenario": "L2",
+   "delay": 1408.1,
+   "wall": 15.1
+  },
+  {
+   "ep": 25,
+   "scenario": "L3",
+   "delay": 411.8,
+   "wall": 3.4
+  },
+  {
+   "ep": 26,
+   "scenario": "L4",
+   "delay": 1563.0,
+   "wall": 14.4
+  },
+  {
+   "ep": 27,
+   "scenario": "L2",
+   "delay": 1344.4,
+   "wall": 14.6
+  },
+  {
+   "ep": 28,
+   "scenario": "L3",
+   "delay": 426.0,
+   "wall": 3.5
+  },
+  {
+   "ep": 29,
+   "scenario": "L4",
+   "delay": 1526.7,
+   "wall": 14.9
+  },
+  {
+   "ep": 30,
+   "scenario": "L2",
+   "delay": 1444.4,
+   "wall": 16.6
+  },
+  {
+   "ep": 31,
+   "scenario": "L3",
+   "delay": 423.7,
+   "wall": 3.5
+  },
+  {
+   "ep": 32,
+   "scenario": "L4",
+   "delay": 1571.5,
+   "wall": 14.8
+  },
+  {
+   "ep": 33,
+   "scenario": "L2",
+   "delay": 1442.6,
+   "wall": 15.5
+  },
+  {
+   "ep": 34,
+   "scenario": "L3",
+   "delay": 389.7,
+   "wall": 3.3
+  },
+  {
+   "ep": 35,
+   "scenario": "L4",
+   "delay": 1519.4,
+   "wall": 13.6
+  },
+  {
+   "ep": 36,
+   "scenario": "L2",
+   "delay": 1277.1,
+   "wall": 14.7
+  },
+  {
+   "ep": 37,
+   "scenario": "L3",
+   "delay": 388.3,
+   "wall": 3.4
+  },
+  {
+   "ep": 38,
+   "scenario": "L4",
+   "delay": 1418.0,
+   "wall": 13.8
+  },
+  {
+   "ep": 39,
+   "scenario": "L2",
+   "delay": 1458.2,
+   "wall": 15.7
+  },
+  {
+   "ep": 40,
+   "scenario": "L3",
+   "delay": 358.5,
+   "wall": 3.2
+  },
+  {
+   "ep": 41,
+   "scenario": "L4",
+   "delay": 1506.4,
+   "wall": 13.9
+  },
+  {
+   "ep": 42,
+   "scenario": "L2",
+   "delay": 1425.1,
+   "wall": 16.9
+  },
+  {
+   "ep": 43,
+   "scenario": "L3",
+   "delay": 390.8,
+   "wall": 3.5
+  },
+  {
+   "ep": 44,
+   "scenario": "L4",
+   "delay": 1472.6,
+   "wall": 15.0
+  },
+  {
+   "ep": 45,
+   "scenario": "L2",
+   "delay": 1359.9,
+   "wall": 16.6
+  },
+  {
+   "ep": 46,
+   "scenario": "L3",
+   "delay": 367.1,
+   "wall": 3.4
+  },
+  {
+   "ep": 47,
+   "scenario": "L4",
+   "delay": 1545.8,
+   "wall": 14.9
+  },
+  {
+   "ep": 48,
+   "scenario": "L2",
+   "delay": 1257.2,
+   "wall": 14.5
+  },
+  {
+   "ep": 49,
+   "scenario": "L3",
+   "delay": 338.5,
+   "wall": 3.5,
+   "val": 1547.6,
+   "saved": true
+  },
+  {
+   "ep": 50,
+   "scenario": "L4",
+   "delay": 1491.9,
+   "wall": 15.5
+  },
+  {
+   "ep": 51,
+   "scenario": "L2",
+   "delay": 1299.4,
+   "wall": 16.6
+  },
+  {
+   "ep": 52,
+   "scenario": "L3",
+   "delay": 333.8,
+   "wall": 3.1
+  },
+  {
+   "ep": 53,
+   "scenario": "L4",
+   "delay": 1394.7,
+   "wall": 15.9
+  },
+  {
+   "ep": 54,
+   "scenario": "L2",
+   "delay": 1200.6,
+   "wall": 17.2
+  },
+  {
+   "ep": 55,
+   "scenario": "L3",
+   "delay": 319.1,
+   "wall": 4.1
+  },
+  {
+   "ep": 56,
+   "scenario": "L4",
+   "delay": 1437.5,
+   "wall": 16.4
+  },
+  {
+   "ep": 57,
+   "scenario": "L2",
+   "delay": 1206.8,
+   "wall": 15.1
+  },
+  {
+   "ep": 58,
+   "scenario": "L3",
+   "delay": 333.0,
+   "wall": 2.8
+  },
+  {
+   "ep": 59,
+   "scenario": "L4",
+   "delay": 1393.3,
+   "wall": 14.2,
+   "val": 1454.1,
+   "saved": true
+  },
+  {
+   "ep": 60,
+   "scenario": "L2",
+   "delay": 1405.6,
+   "wall": 15.5
+  },
+  {
+   "ep": 61,
+   "scenario": "L3",
+   "delay": 398.3,
+   "wall": 3.3
+  },
+  {
+   "ep": 62,
+   "scenario": "L4",
+   "delay": 1471.7,
+   "wall": 13.9
+  },
+  {
+   "ep": 63,
+   "scenario": "L2",
+   "delay": 1259.1,
+   "wall": 15.2
+  },
+  {
+   "ep": 64,
+   "scenario": "L3",
+   "delay": 382.9,
+   "wall": 3.5
+  },
+  {
+   "ep": 65,
+   "scenario": "L4",
+   "delay": 1453.1,
+   "wall": 14.5
+  },
+  {
+   "ep": 66,
+   "scenario": "L2",
+   "delay": 1140.7,
+   "wall": 13.5
+  },
+  {
+   "ep": 67,
+   "scenario": "L3",
+   "delay": 299.1,
+   "wall": 3.1
+  },
+  {
+   "ep": 68,
+   "scenario": "L4",
+   "delay": 1330.6,
+   "wall": 12.9
+  },
+  {
+   "ep": 69,
+   "scenario": "L2",
+   "delay": 1098.4,
+   "wall": 13.4,
+   "val": 1701.7
+  },
+  {
+   "ep": 70,
+   "scenario": "L3",
+   "delay": 379.9,
+   "wall": 3.3
+  },
+  {
+   "ep": 71,
+   "scenario": "L4",
+   "delay": 1312.4,
+   "wall": 13.2
+  },
+  {
+   "ep": 72,
+   "scenario": "L2",
+   "delay": 1111.1,
+   "wall": 13.8
+  },
+  {
+   "ep": 73,
+   "scenario": "L3",
+   "delay": 336.9,
+   "wall": 3.1
+  },
+  {
+   "ep": 74,
+   "scenario": "L4",
+   "delay": 1514.9,
+   "wall": 14.9
+  },
+  {
+   "ep": 75,
+   "scenario": "L2",
+   "delay": 1139.8,
+   "wall": 13.9
+  },
+  {
+   "ep": 76,
+   "scenario": "L3",
+   "delay": 369.2,
+   "wall": 3.2
+  },
+  {
+   "ep": 77,
+   "scenario": "L4",
+   "delay": 1521.6,
+   "wall": 14.6
+  },
+  {
+   "ep": 78,
+   "scenario": "L2",
+   "delay": 1347.5,
+   "wall": 15.1
+  },
+  {
+   "ep": 79,
+   "scenario": "L3",
+   "delay": 387.2,
+   "wall": 3.3,
+   "val": 1441.2,
+   "saved": true
+  },
+  {
+   "ep": 80,
+   "scenario": "L4",
+   "delay": 1417.3,
+   "wall": 13.4
+  },
+  {
+   "ep": 81,
+   "scenario": "L2",
+   "delay": 1341.4,
+   "wall": 15.2
+  },
+  {
+   "ep": 82,
+   "scenario": "L3",
+   "delay": 370.5,
+   "wall": 3.2
+  },
+  {
+   "ep": 83,
+   "scenario": "L4",
+   "delay": 1307.7,
+   "wall": 13.9
+  },
+  {
+   "ep": 84,
+   "scenario": "L2",
+   "delay": 1267.2,
+   "wall": 15.7
+  },
+  {
+   "ep": 85,
+   "scenario": "L3",
+   "delay": 355.5,
+   "wall": 3.1
+  },
+  {
+   "ep": 86,
+   "scenario": "L4",
+   "delay": 1366.9,
+   "wall": 14.5
+  },
+  {
+   "ep": 87,
+   "scenario": "L2",
+   "delay": 1360.2,
+   "wall": 16.4
+  },
+  {
+   "ep": 88,
+   "scenario": "L3",
+   "delay": 397.5,
+   "wall": 3.7
+  },
+  {
+   "ep": 89,
+   "scenario": "L4",
+   "delay": 1465.5,
+   "wall": 16.8,
+   "val": 1421.0,
+   "saved": true
+  },
+  {
+   "ep": 90,
+   "scenario": "L2",
+   "delay": 1239.7,
+   "wall": 14.7
+  },
+  {
+   "ep": 91,
+   "scenario": "L3",
+   "delay": 374.8,
+   "wall": 3.4
+  },
+  {
+   "ep": 92,
+   "scenario": "L4",
+   "delay": 1442.1,
+   "wall": 14.6
+  },
+  {
+   "ep": 93,
+   "scenario": "L2",
+   "delay": 1241.0,
+   "wall": 14.8
+  },
+  {
+   "ep": 94,
+   "scenario": "L3",
+   "delay": 381.9,
+   "wall": 3.4
+  },
+  {
+   "ep": 95,
+   "scenario": "L4",
+   "delay": 1368.7,
+   "wall": 15.0
+  },
+  {
+   "ep": 96,
+   "scenario": "L2",
+   "delay": 1251.8,
+   "wall": 15.0
+  },
+  {
+   "ep": 97,
+   "scenario": "L3",
+   "delay": 405.5,
+   "wall": 3.2
+  },
+  {
+   "ep": 98,
+   "scenario": "L4",
+   "delay": 1580.3,
+   "wall": 15.2
+  },
+  {
+   "ep": 99,
+   "scenario": "L2",
+   "delay": 1297.1,
+   "wall": 15.6,
+   "val": 1496.7
+  },
+  {
+   "ep": 100,
+   "scenario": "L3",
+   "delay": 389.2,
+   "wall": 3.3
+  },
+  {
+   "ep": 101,
+   "scenario": "L4",
+   "delay": 1413.3,
+   "wall": 14.8
+  },
+  {
+   "ep": 102,
+   "scenario": "L2",
+   "delay": 1262.9,
+   "wall": 15.3
+  },
+  {
+   "ep": 103,
+   "scenario": "L3",
+   "delay": 358.9,
+   "wall": 3.3
+  },
+  {
+   "ep": 104,
+   "scenario": "L4",
+   "delay": 1586.3,
+   "wall": 15.5
+  },
+  {
+   "ep": 105,
+   "scenario": "L2",
+   "delay": 1226.1,
+   "wall": 15.3
+  },
+  {
+   "ep": 106,
+   "scenario": "L3",
+   "delay": 361.2,
+   "wall": 2.9
+  },
+  {
+   "ep": 107,
+   "scenario": "L4",
+   "delay": 1540.5,
+   "wall": 14.7
+  },
+  {
+   "ep": 108,
+   "scenario": "L2",
+   "delay": 1230.5,
+   "wall": 15.1
+  },
+  {
+   "ep": 109,
+   "scenario": "L3",
+   "delay": 346.5,
+   "wall": 3.0,
+   "val": 1722.3
+  },
+  {
+   "ep": 110,
+   "scenario": "L4",
+   "delay": 1427.5,
+   "wall": 14.8
+  },
+  {
+   "ep": 111,
+   "scenario": "L2",
+   "delay": 1287.2,
+   "wall": 15.8
+  },
+  {
+   "ep": 112,
+   "scenario": "L3",
+   "delay": 337.3,
+   "wall": 3.2
+  },
+  {
+   "ep": 113,
+   "scenario": "L4",
+   "delay": 1372.7,
+   "wall": 13.3
+  },
+  {
+   "ep": 114,
+   "scenario": "L2",
+   "delay": 1294.2,
+   "wall": 14.9
+  },
+  {
+   "ep": 115,
+   "scenario": "L3",
+   "delay": 339.9,
+   "wall": 3.1
+  },
+  {
+   "ep": 116,
+   "scenario": "L4",
+   "delay": 1431.2,
+   "wall": 13.1
+  },
+  {
+   "ep": 117,
+   "scenario": "L2",
+   "delay": 1467.6,
+   "wall": 16.0
+  },
+  {
+   "ep": 118,
+   "scenario": "L3",
+   "delay": 358.8,
+   "wall": 3.2
+  },
+  {
+   "ep": 119,
+   "scenario": "L4",
+   "delay": 1441.2,
+   "wall": 14.4,
+   "val": 1454.5
+  }
+ ]
+}

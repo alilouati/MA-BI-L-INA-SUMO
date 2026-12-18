@@ -1,0 +1,79 @@
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+J00 states 119 theta2 38.0 best-strategy share {'FT40': 2, 'MP30': 1, 'MP45': 6, 'MP60': 6, 'MP45+A1': 49, 'MP45+A2': 1, 'MP45+A3': 3, 'MP45+A4': 7, 'LQF30': 4, 'LQF45': 4, 'LQF60': 17, 'ACT45': 7, 'ACT60': 7, 'ACT90': 5} | pool: ['MP60', 'ACT90', 'LQF60', 'MP45+A4', 'LQF60', 'LQF60', 'LQF60', 'ACT60', 'MP45+A1', 'MP45+A3', 'LQF30', 'ACT45', 'MP45+A1', 'LQF30', 'MP60', 'MP45+A1']
+   mean cost per strategy {'FT25': np.float64(941.1), 'FT40': np.float64(936.0), 'FT55': np.float64(936.6), 'MP20': np.float64(924.6), 'MP30': np.float64(920.7), 'MP45': np.float64(918.1), 'MP60': np.float64(917.2), 'MP45+A1': np.float64(903.6), 'MP45+A2': np.float64(944.1), 'MP45+A3': np.float64(925.3), 'MP45+A4': np.float64(916.8), 'LQF30': np.float64(921.5), 'LQF45': np.float64(919.0), 'LQF60': np.float64(913.9), 'ACT45': np.float64(932.1), 'ACT60': np.float64(927.9), 'ACT90': np.float64(927.9)}
+J01 states 119 theta2 50.6 best-strategy share {'FT25': 1, 'FT40': 2, 'MP30': 3, 'MP45': 2, 'MP60': 7, 'MP45+A1': 29, 'MP45+A3': 10, 'MP45+A4': 3, 'LQF30': 3, 'LQF45': 2, 'LQF60': 11, 'ACT45': 10, 'ACT60': 17, 'ACT90': 19} | pool: ['ACT60', 'ACT90', 'LQF60', 'ACT60', 'MP45+A1', 'LQF60', 'LQF60', 'ACT60', 'MP45+A1', 'MP45+A1', 'ACT90', 'LQF45', 'MP45+A4', 'ACT60', 'LQF60', 'LQF60']
+   mean cost per strategy {'FT25': np.float64(746.6), 'FT40': np.float64(749.8), 'FT55': np.float64(756.1), 'MP20': np.float64(744.8), 'MP30': np.float64(742.4), 'MP45': np.float64(742.1), 'MP60': np.float64(738.5), 'MP45+A1': np.float64(724.8), 'MP45+A2': np.float64(760.4), 'MP45+A3': np.float64(738.3), 'MP45+A4': np.float64(743.1), 'LQF30': np.float64(745.5), 'LQF45': np.float64(742.1), 'LQF60': np.float64(739.7), 'ACT45': np.float64(736.9), 'ACT60': np.float64(730.7), 'ACT90': np.float64(732.0)}
+J02 states 119 theta2 38.5 best-strategy share {'FT25': 3, 'FT40': 2, 'FT55': 1, 'MP20': 3, 'MP30': 1, 'MP45': 5, 'MP60': 3, 'MP45+A1': 8, 'MP45+A2': 5, 'MP45+A3': 7, 'MP45+A4': 7, 'LQF45': 3, 'LQF60': 8, 'ACT45': 19, 'ACT60': 22, 'ACT90': 22} | pool: ['ACT60', 'MP30', 'ACT45', 'MP45+A2', 'MP45+A3', 'ACT60', 'ACT60', 'MP60', 'MP45+A3', 'LQF45', 'LQF60', 'LQF60', 'MP45+A4', 'MP45', 'ACT60', 'ACT60']
+   mean cost per strategy {'FT25': np.float64(464.6), 'FT40': np.float64(459.1), 'FT55': np.float64(463.6), 'MP20': np.float64(468.1), 'MP30': np.float64(468.7), 'MP45': np.float64(464.5), 'MP60': np.float64(464.3), 'MP45+A1': np.float64(460.0), 'MP45+A2': np.float64(469.6), 'MP45+A3': np.float64(466.5), 'MP45+A4': np.float64(460.2), 'LQF30': np.float64(480.4), 'LQF45': np.float64(476.5), 'LQF60': np.float64(476.2), 'ACT45': np.float64(446.0), 'ACT60': np.float64(446.1), 'ACT90': np.float64(446.1)}
+POOL_DONE
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+chunk done
+J00 states 119 theta2 38.0 best-strategy share {'FT40': 3, 'FT55': 5, 'MP45': 4, 'MP60': 1, 'MP45+A1': 6, 'MP45+A2': 56, 'MP45+A3': 4, 'MP45+A4': 1, 'LQF60': 1, 'ACT45': 9, 'ACT60': 5, 'ACT90': 24} | pool: ['MP45+A2', 'FT55', 'MP45+A2', 'MP45+A1', 'ACT90', 'MP45+A2', 'MP45+A2', 'ACT90', 'MP45+A2', 'MP45+A3', 'MP60', 'ACT60', 'MP45', 'FT40', 'MP45+A2', 'MP45+A2']
+   mean vehicles out per strategy {'FT25': np.float64(1034.0), 'FT40': np.float64(1064.3), 'FT55': np.float64(1079.1), 'MP20': np.float64(1024.9), 'MP30': np.float64(1053.0), 'MP45': np.float64(1072.5), 'MP60': np.float64(1079.2), 'MP45+A1': np.float64(1075.7), 'MP45+A2': np.float64(1120.5), 'MP45+A3': np.float64(1052.0), 'MP45+A4': np.float64(1051.9), 'LQF30': np.float64(1044.3), 'LQF45': np.float64(1068.1), 'LQF60': np.float64(1080.1), 'ACT45': np.float64(1072.4), 'ACT60': np.float64(1084.9), 'ACT90': np.float64(1094.1)}
+J01 states 119 theta2 50.6 best-strategy share {'FT25': 2, 'FT40': 1, 'FT55': 4, 'MP20': 1, 'MP30': 5, 'MP45': 7, 'MP60': 7, 'MP45+A1': 9, 'MP45+A2': 2, 'MP45+A3': 3, 'MP45+A4': 9, 'LQF30': 1, 'LQF45': 3, 'LQF60': 4, 'ACT45': 9, 'ACT60': 27, 'ACT90': 25} | pool: ['ACT60', 'LQF45', 'FT55', 'ACT60', 'LQF60', 'MP30', 'LQF60', 'ACT90', 'ACT90', 'MP60', 'ACT90', 'MP20', 'ACT90', 'ACT60', 'MP45+A1', 'MP45']
+   mean vehicles out per strategy {'FT25': np.float64(1067.9), 'FT40': np.float64(1069.9), 'FT55': np.float64(1068.6), 'MP20': np.float64(1051.9), 'MP30': np.float64(1068.9), 'MP45': np.float64(1072.1), 'MP60': np.float64(1080.5), 'MP45+A1': np.float64(1073.3), 'MP45+A2': np.float64(1062.2), 'MP45+A3': np.float64(1057.3), 'MP45+A4': np.float64(1085.2), 'LQF30': np.float64(1040.7), 'LQF45': np.float64(1039.5), 'LQF60': np.float64(1035.3), 'ACT45': np.float64(1089.5), 'ACT60': np.float64(1097.8), 'ACT90': np.float64(1094.7)}
+J02 states 119 theta2 38.5 best-strategy share {'FT55': 3, 'MP20': 1, 'MP30': 1, 'MP45': 3, 'MP60': 7, 'MP45+A1': 7, 'MP45+A2': 2, 'MP45+A3': 3, 'MP45+A4': 25, 'LQF45': 1, 'LQF60': 4, 'ACT45': 16, 'ACT60': 21, 'ACT90': 25} | pool: ['ACT60', 'MP45+A4', 'ACT45', 'ACT60', 'LQF60', 'ACT60', 'ACT90', 'MP60', 'ACT60', 'MP60', 'MP45+A4', 'MP45+A4', 'ACT90', 'MP60', 'ACT60', 'MP45+A1']
+   mean vehicles out per strategy {'FT25': np.float64(1041.6), 'FT40': np.float64(1057.9), 'FT55': np.float64(1059.2), 'MP20': np.float64(1037.7), 'MP30': np.float64(1047.3), 'MP45': np.float64(1063.7), 'MP60': np.float64(1068.7), 'MP45+A1': np.float64(1060.1), 'MP45+A2': np.float64(1003.8), 'MP45+A3': np.float64(1046.0), 'MP45+A4': np.float64(1086.8), 'LQF30': np.float64(962.3), 'LQF45': np.float64(978.6), 'LQF60': np.float64(981.8), 'ACT45': np.float64(1089.1), 'ACT60': np.float64(1089.7), 'ACT90': np.float64(1094.5)}
+POOL2_DONE

@@ -1,0 +1,1486 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-16T10:20:46.145642+00:00 by Eclipse SUMO libsumo 1.29.0
+<libsumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/libsumoConfiguration.xsd">
+
+    <input>
+        <net-file value="/mnt/attach/project-files/bi-level-ina/sumo/network/N1.net.xml"/>
+        <route-files value="/tmp/mapool/L1_s0_914.rou.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="/tmp/mapool/trip_L1_s0_914.xml"/>
+        <tripinfo-output.write-unfinished value="true"/>
+        <tripinfo-output.write-undeparted value="true"/>
+    </output>
+
+    <time>
+        <end value="2000"/>
+        <step-length value="1"/>
+    </time>
+
+    <processing>
+        <time-to-teleport value="600"/>
+    </processing>
+
+    <report>
+        <no-warnings value="true"/>
+        <duration-log.disable value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <random_number>
+        <seed value="0"/>
+    </random_number>
+
+</libsumoConfiguration>
+-->
+
+<snapshot type="micro" version="1.29.0" time="360.00" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/state_file.xsd">
+    <route id="!v105" state="0" edges="S2_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v108" state="0" edges="W0_J00 J00_J01 J01_J02 J02_E0"/>
+    <route id="!v115" state="0" edges="N2_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v117" state="0" edges="W0_J00 J00_J01 J01_J02 J02_N2"/>
+    <route id="!v126" state="0" edges="W0_J00 J00_J01 J01_J02 J02_N2"/>
+    <route id="!v128" state="0" edges="E0_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v132" state="0" edges="N1_J01 J01_J02 J02_E0"/>
+    <route id="!v134" state="0" edges="N1_J01 J01_J00 J00_N0"/>
+    <route id="!v136" state="0" edges="N1_J01 J01_J00 J00_W0"/>
+    <route id="!v147" state="0" edges="N1_J01 J01_J00 J00_W0"/>
+    <route id="!v148" state="0" edges="N1_J01 J01_J00 J00_N0"/>
+    <route id="!v153" state="0" edges="S0_J00 J00_J01 J01_N1"/>
+    <route id="!v164" state="0" edges="W0_J00 J00_J01 J01_J02 J02_N2"/>
+    <route id="!v165" state="0" edges="N1_J01 J01_J02 J02_S2"/>
+    <route id="!v170" state="0" edges="S1_J01 J01_J02 J02_S2"/>
+    <route id="!v171" state="0" edges="S1_J01 J01_J02 J02_E0"/>
+    <route id="!v178" state="0" edges="W0_J00 J00_J01 J01_J02 J02_N2"/>
+    <route id="!v182" state="0" edges="N2_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v184" state="0" edges="S1_J01 J01_J00 J00_N0"/>
+    <route id="!v186" state="0" edges="S0_J00 J00_J01 J01_J02 J02_E0"/>
+    <route id="!v187" state="0" edges="W0_J00 J00_J01 J01_N1"/>
+    <route id="!v189" state="0" edges="S0_J00 J00_J01 J01_J02 J02_N2"/>
+    <route id="!v195" state="0" edges="S1_J01 J01_J02 J02_E0"/>
+    <route id="!v197" state="0" edges="S2_J02 J02_J01 J01_N1"/>
+    <route id="!v198" state="0" edges="E0_J02 J02_J01 J01_J00 J00_S0"/>
+    <route id="!v203" state="0" edges="W0_J00 J00_J01 J01_J02 J02_S2"/>
+    <route id="!v206" state="0" edges="N0_J00 J00_J01 J01_S1"/>
+    <route id="!v210" state="0" edges="W0_J00 J00_J01 J01_J02 J02_E0"/>
+    <route id="!v211" state="0" edges="E0_J02 J02_J01 J01_J00 J00_N0"/>
+    <route id="!v212" state="0" edges="N2_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v221" state="0" edges="W0_J00 J00_J01 J01_J02 J02_E0"/>
+    <route id="!v226" state="0" edges="W0_J00 J00_J01 J01_J02 J02_S2"/>
+    <route id="!v228" state="0" edges="S0_J00 J00_J01 J01_N1"/>
+    <route id="!v23" state="0" edges="N0_J00 J00_J01 J01_J02 J02_E0"/>
+    <route id="!v230" state="0" edges="W0_J00 J00_J01 J01_S1"/>
+    <route id="!v233" state="0" edges="N1_J01 J01_J00 J00_W0"/>
+    <route id="!v235" state="0" edges="S0_J00 J00_J01 J01_J02 J02_N2"/>
+    <route id="!v239" state="0" edges="S1_J01 J01_J00 J00_N0"/>
+    <route id="!v242" state="0" edges="N1_J01 J01_J02 J02_S2"/>
+    <route id="!v244" state="0" edges="N1_J01 J01_J02 J02_E0"/>
+    <route id="!v249" state="0" edges="E0_J02 J02_J01 J01_J00 J00_N0"/>
+    <route id="!v255" state="0" edges="S2_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v258" state="0" edges="S2_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v259" state="0" edges="N2_J02 J02_J01 J01_J00 J00_N0"/>
+    <route id="!v262" state="0" edges="N0_J00 J00_J01 J01_S1"/>
+    <route id="!v263" state="0" edges="S1_J01 J01_J02 J02_E0"/>
+    <route id="!v270" state="0" edges="W0_J00 J00_J01 J01_J02 J02_E0"/>
+    <route id="!v273" state="0" edges="N1_J01 J01_J02 J02_N2"/>
+    <route id="!v277" state="0" edges="S2_J02 J02_J01 J01_S1"/>
+    <route id="!v284" state="0" edges="S2_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v285" state="0" edges="W0_J00 J00_J01 J01_J02 J02_E0"/>
+    <route id="!v289" state="0" edges="S0_J00 J00_J01 J01_S1"/>
+    <route id="!v293" state="0" edges="N1_J01 J01_J02 J02_E0"/>
+    <route id="!v294" state="0" edges="S2_J02 J02_J01 J01_S1"/>
+    <route id="!v295" state="0" edges="N1_J01 J01_J02 J02_S2"/>
+    <route id="!v297" state="0" edges="E0_J02 J02_J01 J01_S1"/>
+    <route id="!v300" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v301" state="0" edges="S1_J01 J01_J00 J00_W0"/>
+    <route id="!v302" state="0" edges="N1_J01 J01_J02 J02_E0"/>
+    <route id="!v303" state="0" edges="S0_J00 J00_J01 J01_S1"/>
+    <route id="!v307" state="0" edges="S1_J01 J01_J02 J02_E0"/>
+    <route id="!v308" state="0" edges="S0_J00 J00_J01 J01_S1"/>
+    <route id="!v310" state="0" edges="N1_J01 J01_J02 J02_E0"/>
+    <route id="!v314" state="0" edges="S2_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v315" state="0" edges="S0_J00 J00_N0"/>
+    <route id="!v320" state="0" edges="S2_J02 J02_J01 J01_S1"/>
+    <route id="!v322" state="0" edges="N1_J01 J01_J02 J02_E0"/>
+    <route id="!v325" state="0" edges="S1_J01 J01_J00 J00_W0"/>
+    <route id="!v326" state="0" edges="S0_J00 J00_N0"/>
+    <route id="!v327" state="0" edges="S1_J01 J01_J00 J00_W0"/>
+    <route id="!v329" state="0" edges="S1_J01 J01_J02 J02_S2"/>
+    <route id="!v331" state="0" edges="W0_J00 J00_J01 J01_J02 J02_E0"/>
+    <route id="!v332" state="0" edges="S1_J01 J01_J02 J02_S2"/>
+    <route id="!v333" state="0" edges="S0_J00 J00_N0"/>
+    <route id="!v334" state="0" edges="W0_J00 J00_J01 J01_J02 J02_N2"/>
+    <route id="!v335" state="0" edges="W0_J00 J00_J01 J01_S1"/>
+    <route id="!v336" state="0" edges="S1_J01 J01_J00 J00_N0"/>
+    <route id="!v337" state="0" edges="N2_J02 J02_S2"/>
+    <route id="!v340" state="0" edges="N2_J02 J02_E0"/>
+    <route id="!v343" state="0" edges="N1_J01 J01_J00 J00_N0"/>
+    <route id="!v345" state="0" edges="N2_J02 J02_E0"/>
+    <route id="!v348" state="0" edges="W0_J00 J00_J01 J01_J02 J02_S2"/>
+    <route id="!v349" state="0" edges="N1_J01 J01_J00 J00_W0"/>
+    <route id="!v351" state="0" edges="N1_J01 J01_J00 J00_N0"/>
+    <route id="!v352" state="0" edges="N2_J02 J02_S2"/>
+    <route id="!v353" state="0" edges="S0_J00 J00_J01 J01_J02 J02_N2"/>
+    <route id="!v354" state="0" edges="S0_J00 J00_W0"/>
+    <route id="!v355" state="0" edges="N1_J01 J01_J00 J00_W0"/>
+    <route id="!v356" state="0" edges="W0_J00 J00_J01 J01_J02 J02_N2"/>
+    <route id="!v358" state="0" edges="S2_J02 J02_J01 J01_S1"/>
+    <route id="!v359" state="0" edges="W0_J00 J00_J01 J01_S1"/>
+    <route id="!v360" state="0" edges="S0_J00 J00_N0"/>
+    <route id="!v361" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v362" state="0" edges="S0_J00 J00_N0"/>
+    <route id="!v364" state="0" edges="E0_J02 J02_J01 J01_N1"/>
+    <route id="!v365" state="0" edges="W0_J00 J00_J01 J01_N1"/>
+    <route id="!v366" state="0" edges="S0_J00 J00_W0"/>
+    <route id="!v367" state="0" edges="S0_J00 J00_W0"/>
+    <route id="!v368" state="0" edges="N2_J02 J02_S2"/>
+    <route id="!v369" state="0" edges="S0_J00 J00_J01 J01_J02 J02_E0"/>
+    <route id="!v371" state="0" edges="N2_J02 J02_E0"/>
+    <route id="!v372" state="0" edges="S1_J01 J01_J02 J02_E0"/>
+    <route id="!v374" state="0" edges="N1_J01 J01_J00 J00_N0"/>
+    <route id="!v375" state="0" edges="E0_J02 J02_S2"/>
+    <route id="!v377" state="0" edges="E0_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v378" state="0" edges="N2_J02 J02_J01 J01_J00 J00_S0"/>
+    <route id="!v379" state="0" edges="N1_J01 J01_J02 J02_S2"/>
+    <route id="!v380" state="0" edges="S1_J01 J01_J00 J00_N0"/>
+    <route id="!v382" state="0" edges="S2_J02 J02_J01 J01_N1"/>
+    <route id="!v383" state="0" edges="N1_J01 J01_J00 J00_N0"/>
+    <route id="!v384" state="0" edges="E0_J02 J02_N2"/>
+    <route id="!v385" state="0" edges="S1_J01 J01_J02 J02_S2"/>
+    <route id="!v386" state="0" edges="S0_J00 J00_J01 J01_N1"/>
+    <route id="!v387" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v388" state="0" edges="S0_J00 J00_J01 J01_S1"/>
+    <route id="!v389" state="0" edges="S1_J01 J01_J02 J02_S2"/>
+    <route id="!v390" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v392" state="0" edges="N2_J02 J02_E0"/>
+    <route id="!v393" state="0" edges="N2_J02 J02_S2"/>
+    <route id="!v394" state="0" edges="N2_J02 J02_J01 J01_S1"/>
+    <route id="!v395" state="0" edges="E0_J02 J02_N2"/>
+    <route id="!v396" state="0" edges="S2_J02 J02_J01 J01_N1"/>
+    <route id="!v397" state="0" edges="N1_J01 J01_J02 J02_E0"/>
+    <route id="!v398" state="0" edges="W0_J00 J00_J01 J01_J02 J02_S2"/>
+    <route id="!v399" state="0" edges="N2_J02 J02_E0"/>
+    <route id="!v400" state="0" edges="E0_J02 J02_N2"/>
+    <route id="!v402" state="0" edges="S2_J02 J02_J01 J01_N1"/>
+    <route id="!v403" state="0" edges="E0_J02 J02_N2"/>
+    <route id="!v406" state="0" edges="W0_J00 J00_J01 J01_J02 J02_E0"/>
+    <route id="!v407" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v408" state="0" edges="S0_J00 J00_N0"/>
+    <route id="!v409" state="0" edges="N2_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v411" state="0" edges="W0_J00 J00_J01 J01_J02 J02_E0"/>
+    <route id="!v412" state="0" edges="W0_J00 J00_J01 J01_S1"/>
+    <route id="!v413" state="0" edges="S1_J01 J01_N1"/>
+    <route id="!v414" state="0" edges="N2_J02 J02_S2"/>
+    <route id="!v415" state="0" edges="N0_J00 J00_J01 J01_J02 J02_E0"/>
+    <route id="!v416" state="0" edges="E0_J02 J02_S2"/>
+    <route id="!v417" state="0" edges="S1_J01 J01_J02 J02_S2"/>
+    <route id="!v418" state="0" edges="W0_J00 J00_N0"/>
+    <route id="!v419" state="0" edges="N1_J01 J01_J02 J02_E0"/>
+    <route id="!v420" state="0" edges="N2_J02 J02_S2"/>
+    <route id="!v421" state="0" edges="E0_J02 J02_S2"/>
+    <route id="!v422" state="0" edges="E0_J02 J02_S2"/>
+    <route id="!v424" state="0" edges="S0_J00 J00_J01 J01_S1"/>
+    <route id="!v425" state="0" edges="E0_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v426" state="0" edges="W0_J00 J00_J01 J01_S1"/>
+    <route id="!v428" state="0" edges="S0_J00 J00_N0"/>
+    <route id="!v429" state="0" edges="W0_J00 J00_J01 J01_S1"/>
+    <route id="!v430" state="0" edges="E0_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v431" state="0" edges="S0_J00 J00_N0"/>
+    <route id="!v434" state="0" edges="E0_J02 J02_J01 J01_N1"/>
+    <route id="!v436" state="0" edges="S0_J00 J00_N0"/>
+    <route id="!v437" state="0" edges="N0_J00 J00_W0"/>
+    <route id="!v438" state="0" edges="S0_J00 J00_N0"/>
+    <route id="!v439" state="0" edges="N1_J01 J01_J00 J00_S0"/>
+    <route id="!v440" state="0" edges="E0_J02 J02_N2"/>
+    <route id="!v441" state="0" edges="S2_J02 J02_N2"/>
+    <route id="!v442" state="0" edges="W0_J00 J00_J01 J01_J02 J02_N2"/>
+    <route id="!v443" state="0" edges="N1_J01 J01_J00 J00_W0"/>
+    <route id="!v444" state="0" edges="S1_J01 J01_N1"/>
+    <route id="!v445" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v446" state="0" edges="N1_J01 J01_J00 J00_N0"/>
+    <route id="!v447" state="0" edges="S2_J02 J02_N2"/>
+    <route id="!v448" state="0" edges="N2_J02 J02_S2"/>
+    <route id="!v449" state="0" edges="S0_J00 J00_N0"/>
+    <route id="!v450" state="0" edges="S1_J01 J01_J02 J02_E0"/>
+    <route id="!v451" state="0" edges="N0_J00 J00_S0"/>
+    <route id="!v452" state="0" edges="N1_J01 J01_J00 J00_N0"/>
+    <route id="!v453" state="0" edges="S1_J01 J01_J00 J00_N0"/>
+    <route id="!v454" state="0" edges="S1_J01 J01_J02 J02_E0"/>
+    <route id="!v455" state="0" edges="S1_J01 J01_J02 J02_E0"/>
+    <route id="!v456" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v457" state="0" edges="S1_J01 J01_J00 J00_W0"/>
+    <route id="!v458" state="0" edges="E0_J02 J02_J01 J01_J00 J00_S0"/>
+    <route id="!v459" state="0" edges="N0_J00 J00_J01 J01_S1"/>
+    <route id="!v460" state="0" edges="S1_J01 J01_N1"/>
+    <route id="!v461" state="0" edges="S1_J01 J01_J00 J00_S0"/>
+    <route id="!v462" state="0" edges="E0_J02 J02_J01 J01_S1"/>
+    <route id="!v463" state="0" edges="S1_J01 J01_N1"/>
+    <route id="!v464" state="0" edges="N2_J02 J02_S2"/>
+    <route id="!v465" state="0" edges="E0_J02 J02_N2"/>
+    <route id="!v466" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v467" state="0" edges="N2_J02 J02_J01 J01_N1"/>
+    <route id="!v468" state="0" edges="S0_J00 J00_N0"/>
+    <route id="!v469" state="0" edges="N2_J02 J02_S2"/>
+    <route id="!v470" state="0" edges="S0_J00 J00_J01 J01_J02 J02_N2"/>
+    <route id="!v471" state="0" edges="S2_J02 J02_E0"/>
+    <route id="!v472" state="0" edges="N1_J01 J01_J02 J02_E0"/>
+    <route id="!v473" state="0" edges="N1_J01 J01_J00 J00_S0"/>
+    <route id="!v474" state="0" edges="S2_J02 J02_N2"/>
+    <route id="!v475" state="0" edges="N1_J01 J01_J02 J02_S2"/>
+    <route id="!v476" state="0" edges="W0_J00 J00_S0"/>
+    <route id="!v477" state="0" edges="N2_J02 J02_E0"/>
+    <route id="!v478" state="0" edges="S0_J00 J00_N0"/>
+    <route id="!v479" state="0" edges="N0_J00 J00_S0"/>
+    <route id="!v48" state="0" edges="W0_J00 J00_J01 J01_J02 J02_S2"/>
+    <route id="!v480" state="0" edges="N2_J02 J02_S2"/>
+    <route id="!v481" state="0" edges="N0_J00 J00_S0"/>
+    <route id="!v482" state="0" edges="W0_J00 J00_J01 J01_S1"/>
+    <route id="!v483" state="0" edges="N2_J02 J02_E0"/>
+    <route id="!v484" state="0" edges="S1_J01 J01_J00 J00_N0"/>
+    <route id="!v485" state="0" edges="S2_J02 J02_J01 J01_N1"/>
+    <route id="!v486" state="0" edges="W0_J00 J00_J01 J01_J02 J02_E0"/>
+    <route id="!v487" state="0" edges="N0_J00 J00_S0"/>
+    <route id="!v488" state="0" edges="S1_J01 J01_J00 J00_W0"/>
+    <route id="!v489" state="0" edges="S2_J02 J02_J01 J01_S1"/>
+    <route id="!v490" state="0" edges="N2_J02 J02_S2"/>
+    <route id="!v491" state="0" edges="S1_J01 J01_J02 J02_S2"/>
+    <route id="!v492" state="0" edges="N0_J00 J00_S0"/>
+    <route id="!v493" state="0" edges="N2_J02 J02_J01 J01_N1"/>
+    <route id="!v494" state="0" edges="S1_J01 J01_J02 J02_E0"/>
+    <route id="!v495" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v496" state="0" edges="N0_J00 J00_J01 J01_S1"/>
+    <route id="!v497" state="0" edges="S1_J01 J01_N1"/>
+    <route id="!v498" state="0" edges="E0_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v499" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v500" state="0" edges="S0_J00 J00_W0"/>
+    <route id="!v501" state="0" edges="N2_J02 J02_S2"/>
+    <route id="!v502" state="0" edges="E0_J02 J02_S2"/>
+    <route id="!v503" state="0" edges="S2_J02 J02_E0"/>
+    <route id="!v504" state="0" edges="S1_J01 J01_J00 J00_W0"/>
+    <route id="!v505" state="0" edges="N0_J00 J00_J01 J01_N1"/>
+    <route id="!v506" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v507" state="0" edges="S0_J00 J00_N0"/>
+    <route id="!v508" state="0" edges="S1_J01 J01_J00 J00_W0"/>
+    <route id="!v509" state="0" edges="E0_J02 J02_J01 J01_S1"/>
+    <route id="!v510" state="0" edges="N2_J02 J02_S2"/>
+    <route id="!v511" state="0" edges="W0_J00 J00_N0"/>
+    <route id="!v512" state="0" edges="N0_J00 J00_S0"/>
+    <route id="!v513" state="0" edges="N0_J00 J00_S0"/>
+    <route id="!v514" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v515" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v516" state="0" edges="E0_J02 J02_N2"/>
+    <route id="!v517" state="0" edges="S0_J00 J00_N0"/>
+    <route id="!v518" state="0" edges="E0_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v519" state="0" edges="S0_J00 J00_N0"/>
+    <route id="!v520" state="0" edges="E0_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v521" state="0" edges="S1_J01 J01_J00 J00_S0"/>
+    <route id="!v522" state="0" edges="S2_J02 J02_N2"/>
+    <route id="!v523" state="0" edges="N2_J02 J02_S2"/>
+    <route id="!v524" state="0" edges="N0_J00 J00_S0"/>
+    <route id="!v525" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v526" state="0" edges="E0_J02 J02_N2"/>
+    <route id="!v527" state="0" edges="W0_J00 J00_J01 J01_S1"/>
+    <route id="!v528" state="0" edges="S2_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v529" state="0" edges="S0_J00 J00_N0"/>
+    <route id="!v530" state="0" edges="N1_J01 J01_J02 J02_S2"/>
+    <route id="!v531" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v532" state="0" edges="E0_J02 J02_N2"/>
+    <route id="!v533" state="0" edges="E0_J02 J02_J01 J01_S1"/>
+    <route id="!v534" state="0" edges="N0_J00 J00_S0"/>
+    <route id="!v535" state="0" edges="S1_J01 J01_J02 J02_S2"/>
+    <route id="!v536" state="0" edges="N0_J00 J00_S0"/>
+    <route id="!v537" state="0" edges="W0_J00 J00_N0"/>
+    <route id="!v538" state="0" edges="S1_J01 J01_N1"/>
+    <route id="!v539" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v540" state="0" edges="N0_J00 J00_S0"/>
+    <route id="!v541" state="0" edges="N0_J00 J00_J01 J01_N1"/>
+    <route id="!v542" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v543" state="0" edges="N2_J02 J02_J01 J01_S1"/>
+    <route id="!v544" state="0" edges="W0_J00 J00_S0"/>
+    <route id="!v545" state="0" edges="N0_J00 J00_S0"/>
+    <route id="!v546" state="0" edges="W0_J00 J00_S0"/>
+    <route id="!v547" state="0" edges="N0_J00 J00_S0"/>
+    <route id="!v548" state="0" edges="S1_J01 J01_J02 J02_E0"/>
+    <route id="!v549" state="0" edges="E0_J02 J02_S2"/>
+    <route id="!v550" state="0" edges="S2_J02 J02_N2"/>
+    <route id="!v551" state="0" edges="N0_J00 J00_W0"/>
+    <route id="!v552" state="0" edges="S2_J02 J02_N2"/>
+    <route id="!v553" state="0" edges="S0_J00 J00_W0"/>
+    <route id="!v554" state="0" edges="E0_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v555" state="0" edges="S0_J00 J00_W0"/>
+    <route id="!v556" state="0" edges="S1_J01 J01_J00 J00_S0"/>
+    <route id="!v557" state="0" edges="S2_J02 J02_N2"/>
+    <route id="!v558" state="0" edges="E0_J02 J02_J01 J01_J00 J00_S0"/>
+    <route id="!v559" state="0" edges="N2_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v56" state="0" edges="W0_J00 J00_J01 J01_N1"/>
+    <route id="!v560" state="0" edges="N1_J01 J01_J00 J00_W0"/>
+    <route id="!v561" state="0" edges="N1_J01 J01_J02 J02_E0"/>
+    <route id="!v562" state="0" edges="N2_J02 J02_J01 J01_J00 J00_N0"/>
+    <route id="!v563" state="0" edges="N2_J02 J02_S2"/>
+    <route id="!v564" state="0" edges="N0_J00 J00_W0"/>
+    <route id="!v565" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v566" state="0" edges="N0_J00 J00_S0"/>
+    <route id="!v567" state="0" edges="W0_J00 J00_J01 J01_N1"/>
+    <route id="!v568" state="0" edges="E0_J02 J02_J01 J01_J00 J00_N0"/>
+    <route id="!v569" state="0" edges="S2_J02 J02_J01 J01_N1"/>
+    <route id="!v570" state="0" edges="S1_J01 J01_J00 J00_N0"/>
+    <route id="!v571" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v572" state="0" edges="S2_J02 J02_N2"/>
+    <route id="!v573" state="0" edges="S1_J01 J01_N1"/>
+    <route id="!v574" state="0" edges="N0_J00 J00_W0"/>
+    <route id="!v575" state="0" edges="W0_J00 J00_N0"/>
+    <route id="!v576" state="0" edges="S2_J02 J02_E0"/>
+    <route id="!v577" state="0" edges="S1_J01 J01_N1"/>
+    <route id="!v578" state="0" edges="W0_J00 J00_J01 J01_J02 J02_E0"/>
+    <route id="!v579" state="0" edges="S2_J02 J02_J01 J01_J00 J00_N0"/>
+    <route id="!v580" state="0" edges="S1_J01 J01_N1"/>
+    <route id="!v581" state="0" edges="E0_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v582" state="0" edges="N1_J01 J01_J00 J00_S0"/>
+    <route id="!v583" state="0" edges="E0_J02 J02_S2"/>
+    <route id="!v584" state="0" edges="N1_J01 J01_S1"/>
+    <route id="!v585" state="0" edges="W0_J00 J00_S0"/>
+    <route id="!v586" state="0" edges="S1_J01 J01_N1"/>
+    <route id="!v587" state="0" edges="W0_J00 J00_J01 J01_S1"/>
+    <route id="!v588" state="0" edges="S0_J00 J00_N0"/>
+    <route id="!v589" state="0" edges="S1_J01 J01_N1"/>
+    <route id="!v590" state="0" edges="S0_J00 J00_N0"/>
+    <route id="!v591" state="0" edges="S0_J00 J00_J01 J01_S1"/>
+    <route id="!v592" state="0" edges="S1_J01 J01_J02 J02_E0"/>
+    <route id="!v593" state="0" edges="E0_J02 J02_N2"/>
+    <route id="!v594" state="0" edges="E0_J02 J02_S2"/>
+    <route id="!v62" state="0" edges="S2_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v74" state="0" edges="E0_J02 J02_J01 J01_J00 J00_N0"/>
+    <route id="!v75" state="0" edges="E0_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v79" state="0" edges="E0_J02 J02_J01 J01_J00 J00_W0"/>
+    <route id="!v85" state="0" edges="S0_J00 J00_J01 J01_J02 J02_N2"/>
+    <route id="!v88" state="0" edges="S2_J02 J02_J01 J01_J00 J00_S0"/>
+    <route id="!v98" state="0" edges="E0_J02 J02_J01 J01_J00 J00_N0"/>
+    <delay number="249" begin="595" end="275" depart="579.00" time="32238.00" speedFactor="1.31" decel="4.50" loaderTime="401760"/>
+    <vType id="car" length="5.00" minGap="2.50" maxSpeed="13.89" accel="2.6" decel="4.5" sigma="0.5"/>
+    <vehicle id="v23" type="car" depart="9.68" departLane="1" departSpeed="max" route="!v23" distance="1209.27 0" speedFactor="0.7493" state="22 11000 3 5.10 0 209.52 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="227.48 222.48 10.08" speed="10.08 9.46" angle="90.00" posLat="0.00" waitingTime="100000 1 29000 155000" lcStateBase="1024.00" lcState2="0 0 0 102339454 0">
+        <device id="tripinfo_v23" state="N0_J00_1 0.00 9.56 1204.17 185000 0 3 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v48" type="car" depart="26.09" departLane="1" departSpeed="max" route="!v48" distance="1198.95 0" speedFactor="0.8645" state="22 27000 3 5.10 0 209.38 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="267.46 262.46 12.00" speed="12.00 11.71" angle="180.00" posLat="0.00" waitingTime="100000 1 29000 152000" lcStateBase="8704.00" lcState2="0 0 0 120016328 0">
+        <device id="tripinfo_v48" state="W0_J00_1 0.00 12.01 1193.85 189000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v56" type="car" depart="34.29" departLane="1" departSpeed="max" route="!v56" distance="809.11 0" speedFactor="0.6844" state="22 35000 2 5.10 0 202.66 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="340.58 335.58 9.49" speed="9.49 9.07" angle="0.00" posLat="0.00" waitingTime="100000 1 43000 173000" lcStateBase="0.00" lcState2="0 0 0 94859913 0">
+        <device id="tripinfo_v56" state="W0_J00_1 0.00 9.51 804.01 184000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v62" type="car" depart="37.82" departLane="1" departSpeed="max" route="!v62" distance="1209.27 0" speedFactor="0.9644" state="22 39000 3 5.10 0 214.45 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="201.34 196.34 13.10" speed="13.10 13.02" angle="270.00" posLat="0.00" waitingTime="100000 1 25000 82000" lcStateBase="0.00" lcState2="0 0 -2219839 132524942 0">
+        <device id="tripinfo_v62" state="S2_J02_1 0.00 9.35 1204.17 185000 0 3 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v74" type="car" depart="44.00" departLane="1" departSpeed="max" route="!v74" distance="1198.95 0" speedFactor="0.8786" state="22 44000 3 5.10 0 196.99 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="234.81 229.81 11.83" speed="11.83 11.78" angle="0.00" posLat="0.00" waitingTime="100000 1 28000 88000" lcStateBase="2048.00" lcState2="0 -177846 0 118342579 0">
+        <device id="tripinfo_v74" state="E0_J02_1 0.00 9.94 1193.85 171000 0 3 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v75" type="car" depart="44.33" departLane="1" departSpeed="max" route="!v75" distance="1210.88 0" speedFactor="1.2156" state="22 45000 3 5.10 0 209.00 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="252.68 247.68 12.70" speed="12.70 13.31" angle="270.00" posLat="0.00" waitingTime="100000 1 27000 91000" lcStateBase="0.00" lcState2="0 0 -12234301 136601608 0">
+        <device id="tripinfo_v75" state="E0_J02_1 0.00 4.94 1205.78 173000 0 3 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v79" type="car" depart="47.32" departLane="1" departSpeed="max" route="!v79" distance="1210.88 0" speedFactor="1.1006" state="22 48000 3 5.10 0 207.71 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="228.91 223.91 13.39" speed="13.39 12.87" angle="270.00" posLat="0.00" waitingTime="100000 1 26000 87000" lcStateBase="10240.00" lcState2="0 0 0 136673634 0">
+        <device id="tripinfo_v79" state="E0_J02_1 0.00 8.13 1205.78 168000 0 3 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v85" type="car" depart="53.08" departLane="0" departSpeed="max" route="!v85" distance="1197.34 0" speedFactor="0.9764" state="22 54000 3 5.10 0 196.22 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="268.70 263.70 13.22" speed="13.22 13.44" angle="0.00" posLat="0.00" waitingTime="100000 1 28000 154000" lcStateBase="0.00" lcState2="0 0 0 134186580 0">
+        <device id="tripinfo_v85" state="S0_J00_0 0.00 13.56 1192.24 167000 0 3 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v88" type="car" depart="54.43" departLane="1" departSpeed="max" route="!v88" distance="1207.66 0" speedFactor="1.0351" state="22 55000 3 5.10 0 203.87 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="172.45 167.45 13.00" speed="13.00 12.95" angle="180.00" posLat="0.00" waitingTime="100000 1 24000 81000" lcStateBase="0.00" lcState2="0 0 -16484007 136011008 0">
+        <device id="tripinfo_v88" state="S2_J02_1 0.00 13.89 1202.56 173000 0 3 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v98" type="car" depart="62.68" departLane="1" departSpeed="max" route="!v98" distance="1198.95 0" speedFactor="0.8786" state="22 63000 3 5.10 0 180.42 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="205.29 200.29 11.50" speed="11.50 11.63" angle="0.00" posLat="0.00" waitingTime="100000 1 27000 79000" lcStateBase="0.00" lcState2="0 0 0 118603363 0">
+        <device id="tripinfo_v98" state="E0_J02_1 0.00 12.20 1193.85 148000 0 3 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v105" type="car" depart="66.73" departLane="1" departSpeed="max" route="!v105" distance="1209.27 0" speedFactor="0.9811" state="22 67000 3 5.10 0 192.10 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="148.84 143.84 12.39" speed="12.39 12.87" angle="270.00" posLat="0.00" waitingTime="100000 1 23000 79000" lcStateBase="1024.00" lcState2="0 859450 -5355186 132796018 0">
+        <device id="tripinfo_v105" state="S2_J02_1 0.00 8.17 1204.17 156000 0 3 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v108" type="car" depart="67.56" departLane="1" departSpeed="max" route="!v108" distance="1210.88 0" speedFactor="1.2173" state="22 68000 3 5.10 0 200.27 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="54.47 49.47 13.61" speed="13.61 12.77" angle="90.00" posLat="0.00" waitingTime="100000 1 42000 170000" lcStateBase="2048.00" lcState2="0 0 0 136244517 0">
+        <device id="tripinfo_v108" state="W0_J00_1 0.00 13.89 1205.78 167000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v115" type="car" depart="76.66" departLane="0" departSpeed="max" route="!v115" distance="1198.95 0" speedFactor="1.0497" state="22 77000 3 5.10 0 186.38 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="128.62 123.62 13.19" speed="13.19 12.99" angle="270.00" posLat="0.00" waitingTime="100000 1 22000 78000" lcStateBase="6144.00" lcState2="0 -1399464 0 132085762 0">
+        <device id="tripinfo_v115" state="N2_J02_0 0.00 13.89 1193.85 160000 0 3 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v117" type="car" depart="79.86" departLane="1" departSpeed="max" route="!v117" distance="1209.27 0" speedFactor="1.1803" state="22 80000 3 5.10 0 189.94 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="27.46 22.46 13.04" speed="13.04 12.62" angle="0.00" posLat="0.00" waitingTime="100000 1 41000 169000" lcStateBase="0.00" lcState2="0 0 -3787274 130448331 0">
+        <device id="tripinfo_v117" state="W0_J00_1 0.00 13.89 1204.17 159000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v126" type="car" depart="87.08" departLane="1" departSpeed="max" route="!v126" distance="1209.27 0" speedFactor="1.1464" state="22 88000 3 5.10 0 183.73 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="1.93 16.28 10.08" speed="10.08 10.10" angle="4.99" posLat="0.00" waitingTime="100000 1 40000 167000" lcStateBase="0.00" lcState2="0 0 -1473999 100766845 0">
+        <device id="tripinfo_v126" state="W0_J00_1 0.00 13.89 1204.17 152000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v128" type="car" depart="92.19" departLane="1" departSpeed="max" route="!v128" distance="1210.88 0" speedFactor="1.0934" state="22 93000 3 5.10 0 175.28 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="54.29 49.29 13.04" speed="13.04 13.43" angle="270.00" posLat="0.00" waitingTime="100000 1 18000 66000" lcStateBase="2048.00" lcState2="0 0 0 133929337 0">
+        <device id="tripinfo_v128" state="E0_J02_1 0.00 13.89 1205.78 146000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v132" type="car" depart="94.35" departLane="1" departSpeed="max" route="!v132" distance="809.11 0" speedFactor="0.8994" state="22 95000 2 5.10 0 182.42 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="208.14 203.14 9.49" speed="9.49 10.32" angle="90.00" posLat="0.00" waitingTime="100000 1 27000 138000" lcStateBase="512.00" lcState2="750285 0 -12313930 105845654 0">
+        <device id="tripinfo_v132" state="N1_J01_1 0.00 12.49 804.01 164000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v134" type="car" depart="95.45" departLane="0" departSpeed="max" route="!v134" distance="786.86 0" speedFactor="0.9564" state="22 96000 2 5.10 0 177.94 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="329.69 324.69 12.33" speed="12.33 13.11" angle="0.00" posLat="0.00" waitingTime="100000 1 30000 138000" lcStateBase="0.00" lcState2="0 0 0 131170370 0">
+        <device id="tripinfo_v134" state="N1_J01_0 0.00 13.28 781.76 161000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v136" type="car" depart="97.16" departLane="0" departSpeed="max" route="!v136" distance="798.79 0" speedFactor="1.1437" state="22 98000 2 5.10 0 178.77 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="338.75 333.75 13.41" speed="13.41 12.77" angle="270.00" posLat="0.00" waitingTime="100000 1 30000 137000" lcStateBase="0.00" lcState2="0 0 0 136104088 0">
+        <device id="tripinfo_v136" state="N1_J01_0 0.00 13.89 793.69 159000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v147" type="car" depart="103.96" departLane="0" departSpeed="max" route="!v147" distance="798.79 0" speedFactor="1.0535" state="22 104000 2 5.10 0 175.41 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="305.80 300.80 12.69" speed="12.69 12.94" angle="270.00" posLat="0.00" waitingTime="100000 1 29000 135000" lcStateBase="0.00" lcState2="0 0 0 135405081 0">
+        <device id="tripinfo_v147" state="N1_J01_0 0.00 13.89 793.69 157000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v148" type="car" depart="104.13" departLane="0" departSpeed="max" route="!v148" distance="786.86 0" speedFactor="0.8139" state="22 105000 2 5.10 0 160.73 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="251.66 246.66 10.20" speed="10.20 10.33" angle="0.00" posLat="0.00" waitingTime="100000 1 29000 127000" lcStateBase="1024.00" lcState2="0 0 0 108393613 0">
+        <device id="tripinfo_v148" state="N1_J01_0 0.00 11.31 781.76 143000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v153" type="car" depart="110.08" departLane="0" departSpeed="max" route="!v153" distance="797.18 0" speedFactor="1.1660" state="22 111000 2 5.10 0 164.86 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="351.58 346.58 13.57" speed="13.57 13.42" angle="0.00" posLat="0.00" waitingTime="100000 1 37000 109000" lcStateBase="0.00" lcState2="0 -16255 -8734471 136655553 0">
+        <device id="tripinfo_v153" state="S0_J00_0 0.00 13.89 792.08 148000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v164" type="car" depart="115.93" departLane="1" departSpeed="max" route="!v164" distance="1189.92 0" speedFactor="1.0788" state="22 116000 2 5.10 0 157.41 359000 0 0 0 359000 359000 359000" pos="0.46 374.66 9.08" speed="9.08 9.40" angle="89.26" posLat="0.00" waitingTime="100000 1 39000 166000" lcStateBase="0.00" lcState2="0 0 0 122322044 0">
+        <device id="tripinfo_v164" state="W0_J00_1 0.00 13.89 1184.82 131000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v165" type="car" depart="116.56" departLane="1" departSpeed="max" route="!v165" distance="797.18 0" speedFactor="1.0565" state="22 117000 2 5.10 0 164.32 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="267.68 262.68 12.78" speed="12.78 12.70" angle="180.00" posLat="0.00" waitingTime="100000 1 28000 133000" lcStateBase="12288.00" lcState2="0 0 -1162139 134646491 0">
+        <device id="tripinfo_v165" state="N1_J01_1 0.00 13.89 792.08 144000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v170" type="car" depart="120.71" departLane="0" departSpeed="max" route="!v170" distance="786.86 0" speedFactor="1.0320" state="22 121000 2 5.10 0 155.98 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="341.09 336.09 12.75" speed="12.75 13.77" angle="180.00" posLat="0.00" waitingTime="100000 1 30000 174000" lcStateBase="0.00" lcState2="0 0 0 136698770 0">
+        <device id="tripinfo_v170" state="S1_J01_0 0.00 13.89 781.76 144000 0 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v171" type="car" depart="121.00" departLane="0" departSpeed="max" route="!v171" distance="798.79 0" speedFactor="0.9716" state="22 122000 2 5.10 0 154.12 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="318.15 313.15 12.97" speed="12.97 12.81" angle="90.00" posLat="0.00" waitingTime="100000 1 30000 170000" lcStateBase="0.00" lcState2="0 0 0 130882779 0">
+        <device id="tripinfo_v171" state="S1_J01_0 0.00 10.45 793.69 140000 0 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v178" type="car" depart="125.39" departLane="1" departSpeed="max" route="!v178" distance="810.72 0" speedFactor="0.9014" state="22 126000 2 5.10 0 141.41 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="341.12 336.12 11.24" speed="11.24 12.26" angle="90.00" posLat="0.00" waitingTime="100000 1 38000 164000" lcStateBase="9.00" lcState2="0 0 0 121550958 0">
+        <device id="tripinfo_v178" state="W0_J00_1 0.00 12.52 805.62 126000 0 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v182" type="car" depart="126.80" departLane="0" departSpeed="max" route="!v182" distance="1198.95 0" speedFactor="1.0355" state="22 127000 3 5.10 0 137.30 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="108.13 103.13 13.21" speed="13.21 13.70" angle="270.00" posLat="0.00" waitingTime="100000 1 21000 73000" lcStateBase="512.00" lcState2="5677 0 0 136540230 0">
+        <device id="tripinfo_v182" state="N2_J02_0 0.00 13.89 1193.85 103000 0 3 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v184" type="car" depart="127.96" departLane="1" departSpeed="max" route="!v184" distance="797.18 0" speedFactor="1.1780" state="22 128000 2 5.10 0 163.11 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="141.36 136.36 13.14" speed="13.14 13.71" angle="0.00" posLat="0.00" waitingTime="100000 2 24000 49000 82000 200000" lcStateBase="0.00" lcState2="0 0 0 136929602 0">
+        <device id="tripinfo_v184" state="S1_J01_1 0.00 13.89 792.08 143000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v186" type="car" depart="130.79" departLane="0" departSpeed="max" route="!v186" distance="798.79 0" speedFactor="0.9471" state="22 131000 2 5.10 0 142.75 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="315.50 310.50 12.63" speed="12.63 12.31" angle="90.00" posLat="0.00" waitingTime="100000 1 36000 105000" lcStateBase="9.00" lcState2="0 0 0 128575937 0">
+        <device id="tripinfo_v186" state="S0_J00_0 0.00 13.16 793.69 125000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v187" type="car" depart="131.14" departLane="1" departSpeed="max" route="!v187" distance="809.11 0" speedFactor="0.8727" state="22 132000 2 5.10 0 145.28 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="175.39 170.39 11.00" speed="11.00 11.99" angle="0.00" posLat="0.00" waitingTime="100000 1 31000 71000" lcStateBase="0.00" lcState2="0 0 0 118907352 0">
+        <device id="tripinfo_v187" state="W0_J00_1 0.00 12.12 804.01 127000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v189" type="car" depart="132.41" departLane="0" departSpeed="max" route="!v189" distance="798.79 0" speedFactor="0.9407" state="22 133000 2 5.10 0 142.58 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="291.13 286.13 13.04" speed="13.04 12.35" angle="90.00" posLat="0.00" waitingTime="100000 1 35000 102000" lcStateBase="9.00" lcState2="0 0 0 130374549 0">
+        <device id="tripinfo_v189" state="S0_J00_0 0.00 13.07 793.69 123000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v195" type="car" depart="134.60" departLane="0" departSpeed="max" route="!v195" distance="798.79 0" speedFactor="1.1047" state="22 135000 2 5.10 0 155.09 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="154.89 149.89 13.87" speed="13.87 13.25" angle="90.00" posLat="0.00" waitingTime="100000 2 23000 51000 82000 192000" lcStateBase="0.00" lcState2="299972 0 0 138704270 0">
+        <device id="tripinfo_v195" state="S1_J01_0 0.00 13.89 793.69 138000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v197" type="car" depart="135.18" departLane="1" departSpeed="max" route="!v197" distance="408.95 0" speedFactor="1.0228" state="22 136000 1 5.10 49000 166.10 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="378.20 373.20 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 2 0 49000 92000 193000" lcStateBase="9225.00" lcState2="0 0 0 520911 0">
+        <device id="tripinfo_v197" state="S2_J02_1 0.00 13.89 403.85 150000 1 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v198" type="car" depart="136.96" departLane="1" departSpeed="max" route="!v198" distance="1209.27 0" speedFactor="0.9445" state="22 137000 3 5.10 0 128.64 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="12.99 7.99 9.81" speed="9.81 8.25" angle="180.00" posLat="0.00" waitingTime="100000 1 17000 62000" lcStateBase="0.00" lcState2="0 0 -3742682 98147461 0">
+        <device id="tripinfo_v198" state="E0_J02_1 0.00 13.12 1204.17 106000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v203" type="car" depart="140.36" departLane="1" departSpeed="max" route="!v203" distance="810.72 0" speedFactor="1.0225" state="22 141000 2 5.10 0 146.28 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="190.57 185.57 12.72" speed="12.72 12.65" angle="90.00" posLat="0.00" waitingTime="100000 1 30000 70000" lcStateBase="9.00" lcState2="0 0 -1622612 135646342 0">
+        <device id="tripinfo_v203" state="W0_J00_1 0.00 10.11 805.62 123000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v206" type="car" depart="143.80" departLane="1" departSpeed="max" route="!v206" distance="797.18 0" speedFactor="1.0379" state="22 144000 2 5.10 0 129.32 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="377.95 372.95 13.40" speed="13.40 12.94" angle="180.00" posLat="0.00" waitingTime="100000 1 39000 140000" lcStateBase="0.00" lcState2="0 0 0 135094381 0">
+        <device id="tripinfo_v206" state="N0_J00_1 0.00 10.33 792.08 107000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v210" type="car" depart="145.17" departLane="1" departSpeed="max" route="!v210" distance="810.72 0" speedFactor="0.9675" state="22 146000 2 5.10 0 141.02 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="161.68 156.68 13.02" speed="13.02 12.92" angle="90.00" posLat="0.00" waitingTime="100000 1 29000 68000" lcStateBase="9.00" lcState2="0 0 0 132212878 0">
+        <device id="tripinfo_v210" state="W0_J00_1 0.00 13.44 805.62 118000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v211" type="car" depart="145.23" departLane="1" departSpeed="max" route="!v211" distance="1198.95 0" speedFactor="1.0490" state="22 146000 3 5.10 0 113.90 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="169.38 164.38 13.55" speed="13.55 13.37" angle="0.00" posLat="0.00" waitingTime="100000 1 25000 58000" lcStateBase="2048.00" lcState2="0 0 0 136709025 0">
+        <device id="tripinfo_v211" state="E0_J02_1 0.00 10.32 1193.85 89000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v212" type="car" depart="146.24" departLane="0" departSpeed="max" route="!v212" distance="1198.95 0" speedFactor="0.8949" state="22 147000 3 5.10 0 109.47 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="69.91 64.91 11.83" speed="11.83 11.74" angle="270.00" posLat="0.00" waitingTime="100000 1 20000 68000" lcStateBase="1024.00" lcState2="0 0 -4801875 119935630 0">
+        <device id="tripinfo_v212" state="N2_J02_0 0.00 12.43 1193.85 78000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v221" type="car" depart="151.89" departLane="1" departSpeed="max" route="!v221" distance="810.72 0" speedFactor="1.0239" state="22 152000 2 5.10 0 139.02 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="138.67 133.67 12.45" speed="12.45 13.26" angle="90.00" posLat="0.00" waitingTime="100000 1 28000 67000" lcStateBase="4105.00" lcState2="0 0 0 131847437 0">
+        <device id="tripinfo_v221" state="W0_J00_1 0.00 13.89 805.62 116000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v226" type="car" depart="153.41" departLane="1" departSpeed="max" route="!v226" distance="810.72 0" speedFactor="1.0412" state="22 154000 2 5.10 0 138.28 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="121.17 116.17 12.90" speed="12.90 12.70" angle="90.00" posLat="0.00" waitingTime="100000 1 27000 65000" lcStateBase="1545.00" lcState2="0 0 0 135797573 0">
+        <device id="tripinfo_v226" state="W0_J00_1 0.00 13.89 805.62 115000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v228" type="car" depart="154.39" departLane="0" departSpeed="max" route="!v228" distance="797.18 0" speedFactor="0.9619" state="22 155000 2 5.10 0 124.03 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="254.92 249.92 12.70" speed="12.70 13.02" angle="0.00" posLat="0.00" waitingTime="100000 1 33000 101000" lcStateBase="0.00" lcState2="0 0 0 129920740 0">
+        <device id="tripinfo_v228" state="S0_J00_0 0.00 13.36 792.08 103000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v230" type="car" depart="155.18" departLane="1" departSpeed="max" route="!v230" distance="798.79 0" speedFactor="0.9860" state="22 156000 2 5.10 0 127.80 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="224.23 219.23 13.21" speed="13.21 12.55" angle="180.00" posLat="0.00" waitingTime="100000 2 35000 63000 99000 175000" lcStateBase="0.00" lcState2="0 0 0 132547622 0">
+        <device id="tripinfo_v230" state="W0_J00_1 0.00 13.70 793.69 104000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v233" type="car" depart="157.61" departLane="0" departSpeed="max" route="!v233" distance="798.79 0" speedFactor="0.8231" state="22 158000 2 5.10 0 110.53 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="230.07 225.07 11.00" speed="11.00 10.81" angle="270.00" posLat="0.00" waitingTime="100000 1 28000 125000" lcStateBase="9216.00" lcState2="0 0 0 112257543 0">
+        <device id="tripinfo_v233" state="N1_J01_0 0.00 11.43 793.69 97000 0 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v235" type="car" depart="158.94" departLane="0" departSpeed="max" route="!v235" distance="798.79 0" speedFactor="1.0886" state="22 159000 2 5.10 0 124.37 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="250.73 245.73 13.15" speed="13.15 13.20" angle="90.00" posLat="0.00" waitingTime="100000 1 32000 99000" lcStateBase="9.00" lcState2="0 0 0 135675001 0">
+        <device id="tripinfo_v235" state="S0_J00_0 0.00 13.89 793.69 102000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v239" type="car" depart="160.77" departLane="1" departSpeed="max" route="!v239" distance="797.18 0" speedFactor="1.1084" state="22 161000 2 5.10 0 132.20 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="109.09 104.09 12.69" speed="12.69 12.96" angle="0.00" posLat="0.00" waitingTime="100000 2 23000 35000 75000 170000" lcStateBase="0.00" lcState2="0 0 0 132172808 0">
+        <device id="tripinfo_v239" state="S1_J01_1 0.00 13.89 792.08 107000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v242" type="car" depart="162.68" departLane="1" departSpeed="max" route="!v242" distance="797.18 0" speedFactor="1.1238" state="22 163000 2 5.10 0 120.07 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="244.31 239.31 12.12" speed="12.12 12.75" angle="180.00" posLat="0.00" waitingTime="100000 1 27000 121000" lcStateBase="0.00" lcState2="1292488 0 0 134927212 0">
+        <device id="tripinfo_v242" state="N1_J01_1 0.00 13.89 792.08 101000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v244" type="car" depart="163.28" departLane="1" departSpeed="max" route="!v244" distance="809.11 0" speedFactor="0.9502" state="22 164000 2 5.10 0 116.83 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="219.80 214.80 11.95" speed="11.95 13.09" angle="90.00" posLat="0.00" waitingTime="100000 1 26000 116000" lcStateBase="6144.00" lcState2="0 -192 0 130030288 0">
+        <device id="tripinfo_v244" state="N1_J01_1 0.00 10.94 804.01 94000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v249" type="car" depart="165.71" departLane="1" departSpeed="max" route="!v249" distance="410.56 0" speedFactor="0.9742" state="22 166000 1 5.10 81000 135.09 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="378.20 373.20 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 1 0 81000" lcStateBase="10249.00" lcState2="0 0 0 20143 0">
+        <device id="tripinfo_v249" state="E0_J02_1 0.00 13.53 405.46 120000 1 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v255" type="car" depart="168.59" departLane="1" departSpeed="max" route="!v255" distance="408.95 0" speedFactor="1.0992" state="22 169000 1 5.10 40000 134.28 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="363.20 358.20 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 2 0 40000 86000 160000" lcStateBase="10249.00" lcState2="0 0 -1422478 1540700 0">
+        <device id="tripinfo_v255" state="S2_J02_1 0.00 13.89 403.85 114000 1 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v258" type="car" depart="170.22" departLane="1" departSpeed="max" route="!v258" distance="408.95 0" speedFactor="0.8983" state="22 171000 1 5.10 35000 126.23 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="355.70 350.70 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 2 0 35000 85000 159000" lcStateBase="12297.00" lcState2="0 0 -4149447 2407644 0">
+        <device id="tripinfo_v258" state="S2_J02_1 0.00 12.48 403.85 109000 1 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v259" type="car" depart="171.79" departLane="0" departSpeed="max" route="!v259" distance="1187.02 0" speedFactor="0.9320" state="22 172000 3 5.10 0 80.66 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="183.54 178.54 11.62" speed="11.62 11.98" angle="0.00" posLat="0.00" waitingTime="100000 1 26000 63000" lcStateBase="1058.00" lcState2="2663514 0 0 119880286 0">
+        <device id="tripinfo_v259" state="N2_J02_0 0.00 12.95 1181.92 54000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v262" type="car" depart="173.09" departLane="1" departSpeed="max" route="!v262" distance="797.18 0" speedFactor="0.7356" state="22 174000 2 5.10 0 97.82 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="81.60 76.60 9.33" speed="9.33 10.04" angle="180.00" posLat="0.00" waitingTime="100000 1 62000 143000" lcStateBase="0.00" lcState2="0 0 0 99736754 0">
+        <device id="tripinfo_v262" state="N0_J00_1 0.00 10.22 792.08 81000 0 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v263" type="car" depart="174.84" departLane="0" departSpeed="max" route="!v263" distance="798.79 0" speedFactor="1.1864" state="22 175000 2 5.10 0 117.03 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="131.48 126.48 13.72" speed="13.72 13.30" angle="90.00" posLat="0.00" waitingTime="100000 2 22000 48000 81000 152000" lcStateBase="0.00" lcState2="176890 0 0 137198944 0">
+        <device id="tripinfo_v263" state="S1_J01_0 0.00 13.89 793.69 97000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v270" type="car" depart="177.51" departLane="1" departSpeed="max" route="!v270" distance="810.72 0" speedFactor="1.0426" state="22 178000 2 5.10 0 115.86 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="99.20 94.20 13.84" speed="13.84 13.80" angle="90.00" posLat="0.00" waitingTime="100000 2 26000 63000 97000 154000" lcStateBase="2057.00" lcState2="0 0 0 138408656 0">
+        <device id="tripinfo_v270" state="W0_J00_1 0.00 13.89 805.62 94000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v273" type="car" depart="178.06" departLane="1" departSpeed="max" route="!v273" distance="807.50 0" speedFactor="0.9814" state="22 179000 2 5.10 0 105.75 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="192.72 187.72 13.63" speed="13.63 12.43" angle="0.00" posLat="0.00" waitingTime="100000 1 25000 111000" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v273" state="N1_J01_1 0.00 13.63 802.40 86000 0 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v277" type="car" depart="180.89" departLane="1" departSpeed="max" route="!v277" distance="408.95 0" speedFactor="0.9353" state="22 181000 1 5.10 33000 119.51 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="348.19 343.19 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 2 0 33000 84000 150000" lcStateBase="9.00" lcState2="0 485520 -9199910 2743130 0">
+        <device id="tripinfo_v277" state="S2_J02_1 0.00 12.99 403.85 99000 1 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v284" type="car" depart="186.90" departLane="1" departSpeed="max" route="!v284" distance="408.95 0" speedFactor="1.2178" state="22 187000 1 5.10 32000 118.13 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="340.69 335.69 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 2 0 32000 82000 147000" lcStateBase="9.00" lcState2="0 0 0 3142401 0">
+        <device id="tripinfo_v284" state="S2_J02_1 0.00 13.89 403.85 97000 1 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v285" type="car" depart="187.30" departLane="1" departSpeed="max" route="!v285" distance="810.72 0" speedFactor="0.7963" state="22 188000 2 5.10 0 93.53 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="51.28 46.28 10.87" speed="10.87 11.00" angle="90.00" posLat="0.00" waitingTime="100000 2 25000 56000 95000 137000" lcStateBase="9.00" lcState2="0 0 0 109899811 0">
+        <device id="tripinfo_v285" state="W0_J00_1 0.00 11.06 805.62 73000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v289" type="car" depart="189.19" departLane="0" departSpeed="max" route="!v289" distance="786.86 0" speedFactor="0.8244" state="22 190000 2 5.10 0 75.24 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="275.99 270.99 10.96" speed="10.96 11.30" angle="180.00" posLat="0.00" waitingTime="100000 1 38000 89000" lcStateBase="9216.00" lcState2="0 0 0 112690987 0">
+        <device id="tripinfo_v289" state="S0_J00_0 0.00 11.45 781.76 51000 0 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v293" type="car" depart="192.95" departLane="1" departSpeed="max" route="!v293" distance="809.11 0" speedFactor="1.0866" state="22 193000 2 5.10 0 94.76 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="178.36 173.36 13.70" speed="13.70 13.62" angle="90.00" posLat="0.00" waitingTime="100000 1 24000 107000" lcStateBase="0.00" lcState2="144638 0 -2850012 137041062 0">
+        <device id="tripinfo_v293" state="N1_J01_1 0.00 13.89 804.01 83000 0 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v294" type="car" depart="195.37" departLane="1" departSpeed="max" route="!v294" distance="408.95 0" speedFactor="1.0095" state="22 196000 1 5.10 29000 109.33 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="333.19 328.19 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 2 0 29000 81000 141000" lcStateBase="9.00" lcState2="0 0 -4039442 3559981 0">
+        <device id="tripinfo_v294" state="S2_J02_1 0.00 13.89 403.85 89000 1 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v295" type="car" depart="196.90" departLane="1" departSpeed="max" route="!v295" distance="0.00 0" speedFactor="0.9909" state="22 197000 0 5.10 129000 134.14 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="388.60 383.60 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 129000" lcStateBase="10249.00" lcState2="0 0 0 113 0">
+        <device id="tripinfo_v295" state="N1_J01_1 0.00 13.76 -5.10 129000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v297" type="car" depart="197.64" departLane="1" departSpeed="max" route="!v297" distance="410.56 0" speedFactor="1.0369" state="22 198000 1 5.10 80000 105.12 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="370.70 365.70 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 1 0 80000" lcStateBase="10249.00" lcState2="0 0 0 23366 0">
+        <device id="tripinfo_v297" state="E0_J02_1 0.00 13.89 405.46 90000 1 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v300" type="car" depart="198.22" departLane="1" departSpeed="max" route="!v300" distance="0.00 0" speedFactor="1.1938" state="22 199000 0 5.10 128000 132.93 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="381.10 376.10 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 128000" lcStateBase="12297.00" lcState2="0 0 0 131 0">
+        <device id="tripinfo_v300" state="N1_J01_1 0.00 13.89 -5.10 128000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v301" type="car" depart="198.32" departLane="1" departSpeed="max" route="!v301" distance="788.15 0" speedFactor="1.1704" state="22 199000 1 5.10 0 101.91 359000 0 0 0 358000 358000 358000" pos="18.34 13.34 12.73" speed="12.73 10.65" angle="277.72" posLat="0.00" waitingTime="100000 2 16000 32000 71000 133000" lcStateBase="0.00" lcState2="0 0 -1440164 126063762 0">
+        <device id="tripinfo_v301" state="S1_J01_1 0.00 13.89 783.05 78000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v302" type="car" depart="198.50" departLane="1" departSpeed="max" route="!v302" distance="0.00 0" speedFactor="0.9041" state="22 200000 0 5.10 125000 129.66 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="373.60 368.60 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 125000" lcStateBase="12297.00" lcState2="0 0 0 171 0">
+        <device id="tripinfo_v302" state="N1_J01_1 0.00 11.06 -5.10 125000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v303" type="car" depart="198.79" departLane="0" departSpeed="max" route="!v303" distance="786.86 0" speedFactor="1.0800" state="22 199000 2 5.10 0 81.05 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="294.89 289.89 12.69" speed="12.69 13.18" angle="180.00" posLat="0.00" waitingTime="100000 1 37000 88000" lcStateBase="0.00" lcState2="0 0 -10187105 133232974 0">
+        <device id="tripinfo_v303" state="S0_J00_0 0.00 13.89 781.76 51000 0 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v307" type="car" depart="202.10" departLane="0" departSpeed="max" route="!v307" distance="798.79 0" speedFactor="1.0109" state="22 203000 2 5.10 0 90.21 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="107.07 102.07 12.73" speed="12.73 13.55" angle="90.00" posLat="0.00" waitingTime="100000 2 21000 46000 80000 126000" lcStateBase="0.00" lcState2="323706 0 0 134688798 0">
+        <device id="tripinfo_v307" state="S1_J01_0 0.00 13.89 793.69 71000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v308" type="car" depart="202.39" departLane="0" departSpeed="max" route="!v308" distance="786.86 0" speedFactor="1.1120" state="22 203000 2 5.10 0 79.29 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="272.00 267.00 12.78" speed="12.78 13.22" angle="180.00" posLat="0.00" waitingTime="100000 1 36000 86000" lcStateBase="10240.00" lcState2="0 0 0 136938940 0">
+        <device id="tripinfo_v308" state="S0_J00_0 0.00 13.89 781.76 50000 0 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v310" type="car" depart="204.34" departLane="1" departSpeed="max" route="!v310" distance="0.00 0" speedFactor="1.0497" state="22 205000 0 5.10 124000 128.01 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="366.10 361.10 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 124000" lcStateBase="12297.00" lcState2="0 0 0 217 0">
+        <device id="tripinfo_v310" state="N1_J01_1 0.00 13.89 -5.10 124000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v314" type="car" depart="206.92" departLane="1" departSpeed="max" route="!v314" distance="408.95 0" speedFactor="0.9874" state="22 207000 1 5.10 27000 98.16 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="325.69 320.69 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 2 0 27000 79000 129000" lcStateBase="9.00" lcState2="0 0 -1876097 4668839 0">
+        <device id="tripinfo_v314" state="S2_J02_1 0.00 13.71 403.85 77000 1 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v315" type="car" depart="207.39" departLane="1" departSpeed="max" route="!v315" distance="0.00 0" speedFactor="0.7864" state="22 208000 0 5.10 106000 115.89 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="388.60 383.60 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 106000" lcStateBase="10249.00" lcState2="0 0 0 1271 0">
+        <device id="tripinfo_v315" state="S0_J00_1 0.00 10.92 -5.10 106000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v320" type="car" depart="211.13" departLane="1" departSpeed="max" route="!v320" distance="408.95 0" speedFactor="0.9648" state="22 212000 1 5.10 25000 92.50 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="318.19 313.19 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 2 0 25000 78000 124000" lcStateBase="9.00" lcState2="0 0 -6046134 5631221 0">
+        <device id="tripinfo_v320" state="S2_J02_1 0.00 13.40 403.85 71000 1 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v322" type="car" depart="211.37" departLane="1" departSpeed="max" route="!v322" distance="0.00 0" speedFactor="0.7656" state="22 212000 0 5.10 109000 113.76 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="358.59 353.59 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 109000" lcStateBase="12297.00" lcState2="0 0 -5058763 801 0">
+        <device id="tripinfo_v322" state="N1_J01_1 0.00 10.63 -5.10 109000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v325" type="car" depart="212.98" departLane="1" departSpeed="max" route="!v325" distance="408.95 0" speedFactor="0.9931" state="22 213000 1 5.10 0 88.61 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="375.08 370.08 11.76" speed="11.76 9.34" angle="270.00" posLat="0.00" waitingTime="100000 2 15000 30000 70000 119000" lcStateBase="9.00" lcState2="0 0 -3284032 124758190 0">
+        <device id="tripinfo_v325" state="S1_J01_1 0.00 13.79 403.85 64000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v326" type="car" depart="213.13" departLane="1" departSpeed="max" route="!v326" distance="0.00 0" speedFactor="0.9745" state="22 214000 0 5.10 104000 117.22 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="381.10 376.10 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 104000" lcStateBase="10249.00" lcState2="0 0 0 1463 0">
+        <device id="tripinfo_v326" state="S0_J00_1 0.00 13.54 -5.10 104000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v327" type="car" depart="213.14" departLane="1" departSpeed="max" route="!v327" distance="408.95 0" speedFactor="0.9235" state="22 214000 1 5.10 0 85.41 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="352.98 347.98 10.01" speed="10.01 12.17" angle="270.00" posLat="0.00" waitingTime="100000 2 13000 27000 69000 118000" lcStateBase="9.00" lcState2="0 0 -4083044 120148356 0">
+        <device id="tripinfo_v327" state="S1_J01_1 0.00 10.97 403.85 63000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v329" type="car" depart="215.58" departLane="0" departSpeed="max" route="!v329" distance="786.86 0" speedFactor="0.9482" state="22 216000 2 5.10 0 67.20 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="198.43 193.43 12.33" speed="12.33 12.83" angle="180.00" posLat="0.00" waitingTime="100000 2 26000 41000 79000 113000" lcStateBase="0.00" lcState2="0 0 0 129243952 0">
+        <device id="tripinfo_v329" state="S1_J01_0 0.00 13.17 781.76 49000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v331" type="car" depart="216.02" departLane="1" departSpeed="max" route="!v331" distance="810.72 0" speedFactor="0.9098" state="22 217000 2 5.10 0 77.52 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="9.25 4.25 12.52" speed="12.52 10.98" angle="90.00" posLat="0.00" waitingTime="100000 2 23000 55000 93000 114000" lcStateBase="9.00" lcState2="0 0 0 125205075 0">
+        <device id="tripinfo_v331" state="W0_J00_1 0.00 12.64 805.62 53000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v332" type="car" depart="216.55" departLane="0" departSpeed="max" route="!v332" distance="786.86 0" speedFactor="0.9253" state="22 217000 2 5.10 0 67.07 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="163.55 158.55 11.92" speed="11.92 12.12" angle="180.00" posLat="0.00" waitingTime="100000 2 25000 37000 78000 110000" lcStateBase="0.00" lcState2="0 0 0 125378354 0">
+        <device id="tripinfo_v332" state="S1_J01_0 0.00 9.94 781.76 44000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v333" type="car" depart="216.72" departLane="1" departSpeed="max" route="!v333" distance="0.00 0" speedFactor="0.8582" state="22 217000 0 5.10 103000 111.09 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="373.60 368.60 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 103000" lcStateBase="10249.00" lcState2="0 0 0 1744 0">
+        <device id="tripinfo_v333" state="S0_J00_1 0.00 11.92 -5.10 103000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v334" type="car" depart="216.75" departLane="1" departSpeed="max" route="!v334" distance="789.76 0" speedFactor="0.9250" state="22 218000 1 5.10 0 79.23 359000 0 0 0 359000 359000 359000" pos="9.00 4.00 11.13" speed="11.13 9.62" angle="90.00" posLat="0.00" waitingTime="100000 2 22000 52000 92000 112000" lcStateBase="0.00" lcState2="0 0 0 106254047 0">
+        <device id="tripinfo_v334" state="W0_J00_1 0.00 10.01 784.66 50000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v335" type="car" depart="217.36" departLane="1" departSpeed="max" route="!v335" distance="798.79 0" speedFactor="0.9051" state="22 219000 2 5.10 0 62.16 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="173.19 168.19 12.15" speed="12.15 11.75" angle="180.00" posLat="0.00" waitingTime="100000 2 34000 46000 91000 110000" lcStateBase="0.00" lcState2="0 0 0 123148919 0">
+        <device id="tripinfo_v335" state="W0_J00_1 0.00 5.62 793.69 31000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v336" type="car" depart="217.57" departLane="1" departSpeed="max" route="!v336" distance="797.18 0" speedFactor="0.9689" state="22 218000 2 5.10 0 75.92 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="69.15 64.15 12.45" speed="12.45 12.76" angle="0.00" posLat="0.00" waitingTime="100000 1 68000 115000" lcStateBase="0.00" lcState2="0 0 0 128093439 0">
+        <device id="tripinfo_v336" state="S1_J01_1 0.00 13.46 792.08 47000 0 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v337" type="car" depart="218.87" departLane="1" departSpeed="max" route="!v337" distance="0.00 0" speedFactor="1.0638" state="22 219000 0 5.10 108000 112.39 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="388.60 383.60 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 108000" lcStateBase="10249.00" lcState2="0 0 -2278247 1135 0">
+        <device id="tripinfo_v337" state="N2_J02_1 0.00 13.89 -5.10 108000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v340" type="car" depart="219.95" departLane="1" departSpeed="max" route="!v340" distance="0.00 0" speedFactor="0.9663" state="22 220000 0 5.10 106000 110.99 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="381.10 376.10 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 106000" lcStateBase="10249.00" lcState2="0 3550181 -8303124 1358 0">
+        <device id="tripinfo_v340" state="N2_J02_1 0.00 10.23 -5.10 106000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v343" type="car" depart="221.92" departLane="0" departSpeed="max" route="!v343" distance="0.00 0" speedFactor="0.9570" state="22 222000 0 5.10 105000 108.15 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="388.60 383.60 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 105000" lcStateBase="9225.00" lcState2="0 0 0 1713 0">
+        <device id="tripinfo_v343" state="N1_J01_0 0.00 13.29 -5.10 105000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v345" type="car" depart="223.69" departLane="1" departSpeed="max" route="!v345" distance="0.00 0" speedFactor="0.9816" state="22 224000 0 5.10 103000 107.97 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="373.60 368.60 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 103000" lcStateBase="12297.00" lcState2="0 0 -6089105 1748 0">
+        <device id="tripinfo_v345" state="N2_J02_1 0.00 13.63 -5.10 103000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v348" type="car" depart="225.75" departLane="1" departSpeed="max" route="!v348" distance="410.56 0" speedFactor="0.8682" state="22 226000 1 5.10 0 68.94 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="367.06 362.06 9.19" speed="9.19 8.08" angle="90.00" posLat="0.00" waitingTime="100000 2 21000 49000 89000 107000" lcStateBase="9.00" lcState2="0 0 0 104803712 0">
+        <device id="tripinfo_v348" state="W0_J00_1 0.00 12.06 405.46 46000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v349" type="car" depart="226.67" departLane="0" departSpeed="max" route="!v349" distance="0.00 0" speedFactor="1.0215" state="22 227000 0 5.10 100000 104.93 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="381.10 376.10 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 100000" lcStateBase="8713.00" lcState2="0 0 0 2527 0">
+        <device id="tripinfo_v349" state="N1_J01_0 0.00 13.89 -5.10 100000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v351" type="car" depart="230.07" departLane="0" departSpeed="max" route="!v351" distance="0.00 0" speedFactor="0.7256" state="22 231000 0 5.10 87000 91.44 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="373.60 368.60 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 87000" lcStateBase="8713.00" lcState2="0 0 0 8054 0">
+        <device id="tripinfo_v351" state="N1_J01_0 0.00 10.08 -5.10 87000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v352" type="car" depart="230.62" departLane="1" departSpeed="max" route="!v352" distance="0.00 0" speedFactor="1.1579" state="22 231000 0 5.10 99000 102.01 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="366.10 361.10 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 99000" lcStateBase="12297.00" lcState2="0 0 -3419440 3398 0">
+        <device id="tripinfo_v352" state="N2_J02_1 0.00 13.89 -5.10 99000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v353" type="car" depart="231.97" departLane="0" departSpeed="max" route="!v353" distance="0.00 0" speedFactor="0.9441" state="22 232000 0 5.10 95000 97.76 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="388.60 383.60 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 95000" lcStateBase="9225.00" lcState2="0 0 0 5015 0">
+        <device id="tripinfo_v353" state="S0_J00_0 0.00 13.11 -5.10 95000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v354" type="car" depart="233.85" departLane="1" departSpeed="max" route="!v354" distance="0.00 0" speedFactor="1.0890" state="22 234000 0 5.10 96000 99.01 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="366.10 361.10 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 96000" lcStateBase="10249.00" lcState2="0 0 0 4510 0">
+        <device id="tripinfo_v354" state="S0_J00_1 0.00 13.89 -5.10 96000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v355" type="car" depart="236.02" departLane="0" departSpeed="max" route="!v355" distance="0.00 0" speedFactor="0.7846" state="22 237000 0 5.10 85000 88.88 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="366.10 361.10 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 85000" lcStateBase="8713.00" lcState2="0 0 0 11825 0">
+        <device id="tripinfo_v355" state="N1_J01_0 0.00 10.90 -5.10 85000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v356" type="car" depart="236.58" departLane="1" departSpeed="max" route="!v356" distance="410.56 0" speedFactor="0.9916" state="22 237000 1 5.10 0 67.28 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="348.19 343.19 7.97" speed="7.97 11.36" angle="90.00" posLat="0.00" waitingTime="100000 2 20000 47000 88000 100000" lcStateBase="9.00" lcState2="0 0 0 110171990 0">
+        <device id="tripinfo_v356" state="W0_J00_1 0.00 13.77 405.46 39000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v358" type="car" depart="237.69" departLane="1" departSpeed="max" route="!v358" distance="408.95 0" speedFactor="1.0713" state="22 239000 1 5.10 22000 68.03 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="310.69 305.69 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 2 0 22000 74000 99000" lcStateBase="9.00" lcState2="0 0 -3851318 9391608 0">
+        <device id="tripinfo_v358" state="S2_J02_1 0.00 11.34 403.85 47000 1 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v359" type="car" depart="238.73" departLane="1" departSpeed="max" route="!v359" distance="798.79 0" speedFactor="0.8468" state="22 239000 2 5.10 0 40.43 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="131.98 126.98 10.79" speed="10.79 11.41" angle="180.00" posLat="0.00" waitingTime="100000 2 33000 38000 87000 93000" lcStateBase="0.00" lcState2="0 0 0 115713851 0">
+        <device id="tripinfo_v359" state="W0_J00_1 0.00 11.76 793.69 11000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v360" type="car" depart="239.45" departLane="1" departSpeed="max" route="!v360" distance="0.00 0" speedFactor="0.9818" state="22 240000 0 5.10 89000 93.08 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="358.59 353.59 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 89000" lcStateBase="12297.00" lcState2="0 0 0 8415 0">
+        <device id="tripinfo_v360" state="S0_J00_1 0.00 13.64 -5.10 89000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v361" type="car" depart="240.06" departLane="1" departSpeed="max" route="!v361" distance="0.00 0" speedFactor="1.0758" state="22 241000 0 5.10 87000 93.09 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="351.09 346.09 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 87000" lcStateBase="12297.00" lcState2="0 0 -227133 8597 0">
+        <device id="tripinfo_v361" state="N1_J01_1 0.00 13.89 -5.10 87000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v362" type="car" depart="241.01" departLane="1" departSpeed="max" route="!v362" distance="0.00 0" speedFactor="1.0049" state="22 242000 0 5.10 86000 92.09 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="351.09 346.09 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 86000" lcStateBase="10249.00" lcState2="0 0 0 9679 0">
+        <device id="tripinfo_v362" state="S0_J00_1 0.00 13.89 -5.10 86000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v364" type="car" depart="243.26" departLane="1" departSpeed="max" route="!v364" distance="0.00 0" speedFactor="0.9255" state="22 244000 0 5.10 80000 85.17 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="388.60 383.60 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 1 0 80000" lcStateBase="10249.00" lcState2="0 0 -7305873 18910 0">
+        <device id="tripinfo_v364" state="E0_J02_1 0.00 12.86 -5.10 80000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v365" type="car" depart="243.86" departLane="1" departSpeed="max" route="!v365" distance="809.11 0" speedFactor="0.9025" state="22 244000 2 5.10 0 48.20 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="25.60 20.60 11.24" speed="11.24 10.14" angle="0.00" posLat="0.00" waitingTime="100000 2 23000 44000 86000 91000" lcStateBase="0.00" lcState2="0 0 -5703217 112437913 0">
+        <device id="tripinfo_v365" state="W0_J00_1 0.00 12.54 804.01 26000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v366" type="car" depart="244.25" departLane="1" departSpeed="max" route="!v366" distance="0.00 0" speedFactor="0.8746" state="22 245000 0 5.10 80000 86.14 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="343.59 338.59 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 80000" lcStateBase="9.00" lcState2="0 0 0 15906 0">
+        <device id="tripinfo_v366" state="S0_J00_1 0.00 12.15 -5.10 80000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v367" type="car" depart="244.37" departLane="1" departSpeed="max" route="!v367" distance="0.00 0" speedFactor="1.1543" state="22 246000 0 5.10 78000 89.17 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="336.09 331.09 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 78000" lcStateBase="9.00" lcState2="0 6597571 -3389068 18659 0">
+        <device id="tripinfo_v367" state="S0_J00_1 0.00 8.22 -5.10 78000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v368" type="car" depart="244.72" departLane="1" departSpeed="max" route="!v368" distance="0.00 0" speedFactor="1.0333" state="22 245000 0 5.10 84000 88.55 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="358.59 353.59 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 84000" lcStateBase="9.00" lcState2="0 0 -3324275 13911 0">
+        <device id="tripinfo_v368" state="N2_J02_1 0.00 13.89 -5.10 84000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v369" type="car" depart="244.97" departLane="0" departSpeed="max" route="!v369" distance="0.00 0" speedFactor="1.0875" state="22 245000 0 5.10 83000 86.93 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="381.10 376.10 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 83000" lcStateBase="9225.00" lcState2="0 0 0 16642 0">
+        <device id="tripinfo_v369" state="S0_J00_0 0.00 13.89 -5.10 83000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v371" type="car" depart="245.83" departLane="1" departSpeed="max" route="!v371" distance="0.00 0" speedFactor="0.8577" state="22 246000 0 5.10 81000 83.96 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="351.09 346.09 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 81000" lcStateBase="9.00" lcState2="0 0 -13113403 20407 0">
+        <device id="tripinfo_v371" state="N2_J02_1 0.00 10.70 -5.10 81000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v372" type="car" depart="245.84" departLane="0" departSpeed="max" route="!v372" distance="798.79 0" speedFactor="0.8933" state="22 246000 2 5.10 0 42.89 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="69.69 64.69 11.18" speed="11.18 11.51" angle="90.00" posLat="0.00" waitingTime="100000 2 19000 37000 77000 81000" lcStateBase="1024.00" lcState2="0 0 0 119553849 0">
+        <device id="tripinfo_v372" state="S1_J01_0 0.00 12.41 793.69 22000 0 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v374" type="car" depart="246.78" departLane="0" departSpeed="max" route="!v374" distance="0.00 0" speedFactor="0.9356" state="22 247000 0 5.10 80000 84.80 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="358.59 353.59 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 80000" lcStateBase="8713.00" lcState2="0 0 0 19583 0">
+        <device id="tripinfo_v374" state="N1_J01_0 0.00 13.00 -5.10 80000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v375" type="car" depart="247.20" departLane="1" departSpeed="max" route="!v375" distance="0.00 0" speedFactor="0.8702" state="22 248000 0 5.10 77000 79.89 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="381.10 376.10 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 1 0 77000" lcStateBase="10249.00" lcState2="0 0 -12301303 31422 0">
+        <device id="tripinfo_v375" state="E0_J02_1 0.00 12.09 -5.10 77000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v377" type="car" depart="248.15" departLane="1" departSpeed="max" route="!v377" distance="0.00 0" speedFactor="0.9656" state="22 249000 0 5.10 73000 82.53 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="373.60 368.60 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 1 0 73000" lcStateBase="10249.00" lcState2="0 2595763 -2041786 36035 0">
+        <device id="tripinfo_v377" state="E0_J02_1 0.00 8.68 -5.10 73000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v378" type="car" depart="249.61" departLane="0" departSpeed="max" route="!v378" distance="0.00 0" speedFactor="1.1005" state="22 250000 0 5.10 77000 81.39 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="388.60 383.60 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 77000" lcStateBase="9225.00" lcState2="0 0 0 31121 0">
+        <device id="tripinfo_v378" state="N2_J02_0 0.00 13.89 -5.10 77000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v379" type="car" depart="251.35" departLane="1" departSpeed="max" route="!v379" distance="0.00 0" speedFactor="0.9132" state="22 252000 0 5.10 76000 80.31 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="343.59 338.59 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 76000" lcStateBase="12297.00" lcState2="0 0 -1512007 30644 0">
+        <device id="tripinfo_v379" state="N1_J01_1 0.00 12.68 -5.10 76000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v380" type="car" depart="251.40" departLane="1" departSpeed="max" route="!v380" distance="797.18 0" speedFactor="1.0128" state="22 252000 2 5.10 0 45.79 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="43.48 38.48 13.66" speed="13.66 11.39" angle="0.00" posLat="0.00" waitingTime="100000 1 65000 84000" lcStateBase="0.00" lcState2="0 0 0 136610261 0">
+        <device id="tripinfo_v380" state="S1_J01_1 0.00 13.89 792.08 19000 0 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v382" type="car" depart="255.01" departLane="1" departSpeed="max" route="!v382" distance="408.95 0" speedFactor="1.1107" state="22 256000 1 5.10 13000 46.74 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="370.70 365.70 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 2 0 13000 70000 84000" lcStateBase="9225.00" lcState2="0 0 0 26926702 0">
+        <device id="tripinfo_v382" state="S2_J02_1 0.00 13.89 403.85 27000 1 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v383" type="car" depart="255.98" departLane="0" departSpeed="max" route="!v383" distance="0.00 0" speedFactor="1.0506" state="22 256000 0 5.10 74000 78.09 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="351.09 346.09 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 74000" lcStateBase="8713.00" lcState2="0 0 0 40993 0">
+        <device id="tripinfo_v383" state="N1_J01_0 0.00 13.89 -5.10 74000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v384" type="car" depart="257.89" departLane="0" departSpeed="max" route="!v384" distance="0.00 0" speedFactor="1.0456" state="22 258000 0 5.10 69000 73.39 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="388.60 383.60 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 1 0 69000" lcStateBase="9225.00" lcState2="0 0 0 69849 0">
+        <device id="tripinfo_v384" state="E0_J02_0 0.00 13.89 -5.10 69000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v385" type="car" depart="258.16" departLane="0" departSpeed="max" route="!v385" distance="786.86 0" speedFactor="0.9587" state="22 259000 2 5.10 0 29.61 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="130.78 125.78 12.09" speed="12.09 12.06" angle="180.00" posLat="0.00" waitingTime="100000 1 24000 33000" lcStateBase="0.00" lcState2="0 0 0 130802030 0">
+        <device id="tripinfo_v385" state="S1_J01_0 0.00 13.32 781.76 9000 0 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v386" type="car" depart="258.29" departLane="0" departSpeed="max" route="!v386" distance="0.00 0" speedFactor="0.9329" state="22 259000 0 5.10 68000 71.56 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="373.60 368.60 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 68000" lcStateBase="9225.00" lcState2="0 0 0 78168 0">
+        <device id="tripinfo_v386" state="S0_J00_0 0.00 12.96 -5.10 68000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v387" type="car" depart="258.59" departLane="1" departSpeed="max" route="!v387" distance="0.00 0" speedFactor="0.8789" state="22 259000 0 5.10 69000 72.89 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="336.09 331.09 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 69000" lcStateBase="12297.00" lcState2="0 0 -6858693 64892 0">
+        <device id="tripinfo_v387" state="N1_J01_1 0.00 12.21 -5.10 69000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v388" type="car" depart="259.72" departLane="0" departSpeed="max" route="!v388" distance="0.00 0" speedFactor="0.8826" state="22 260000 0 5.10 63000 69.55 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="366.10 361.10 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 63000" lcStateBase="9225.00" lcState2="0 0 0 100429 0">
+        <device id="tripinfo_v388" state="S0_J00_0 0.00 10.40 -5.10 63000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v389" type="car" depart="259.80" departLane="0" departSpeed="max" route="!v389" distance="786.86 0" speedFactor="0.9283" state="22 260000 2 5.10 0 29.37 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="92.24 87.24 12.15" speed="12.15 12.10" angle="180.00" posLat="0.00" waitingTime="100000 1 23000 31000" lcStateBase="0.00" lcState2="0 0 0 122292183 0">
+        <device id="tripinfo_v389" state="S1_J01_0 0.00 10.26 781.76 8000 0 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v390" type="car" depart="259.84" departLane="1" departSpeed="max" route="!v390" distance="0.00 0" speedFactor="0.9045" state="22 260000 0 5.10 67000 73.25 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="328.59 323.59 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 67000" lcStateBase="12297.00" lcState2="0 2371537 -7993569 73898 0">
+        <device id="tripinfo_v390" state="N1_J01_1 0.00 8.71 -5.10 67000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v392" type="car" depart="261.28" departLane="1" departSpeed="max" route="!v392" distance="0.00 0" speedFactor="0.9888" state="22 262000 0 5.10 68000 72.35 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="343.59 338.59 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 68000" lcStateBase="9.00" lcState2="0 0 -1170460 74648 0">
+        <device id="tripinfo_v392" state="N2_J02_1 0.00 13.73 -5.10 68000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v393" type="car" depart="261.58" departLane="1" departSpeed="max" route="!v393" distance="0.00 0" speedFactor="1.0037" state="22 263000 0 5.10 66000 72.17 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="336.09 331.09 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 66000" lcStateBase="9.00" lcState2="0 -2245195 0 84740 0">
+        <device id="tripinfo_v393" state="N2_J02_1 0.00 10.44 -5.10 66000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v394" type="car" depart="261.73" departLane="0" departSpeed="max" route="!v394" distance="0.00 0" speedFactor="0.9542" state="22 262000 0 5.10 65000 68.63 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="381.10 376.10 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 65000" lcStateBase="9225.00" lcState2="0 0 0 109806 0">
+        <device id="tripinfo_v394" state="N2_J02_0 0.00 13.25 -5.10 65000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v395" type="car" depart="263.10" departLane="0" departSpeed="max" route="!v395" distance="0.00 0" speedFactor="1.0580" state="22 264000 0 5.10 64000 67.93 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="381.10 376.10 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 1 0 64000" lcStateBase="9225.00" lcState2="0 0 0 122285 0">
+        <device id="tripinfo_v395" state="E0_J02_0 0.00 13.89 -5.10 64000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v396" type="car" depart="266.83" departLane="1" departSpeed="max" route="!v396" distance="408.95 0" speedFactor="1.0251" state="22 267000 1 5.10 11000 36.20 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="363.20 358.20 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 2 0 11000 69000 76000" lcStateBase="9225.00" lcState2="0 0 0 32565293 0">
+        <device id="tripinfo_v396" state="S2_J02_1 0.00 13.89 403.85 18000 1 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v397" type="car" depart="267.58" departLane="1" departSpeed="max" route="!v397" distance="0.00 0" speedFactor="0.8200" state="22 268000 0 5.10 58000 63.26 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="321.09 316.09 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 58000" lcStateBase="12297.00" lcState2="0 0 0 166466 0">
+        <device id="tripinfo_v397" state="N1_J01_1 0.00 11.39 -5.10 58000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v398" type="car" depart="267.69" departLane="1" departSpeed="max" route="!v398" distance="0.00 0" speedFactor="1.0046" state="22 268000 0 5.10 59000 63.39 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="388.60 383.60 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 1 0 59000" lcStateBase="12297.00" lcState2="0 0 0 194919 0">
+        <device id="tripinfo_v398" state="W0_J00_1 0.00 13.89 -5.10 59000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v399" type="car" depart="267.80" departLane="1" departSpeed="max" route="!v399" distance="0.00 0" speedFactor="0.9059" state="22 268000 0 5.10 60000 65.29 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="328.59 323.59 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 60000" lcStateBase="4105.00" lcState2="0 0 -6256642 150058 0">
+        <device id="tripinfo_v399" state="N2_J02_1 0.00 12.58 -5.10 60000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v400" type="car" depart="268.72" departLane="0" departSpeed="max" route="!v400" distance="0.00 0" speedFactor="0.9955" state="22 269000 0 5.10 60000 63.35 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="373.60 368.60 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 1 0 60000" lcStateBase="9225.00" lcState2="0 0 0 195630 0">
+        <device id="tripinfo_v400" state="E0_J02_0 0.00 13.83 -5.10 60000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v402" type="car" depart="269.43" departLane="1" departSpeed="max" route="!v402" distance="408.95 0" speedFactor="0.9696" state="22 271000 1 5.10 5000 30.66 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="355.70 350.70 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 2 0 5000 66000 70000" lcStateBase="8713.00" lcState2="0 0 0 53444263 0">
+        <device id="tripinfo_v402" state="S2_J02_1 0.00 10.16 403.85 9000 1 2 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v403" type="car" depart="270.64" departLane="0" departSpeed="max" route="!v403" distance="0.00 0" speedFactor="1.0053" state="22 271000 0 5.10 57000 62.01 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="366.10 361.10 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 1 0 57000" lcStateBase="9225.00" lcState2="0 0 0 222937 0">
+        <device id="tripinfo_v403" state="E0_J02_0 0.00 13.89 -5.10 57000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v406" type="car" depart="271.88" departLane="1" departSpeed="max" route="!v406" distance="0.00 0" speedFactor="1.0024" state="22 272000 0 5.10 55000 59.93 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="381.10 376.10 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 1 0 55000" lcStateBase="10249.00" lcState2="0 0 0 282042 0">
+        <device id="tripinfo_v406" state="W0_J00_1 0.00 13.89 -5.10 55000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v407" type="car" depart="272.89" departLane="1" departSpeed="max" route="!v407" distance="0.00 0" speedFactor="1.1360" state="22 273000 0 5.10 56000 63.79 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="313.59 308.59 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 56000" lcStateBase="12297.00" lcState2="0 0 0 199614 0">
+        <device id="tripinfo_v407" state="N1_J01_1 0.00 13.89 -5.10 56000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v408" type="car" depart="273.60" departLane="1" departSpeed="max" route="!v408" distance="0.00 0" speedFactor="0.8797" state="22 274000 0 5.10 55000 58.53 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="328.59 323.59 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 55000" lcStateBase="9.00" lcState2="0 0 -3252071 287426 0">
+        <device id="tripinfo_v408" state="S0_J00_1 0.00 12.22 -5.10 55000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v409" type="car" depart="273.79" departLane="0" departSpeed="max" route="!v409" distance="0.00 0" speedFactor="1.0198" state="22 274000 0 5.10 54000 58.47 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="373.60 368.60 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 54000" lcStateBase="8713.00" lcState2="0 0 0 340690 0">
+        <device id="tripinfo_v409" state="N2_J02_0 0.00 13.89 -5.10 54000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v411" type="car" depart="275.63" departLane="1" departSpeed="max" route="!v411" distance="0.00 0" speedFactor="0.9865" state="22 276000 0 5.10 52000 56.11 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="373.60 368.60 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 1 0 52000" lcStateBase="9.00" lcState2="0 0 0 422405 0">
+        <device id="tripinfo_v411" state="W0_J00_1 0.00 13.70 -5.10 52000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v412" type="car" depart="276.35" departLane="1" departSpeed="max" route="!v412" distance="0.00 0" speedFactor="0.9032" state="22 277000 0 5.10 48000 53.22 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="366.10 361.10 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 1 0 48000" lcStateBase="9.00" lcState2="0 0 0 558957 0">
+        <device id="tripinfo_v412" state="W0_J00_1 0.00 9.95 -5.10 48000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v413" type="car" depart="276.75" departLane="1" departSpeed="max" route="!v413" distance="0.00 0" speedFactor="0.7822" state="22 277000 0 5.10 43000 46.70 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="388.60 383.60 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 43000" lcStateBase="10249.00" lcState2="0 0 -7521941 955643 0">
+        <device id="tripinfo_v413" state="S1_J01_1 0.00 10.86 -5.10 43000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v414" type="car" depart="277.19" departLane="1" departSpeed="max" route="!v414" distance="0.00 0" speedFactor="1.1440" state="22 278000 0 5.10 54000 58.25 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="321.09 316.09 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 54000" lcStateBase="4105.00" lcState2="0 0 0 334881 0">
+        <device id="tripinfo_v414" state="N2_J02_1 0.00 13.89 -5.10 54000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v415" type="car" depart="277.20" departLane="1" departSpeed="max" route="!v415" distance="408.95 0" speedFactor="1.1978" state="22 278000 1 5.10 0 27.74 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="330.71 325.71 10.66" speed="10.66 10.68" angle="90.00" posLat="0.00" waitingTime="100000 1 23000 24000" lcStateBase="9.00" lcState2="0 0 0 106811542 0">
+        <device id="tripinfo_v415" state="N0_J00_1 0.00 13.89 403.85 1000 0 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v416" type="car" depart="277.94" departLane="1" departSpeed="max" route="!v416" distance="0.00 0" speedFactor="1.0151" state="22 278000 0 5.10 52000 55.01 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="366.10 361.10 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 1 0 52000" lcStateBase="10249.00" lcState2="0 0 -4469988 473530 0">
+        <device id="tripinfo_v416" state="E0_J02_1 0.00 13.89 -5.10 52000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v417" type="car" depart="278.19" departLane="0" departSpeed="max" route="!v417" distance="786.86 0" speedFactor="1.0320" state="22 279000 2 5.10 0 17.57 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="66.37 61.37 13.23" speed="13.23 13.44" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 134190589 0">
+        <device id="tripinfo_v417" state="S1_J01_0 0.00 13.89 781.76 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v418" type="car" depart="279.57" departLane="1" departSpeed="max" route="!v418" distance="0.00 0" speedFactor="0.8952" state="22 280000 0 5.10 46000 50.57 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="358.59 353.59 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 1 0 46000" lcStateBase="9.00" lcState2="0 0 -3322541 704786 0">
+        <device id="tripinfo_v418" state="W0_J00_1 0.00 12.43 -5.10 46000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v419" type="car" depart="280.47" departLane="1" departSpeed="max" route="!v419" distance="0.00 0" speedFactor="0.8603" state="22 281000 0 5.10 49000 52.81 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="306.09 301.09 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 49000" lcStateBase="10249.00" lcState2="0 0 0 515202 0">
+        <device id="tripinfo_v419" state="N1_J01_1 0.00 11.95 -5.10 49000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v420" type="car" depart="280.91" departLane="1" departSpeed="max" route="!v420" distance="0.00 0" speedFactor="1.1935" state="22 281000 0 5.10 52000 55.79 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="313.59 308.59 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 52000" lcStateBase="4105.00" lcState2="0 0 -1121142 430598 0">
+        <device id="tripinfo_v420" state="N2_J02_1 0.00 13.89 -5.10 52000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v421" type="car" depart="281.09" departLane="1" departSpeed="max" route="!v421" distance="0.00 0" speedFactor="1.0602" state="22 282000 0 5.10 47000 51.55 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="358.59 353.59 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 1 0 47000" lcStateBase="10249.00" lcState2="0 0 -3304172 670510 0">
+        <device id="tripinfo_v421" state="E0_J02_1 0.00 13.89 -5.10 47000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v422" type="car" depart="281.11" departLane="1" departSpeed="max" route="!v422" distance="0.00 0" speedFactor="1.0145" state="22 283000 0 5.10 45000 51.09 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="351.09 346.09 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 1 0 45000" lcStateBase="10249.00" lcState2="0 2427236 -6365637 773188 0">
+        <device id="tripinfo_v422" state="E0_J02_1 0.00 10.66 -5.10 45000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v424" type="car" depart="281.92" departLane="0" departSpeed="max" route="!v424" distance="0.00 0" speedFactor="0.9711" state="22 282000 0 5.10 46000 50.79 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="358.59 353.59 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 46000" lcStateBase="8713.00" lcState2="0 0 0 725598 0">
+        <device id="tripinfo_v424" state="S0_J00_0 0.00 13.49 -5.10 46000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v425" type="car" depart="282.75" departLane="1" departSpeed="max" route="!v425" distance="0.00 0" speedFactor="1.1067" state="22 284000 0 5.10 43000 50.63 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="343.59 338.59 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 1 0 43000" lcStateBase="9.00" lcState2="0 0 -4053195 879918 0">
+        <device id="tripinfo_v425" state="E0_J02_1 0.00 7.71 -5.10 43000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v426" type="car" depart="283.08" departLane="1" departSpeed="max" route="!v426" distance="0.00 0" speedFactor="0.9776" state="22 284000 0 5.10 44000 49.52 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="351.09 346.09 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 1 0 44000" lcStateBase="9.00" lcState2="0 0 0 856082 0">
+        <device id="tripinfo_v426" state="W0_J00_1 0.00 13.58 -5.10 44000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v428" type="car" depart="284.45" departLane="1" departSpeed="max" route="!v428" distance="0.00 0" speedFactor="1.1327" state="22 285000 0 5.10 48000 51.25 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="321.09 316.09 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 48000" lcStateBase="9.00" lcState2="0 0 0 691082 0">
+        <device id="tripinfo_v428" state="S0_J00_1 0.00 13.89 -5.10 48000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v429" type="car" depart="284.65" departLane="1" departSpeed="max" route="!v429" distance="0.00 0" speedFactor="1.0653" state="22 285000 0 5.10 42000 49.63 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="343.59 338.59 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 1 0 42000" lcStateBase="9.00" lcState2="0 0 0 961804 0">
+        <device id="tripinfo_v429" state="W0_J00_1 0.00 10.54 -5.10 42000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v430" type="car" depart="285.44" departLane="1" departSpeed="max" route="!v430" distance="0.00 0" speedFactor="0.9112" state="22 286000 0 5.10 42000 46.85 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="336.09 331.09 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 1 0 42000" lcStateBase="9.00" lcState2="0 0 -2485322 1105883 0">
+        <device id="tripinfo_v430" state="E0_J02_1 0.00 7.66 -5.10 42000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v431" type="car" depart="287.40" departLane="1" departSpeed="max" route="!v431" distance="0.00 0" speedFactor="0.9698" state="22 288000 0 5.10 44000 48.10 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="313.59 308.59 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 44000" lcStateBase="9.00" lcState2="0 0 0 952374 0">
+        <device id="tripinfo_v431" state="S0_J00_1 0.00 13.47 -5.10 44000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v434" type="car" depart="288.41" departLane="1" departSpeed="max" route="!v434" distance="0.00 0" speedFactor="0.8992" state="22 289000 0 5.10 38000 44.10 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="328.59 323.59 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 1 0 38000" lcStateBase="9.00" lcState2="0 0 -1547069 1338270 0">
+        <device id="tripinfo_v434" state="E0_J02_1 0.00 12.49 -5.10 38000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v436" type="car" depart="294.52" departLane="1" departSpeed="max" route="!v436" distance="0.00 0" speedFactor="1.1882" state="22 295000 0 5.10 38000 42.33 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="306.09 301.09 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 38000" lcStateBase="9.00" lcState2="0 0 0 1776478 0">
+        <device id="tripinfo_v436" state="S0_J00_1 0.00 13.89 -5.10 38000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v437" type="car" depart="297.34" departLane="0" departSpeed="max" route="!v437" distance="0.00 0" speedFactor="1.0920" state="22 298000 0 5.10 31000 33.39 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="388.60 383.60 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 31000" lcStateBase="9225.00" lcState2="0 0 0 4539378 0">
+        <device id="tripinfo_v437" state="N0_J00_0 0.00 13.89 -5.10 31000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v438" type="car" depart="298.11" departLane="1" departSpeed="max" route="!v438" distance="0.00 0" speedFactor="1.0543" state="22 299000 0 5.10 35000 38.87 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="298.59 293.59 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 35000" lcStateBase="9.00" lcState2="0 0 0 2515499 0">
+        <device id="tripinfo_v438" state="S0_J00_1 0.00 13.89 -5.10 35000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v439" type="car" depart="298.23" departLane="0" departSpeed="max" route="!v439" distance="0.00 0" speedFactor="1.2075" state="22 299000 0 5.10 31000 35.63 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="343.59 338.59 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 31000" lcStateBase="8713.00" lcState2="0 0 0 3708383 0">
+        <device id="tripinfo_v439" state="N1_J01_0 0.00 13.89 -5.10 31000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v440" type="car" depart="298.53" departLane="0" departSpeed="max" route="!v440" distance="0.00 0" speedFactor="1.0078" state="22 299000 0 5.10 30000 34.55 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="358.59 353.59 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 1 0 30000" lcStateBase="9225.00" lcState2="0 0 0 4099129 0">
+        <device id="tripinfo_v440" state="E0_J02_0 0.00 13.89 -5.10 30000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v441" type="car" depart="300.45" departLane="1" departSpeed="max" route="!v441" distance="0.00 0" speedFactor="1.0312" state="22 301000 0 5.10 26000 30.39 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="388.60 383.60 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 26000" lcStateBase="12297.00" lcState2="0 0 0 6435265 0">
+        <device id="tripinfo_v441" state="S2_J02_1 0.00 13.89 -5.10 26000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v442" type="car" depart="301.52" departLane="1" departSpeed="max" route="!v442" distance="0.00 0" speedFactor="1.1807" state="22 302000 0 5.10 29000 33.17 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="336.09 331.09 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 1 0 29000" lcStateBase="9.00" lcState2="0 0 0 4540745 0">
+        <device id="tripinfo_v442" state="W0_J00_1 0.00 13.89 -5.10 29000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v443" type="car" depart="306.04" departLane="0" departSpeed="max" route="!v443" distance="0.00 0" speedFactor="1.0970" state="22 307000 0 5.10 26000 28.17 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="336.09 331.09 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 26000" lcStateBase="8713.00" lcState2="0 0 0 7853587 0">
+        <device id="tripinfo_v443" state="N1_J01_0 0.00 13.89 -5.10 26000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v444" type="car" depart="306.51" departLane="1" departSpeed="max" route="!v444" distance="0.00 0" speedFactor="1.0145" state="22 307000 0 5.10 21000 24.93 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="381.10 376.10 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 21000" lcStateBase="10249.00" lcState2="0 0 -2255641 11457777 0">
+        <device id="tripinfo_v444" state="S1_J01_1 0.00 13.89 -5.10 21000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v445" type="car" depart="307.94" departLane="1" departSpeed="max" route="!v445" distance="0.00 0" speedFactor="0.9975" state="22 308000 0 5.10 27000 29.82 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="298.59 293.59 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 27000" lcStateBase="9.00" lcState2="0 0 0 6598077 0">
+        <device id="tripinfo_v445" state="N1_J01_1 0.00 13.86 -5.10 27000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v446" type="car" depart="307.97" departLane="0" departSpeed="max" route="!v446" distance="0.00 0" speedFactor="0.9087" state="22 308000 0 5.10 20000 25.37 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="328.59 323.59 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 20000" lcStateBase="8713.00" lcState2="0 0 0 10381565 0">
+        <device id="tripinfo_v446" state="N1_J01_0 0.00 10.94 -5.10 20000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v447" type="car" depart="308.03" departLane="1" departSpeed="max" route="!v447" distance="0.00 0" speedFactor="0.9975" state="22 309000 0 5.10 18000 22.86 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="381.10 376.10 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 18000" lcStateBase="10249.00" lcState2="0 0 0 14180200 0">
+        <device id="tripinfo_v447" state="S2_J02_1 0.00 13.86 -5.10 18000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v448" type="car" depart="308.80" departLane="1" departSpeed="max" route="!v448" distance="0.00 0" speedFactor="1.0404" state="22 309000 0 5.10 25000 28.33 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="306.09 301.09 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 25000" lcStateBase="4105.00" lcState2="0 0 0 7767806 0">
+        <device id="tripinfo_v448" state="N2_J02_1 0.00 13.89 -5.10 25000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v449" type="car" depart="308.81" departLane="1" departSpeed="max" route="!v449" distance="0.00 0" speedFactor="1.0605" state="22 309000 0 5.10 25000 29.41 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="291.09 286.09 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 25000" lcStateBase="9.00" lcState2="0 0 0 6723664 0">
+        <device id="tripinfo_v449" state="S0_J00_1 0.00 13.89 -5.10 25000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v450" type="car" depart="308.91" departLane="0" departSpeed="max" route="!v450" distance="0.00 0" speedFactor="0.9118" state="22 309000 0 5.10 15000 19.72 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="388.60 383.60 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 15000" lcStateBase="9225.00" lcState2="0 0 0 18081618 0">
+        <device id="tripinfo_v450" state="S1_J01_0 0.00 12.66 -5.10 15000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v451" type="car" depart="310.16" departLane="1" departSpeed="max" route="!v451" distance="0.00 0" speedFactor="0.9485" state="22 311000 0 5.10 15000 18.89 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="388.60 383.60 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 15000" lcStateBase="10249.00" lcState2="0 0 -2633798 21014979 0">
+        <device id="tripinfo_v451" state="N0_J00_1 0.00 13.17 -5.10 15000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v452" type="car" depart="310.54" departLane="0" departSpeed="max" route="!v452" distance="0.00 0" speedFactor="0.7659" state="22 311000 0 5.10 15000 18.30 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="321.09 316.09 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 15000" lcStateBase="8713.00" lcState2="0 0 0 18084713 0">
+        <device id="tripinfo_v452" state="N1_J01_0 0.00 10.64 -5.10 15000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v453" type="car" depart="311.12" departLane="1" departSpeed="max" route="!v453" distance="0.00 0" speedFactor="1.0276" state="22 312000 0 5.10 17000 20.47 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="373.60 368.60 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 17000" lcStateBase="12297.00" lcState2="0 0 0 17961049 0">
+        <device id="tripinfo_v453" state="S1_J01_1 0.00 13.89 -5.10 17000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v454" type="car" depart="311.38" departLane="0" departSpeed="max" route="!v454" distance="0.00 0" speedFactor="1.1064" state="22 312000 0 5.10 14000 19.93 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="381.10 376.10 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 14000" lcStateBase="9225.00" lcState2="0 0 0 20947096 0">
+        <device id="tripinfo_v454" state="S1_J01_0 0.00 13.89 -5.10 14000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v455" type="car" depart="311.99" departLane="0" departSpeed="max" route="!v455" distance="0.00 0" speedFactor="0.8980" state="22 313000 0 5.10 12000 16.46 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="373.60 368.60 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 12000" lcStateBase="8713.00" lcState2="0 0 0 26128881 0">
+        <device id="tripinfo_v455" state="S1_J01_0 0.00 11.12 -5.10 12000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v456" type="car" depart="312.01" departLane="1" departSpeed="max" route="!v456" distance="0.00 0" speedFactor="1.0374" state="22 313000 0 5.10 21000 25.41 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="291.09 286.09 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 21000" lcStateBase="9.00" lcState2="0 0 0 10545275 0">
+        <device id="tripinfo_v456" state="N1_J01_1 0.00 13.89 -5.10 21000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v457" type="car" depart="312.10" departLane="1" departSpeed="max" route="!v457" distance="0.00 0" speedFactor="1.0942" state="22 313000 0 5.10 15000 20.01 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="366.10 361.10 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 15000" lcStateBase="9.00" lcState2="0 0 0 21082848 0">
+        <device id="tripinfo_v457" state="S1_J01_1 0.00 10.13 -5.10 15000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v458" type="car" depart="312.83" departLane="1" departSpeed="max" route="!v458" distance="0.00 0" speedFactor="1.0054" state="22 313000 0 5.10 21000 23.25 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="321.09 316.09 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 1 0 21000" lcStateBase="9.00" lcState2="0 0 0 13092920 0">
+        <device id="tripinfo_v458" state="E0_J02_1 0.00 13.89 -5.10 21000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v459" type="car" depart="313.26" departLane="1" departSpeed="max" route="!v459" distance="0.00 0" speedFactor="1.0806" state="22 314000 0 5.10 13000 17.93 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="381.10 376.10 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 13000" lcStateBase="9.00" lcState2="0 0 0 24429019 0">
+        <device id="tripinfo_v459" state="N0_J00_1 0.00 13.89 -5.10 13000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v460" type="car" depart="313.38" departLane="1" departSpeed="max" route="!v460" distance="0.00 0" speedFactor="1.0113" state="22 314000 0 5.10 13000 19.55 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="358.59 353.59 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 13000" lcStateBase="9.00" lcState2="0 -111889 -75157 24105535 0">
+        <device id="tripinfo_v460" state="S1_J01_1 0.00 5.24 -5.10 13000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v461" type="car" depart="313.48" departLane="1" departSpeed="max" route="!v461" distance="0.00 0" speedFactor="1.0529" state="22 316000 0 5.10 10000 18.09 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="351.09 346.09 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 10000" lcStateBase="9.00" lcState2="0 0 -1771833 27342609 0">
+        <device id="tripinfo_v461" state="S1_J01_1 0.00 5.21 -5.10 10000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v462" type="car" depart="314.40" departLane="1" departSpeed="max" route="!v462" distance="0.00 0" speedFactor="1.0826" state="22 315000 0 5.10 19000 21.79 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="313.59 308.59 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 1 0 19000" lcStateBase="9.00" lcState2="0 0 0 15228993 0">
+        <device id="tripinfo_v462" state="E0_J02_1 0.00 13.89 -5.10 19000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v463" type="car" depart="315.43" departLane="1" departSpeed="max" route="!v463" distance="0.00 0" speedFactor="0.9059" state="22 318000 0 5.10 8000 14.10 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="343.59 338.59 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 8000" lcStateBase="9.00" lcState2="0 0 -9546071 36771962 0">
+        <device id="tripinfo_v463" state="S1_J01_1 0.00 5.81 -5.10 8000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v464" type="car" depart="316.16" departLane="1" departSpeed="max" route="!v464" distance="0.00 0" speedFactor="0.9383" state="22 317000 0 5.10 15000 19.48 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="298.59 293.59 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 15000" lcStateBase="12297.00" lcState2="0 0 -1286052 18597095 0">
+        <device id="tripinfo_v464" state="N2_J02_1 0.00 13.03 -5.10 15000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v465" type="car" depart="317.29" departLane="0" departSpeed="max" route="!v465" distance="0.00 0" speedFactor="1.0598" state="22 318000 0 5.10 11000 16.09 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="351.09 346.09 0.00" speed="0.00 0.00" angle="270.00" posLat="0.00" waitingTime="100000 1 0 11000" lcStateBase="9225.00" lcState2="0 0 0 28690161 0">
+        <device id="tripinfo_v465" state="E0_J02_0 0.00 13.89 -5.10 11000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v466" type="car" depart="318.75" departLane="1" departSpeed="max" route="!v466" distance="0.00 0" speedFactor="0.9722" state="22 319000 0 5.10 16000 19.38 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="283.58 278.58 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 16000" lcStateBase="9.00" lcState2="0 0 0 19245816 0">
+        <device id="tripinfo_v466" state="N1_J01_1 0.00 13.50 -5.10 16000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v467" type="car" depart="320.31" departLane="0" departSpeed="max" route="!v467" distance="0.00 0" speedFactor="0.8832" state="22 321000 0 5.10 5000 8.57 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="366.10 361.10 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 5000" lcStateBase="8713.00" lcState2="0 0 0 55537921 0">
+        <device id="tripinfo_v467" state="N2_J02_0 0.00 12.27 -5.10 5000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v468" type="car" depart="322.82" departLane="1" departSpeed="max" route="!v468" distance="0.00 0" speedFactor="1.0923" state="22 323000 0 5.10 13000 15.95 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="283.58 278.58 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 13000" lcStateBase="9.00" lcState2="0 0 0 28236116 0">
+        <device id="tripinfo_v468" state="S0_J00_1 0.00 13.89 -5.10 13000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v469" type="car" depart="323.52" departLane="1" departSpeed="max" route="!v469" distance="0.00 0" speedFactor="0.9683" state="22 324000 0 5.10 9000 13.74 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="291.09 286.09 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 9000" lcStateBase="10249.00" lcState2="0 0 0 35105549 0">
+        <device id="tripinfo_v469" state="N2_J02_1 0.00 13.45 -5.10 9000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v470" type="car" depart="325.80" departLane="0" departSpeed="max" route="!v470" distance="0.00 0" speedFactor="1.0842" state="22 326000 0 5.10 4000 8.09 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="351.09 346.09 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 4000" lcStateBase="9225.00" lcState2="0 0 0 65798199 0">
+        <device id="tripinfo_v470" state="S0_J00_0 0.00 13.89 -5.10 4000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v471" type="car" depart="325.89" departLane="0" departSpeed="max" route="!v471" distance="0.00 0" speedFactor="0.9811" state="22 326000 0 5.10 1000 4.86 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="388.57 383.57 0.05" speed="0.05 0.15" angle="0.00" posLat="0.00" waitingTime="100000 1 0 1000" lcStateBase="9737.00" lcState2="0 0 0 93890920 0">
+        <device id="tripinfo_v471" state="S2_J02_0 0.00 13.63 -5.10 1000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v472" type="car" depart="326.67" departLane="1" departSpeed="max" route="!v472" distance="0.00 0" speedFactor="1.1233" state="22 327000 0 5.10 8000 12.49 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="276.08 271.08 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 8000" lcStateBase="9.00" lcState2="0 0 0 41091305 0">
+        <device id="tripinfo_v472" state="N1_J01_1 0.00 13.89 -5.10 8000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v473" type="car" depart="327.32" departLane="0" departSpeed="max" route="!v473" distance="0.00 0" speedFactor="0.9028" state="22 328000 0 5.10 1000 6.40 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="313.59 308.59 0.04" speed="0.04 0.24" angle="180.00" posLat="0.00" waitingTime="100000 1 0 1000" lcStateBase="9737.00" lcState2="0 0 0 73129724 0">
+        <device id="tripinfo_v473" state="N1_J01_0 0.00 12.54 -5.10 1000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v474" type="car" depart="327.76" departLane="1" departSpeed="max" route="!v474" distance="0.00 0" speedFactor="0.9355" state="22 328000 0 5.10 0 2.64 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="373.57 368.57 4.25" speed="4.25 8.37" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 -4076565 113044728 0">
+        <device id="tripinfo_v474" state="S2_J02_1 0.00 12.99 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v475" type="car" depart="328.42" departLane="1" departSpeed="max" route="!v475" distance="0.00 0" speedFactor="1.0263" state="22 329000 0 5.10 7000 11.03 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="268.58 263.58 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 7000" lcStateBase="9.00" lcState2="0 0 0 46203168 0">
+        <device id="tripinfo_v475" state="N1_J01_1 0.00 13.89 -5.10 7000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v476" type="car" depart="328.45" departLane="0" departSpeed="max" route="!v476" distance="0.00 0" speedFactor="0.9659" state="22 329000 0 5.10 0 1.75 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="384.08 379.08 7.75" speed="7.75 12.07" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9737.00" lcState2="0 0 0 123194195 0">
+        <device id="tripinfo_v476" state="W0_J00_0 0.00 13.42 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v477" type="car" depart="328.50" departLane="1" departSpeed="max" route="!v477" distance="0.00 0" speedFactor="0.9467" state="22 329000 0 5.10 5000 8.82 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="283.58 278.58 0.00" speed="0.00 0.00" angle="180.00" posLat="0.00" waitingTime="100000 1 0 5000" lcStateBase="9.00" lcState2="0 0 0 58427449 0">
+        <device id="tripinfo_v477" state="N2_J02_1 0.00 13.15 -5.10 5000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v478" type="car" depart="329.85" departLane="1" departSpeed="max" route="!v478" distance="0.00 0" speedFactor="0.9288" state="22 330000 0 5.10 4000 8.00 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="276.08 271.08 0.00" speed="0.00 0.00" angle="0.00" posLat="0.00" waitingTime="100000 1 0 4000" lcStateBase="9.00" lcState2="0 0 0 60730854 0">
+        <device id="tripinfo_v478" state="S0_J00_1 0.00 12.90 -5.10 4000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v479" type="car" depart="331.05" departLane="1" departSpeed="max" route="!v479" distance="0.00 0" speedFactor="0.9284" state="22 332000 0 5.10 0 1.18 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="338.01 333.01 12.76" speed="12.76 12.39" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 -4938189 127610276 0">
+        <device id="tripinfo_v479" state="N0_J00_1 0.00 12.90 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v480" type="car" depart="331.24" departLane="1" departSpeed="max" route="!v480" distance="0.00 0" speedFactor="1.1613" state="22 332000 0 5.10 2000 7.49 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="276.08 271.08 0.00" speed="0.00 0.01" angle="180.00" posLat="0.00" waitingTime="100000 1 0 2000" lcStateBase="9.00" lcState2="0 0 0 70125030 0">
+        <device id="tripinfo_v480" state="N2_J02_1 0.00 13.89 -5.10 2000 1 1 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v481" type="car" depart="331.66" departLane="1" departSpeed="max" route="!v481" distance="0.00 0" speedFactor="1.0965" state="22 333000 0 5.10 0 3.72 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="314.55 309.55 12.05" speed="12.05 12.25" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 6225869 -6094080 125149317 0">
+        <device id="tripinfo_v481" state="N0_J00_1 0.00 9.65 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v482" type="car" depart="332.09" departLane="1" departSpeed="max" route="!v482" distance="0.00 0" speedFactor="1.2527" state="22 333000 0 5.10 0 2.76 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="327.91 322.91 2.55" speed="2.55 5.81" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 112421918 0">
+        <device id="tripinfo_v482" state="W0_J00_1 0.00 13.89 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v483" type="car" depart="332.54" departLane="1" departSpeed="max" route="!v483" distance="0.00 0" speedFactor="0.8827" state="22 333000 0 5.10 0 4.51 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="268.56 263.56 0.11" speed="0.11 1.17" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 11292 -2143041 86272050 0">
+        <device id="tripinfo_v483" state="N2_J02_1 0.00 10.24 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v484" type="car" depart="332.59" departLane="1" departSpeed="max" route="!v484" distance="0.00 0" speedFactor="0.8297" state="22 333000 0 5.10 0 1.45 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="287.97 282.97 11.32" speed="11.32 10.48" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="4105.00" lcState2="0 0 0 113193359 0">
+        <device id="tripinfo_v484" state="S1_J01_1 0.00 11.52 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v485" type="car" depart="333.15" departLane="1" departSpeed="max" route="!v485" distance="0.00 0" speedFactor="0.9578" state="22 334000 0 5.10 0 1.28 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="320.69 315.69 12.98" speed="12.98 12.16" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 129799446 0">
+        <device id="tripinfo_v485" state="S2_J02_1 0.00 13.30 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v486" type="car" depart="333.15" departLane="1" departSpeed="max" route="!v486" distance="0.00 0" speedFactor="0.8995" state="22 334000 0 5.10 0 1.45 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="299.39 294.39 11.52" speed="11.52 12.44" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 123440353 0">
+        <device id="tripinfo_v486" state="W0_J00_1 0.00 11.20 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v487" type="car" depart="333.23" departLane="1" departSpeed="max" route="!v487" distance="0.00 0" speedFactor="0.8993" state="22 334000 0 5.10 0 2.63 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="284.59 279.59 11.72" speed="11.72 12.45" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 -12635877 123817832 0">
+        <device id="tripinfo_v487" state="N0_J00_1 0.00 5.78 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v488" type="car" depart="333.58" departLane="1" departSpeed="max" route="!v488" distance="0.00 0" speedFactor="1.0617" state="22 334000 0 5.10 0 6.15 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="266.94 261.94 10.40" speed="10.40 10.70" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="6153.00" lcState2="0 0 -2370893 112126337 0">
+        <device id="tripinfo_v488" state="S1_J01_1 0.00 7.49 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v489" type="car" depart="333.93" departLane="1" departSpeed="max" route="!v489" distance="0.00 0" speedFactor="1.0891" state="22 335000 0 5.10 0 2.93 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="297.71 292.71 11.49" speed="11.49 11.29" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 1351373 -2928747 128666281 0">
+        <device id="tripinfo_v489" state="S2_J02_1 0.00 9.77 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v490" type="car" depart="334.41" departLane="1" departSpeed="max" route="!v490" distance="0.00 0" speedFactor="0.9428" state="22 335000 0 5.10 0 4.49 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="260.60 255.60 2.35" speed="2.35 4.07" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 99986037 0">
+        <device id="tripinfo_v490" state="N2_J02_1 0.00 11.44 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v491" type="car" depart="334.78" departLane="0" departSpeed="max" route="!v491" distance="0.00 0" speedFactor="0.8597" state="22 335000 0 5.10 0 1.37 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="275.33 270.33 11.50" speed="11.50 11.59" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="1545.00" lcState2="0 0 0 116680223 0">
+        <device id="tripinfo_v491" state="S1_J01_0 0.00 11.94 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v492" type="car" depart="334.90" departLane="1" departSpeed="max" route="!v492" distance="0.00 0" speedFactor="0.9724" state="22 336000 0 5.10 0 3.87 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="263.47 258.47 12.95" speed="12.95 12.16" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 -9768838 129518033 0">
+        <device id="tripinfo_v492" state="N0_J00_1 0.00 5.36 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v493" type="car" depart="336.08" departLane="0" departSpeed="max" route="!v493" distance="0.00 0" speedFactor="1.0593" state="22 337000 0 5.10 0 1.01 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="296.59 291.59 13.77" speed="13.77 13.25" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9737.00" lcState2="0 0 0 137716790 0">
+        <device id="tripinfo_v493" state="N2_J02_0 0.00 13.89 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v494" type="car" depart="337.44" departLane="0" departSpeed="max" route="!v494" distance="0.00 0" speedFactor="0.9805" state="22 338000 0 5.10 0 2.64 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="255.09 250.09 11.83" speed="11.83 11.71" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="1545.00" lcState2="0 0 0 120689770 0">
+        <device id="tripinfo_v494" state="S1_J01_0 0.00 13.62 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v495" type="car" depart="338.58" departLane="1" departSpeed="max" route="!v495" distance="0.00 0" speedFactor="0.8923" state="22 339000 0 5.10 0 0.89 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="241.95 236.95 11.29" speed="11.29 11.95" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 121736013 0">
+        <device id="tripinfo_v495" state="N1_J01_1 0.00 12.39 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v496" type="car" depart="339.20" departLane="1" departSpeed="max" route="!v496" distance="0.00 0" speedFactor="0.8117" state="22 340000 0 5.10 0 0.99 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="208.15 203.15 11.23" speed="11.23 10.08" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 -2131568 112282822 0">
+        <device id="tripinfo_v496" state="N0_J00_1 0.00 11.27 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v497" type="car" depart="339.40" departLane="1" departSpeed="max" route="!v497" distance="0.00 0" speedFactor="1.0401" state="22 340000 0 5.10 0 1.58 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="247.01 242.01 11.36" speed="11.36 11.34" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="2057.00" lcState2="0 0 -325407 125746602 0">
+        <device id="tripinfo_v497" state="S1_J01_1 0.00 13.89 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v498" type="car" depart="340.06" departLane="1" departSpeed="max" route="!v498" distance="0.00 0" speedFactor="0.9094" state="22 341000 0 5.10 0 0.77 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="222.69 217.69 11.90" speed="11.90 12.48" angle="270.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 124240822 0">
+        <device id="tripinfo_v498" state="E0_J02_1 0.00 12.63 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v499" type="car" depart="341.01" departLane="1" departSpeed="max" route="!v499" distance="0.00 0" speedFactor="0.9291" state="22 342000 0 5.10 0 1.00 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="211.64 206.64 11.99" speed="11.99 12.68" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 126075037 0">
+        <device id="tripinfo_v499" state="N1_J01_1 0.00 12.91 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v500" type="car" depart="341.01" departLane="1" departSpeed="max" route="!v500" distance="0.00 0" speedFactor="0.8695" state="22 342000 0 5.10 0 0.91 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="199.45 194.45 11.73" speed="11.73 11.57" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 117313074 0">
+        <device id="tripinfo_v500" state="S0_J00_1 0.00 12.08 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v501" type="car" depart="343.02" departLane="1" departSpeed="max" route="!v501" distance="0.00 0" speedFactor="1.0345" state="22 344000 0 5.10 0 0.81 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="202.17 197.17 13.28" speed="13.28 13.05" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 136234696 0">
+        <device id="tripinfo_v501" state="N2_J02_1 0.00 13.89 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v502" type="car" depart="343.13" departLane="1" departSpeed="max" route="!v502" distance="0.00 0" speedFactor="1.1695" state="22 344000 0 5.10 0 0.90 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="200.99 195.99 12.20" speed="12.20 12.46" angle="270.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 134278724 0">
+        <device id="tripinfo_v502" state="E0_J02_1 0.00 13.89 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v503" type="car" depart="344.01" departLane="0" departSpeed="max" route="!v503" distance="0.00 0" speedFactor="0.9899" state="22 345000 0 5.10 0 0.74 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="187.37 182.37 12.89" speed="12.89 12.67" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 133399555 0">
+        <device id="tripinfo_v503" state="S2_J02_0 0.00 13.75 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v504" type="car" depart="344.11" departLane="1" departSpeed="max" route="!v504" distance="0.00 0" speedFactor="0.7968" state="22 345000 0 5.10 0 1.00 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="149.01 144.01 9.95" speed="9.95 10.39" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 105250132 0">
+        <device id="tripinfo_v504" state="S1_J01_1 0.00 11.07 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v505" type="car" depart="344.46" departLane="1" departSpeed="max" route="!v505" distance="0.00 0" speedFactor="1.0125" state="22 345000 0 5.10 0 1.02 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="185.39 180.39 11.61" speed="11.61 11.69" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 130741311 0">
+        <device id="tripinfo_v505" state="N0_J00_1 0.00 13.89 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v506" type="car" depart="344.76" departLane="1" departSpeed="max" route="!v506" distance="0.00 0" speedFactor="1.1131" state="22 345000 0 5.10 0 0.66 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="190.35 185.35 13.03" speed="13.03 12.54" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 134056187 0">
+        <device id="tripinfo_v506" state="N1_J01_1 0.00 13.89 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v507" type="car" depart="345.38" departLane="1" departSpeed="max" route="!v507" distance="0.00 0" speedFactor="1.0798" state="22 346000 0 5.10 0 0.74 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="175.44 170.44 12.94" speed="12.94 12.22" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 133780568 0">
+        <device id="tripinfo_v507" state="S0_J00_1 0.00 13.89 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v508" type="car" depart="345.55" departLane="1" departSpeed="max" route="!v508" distance="0.00 0" speedFactor="1.0395" state="22 346000 0 5.10 0 3.99 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="130.30 125.30 10.65" speed="10.65 9.84" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 3437902 -2142613 107575951 0">
+        <device id="tripinfo_v508" state="S1_J01_1 0.00 7.77 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v509" type="car" depart="345.77" departLane="1" departSpeed="max" route="!v509" distance="0.00 0" speedFactor="1.0289" state="22 346000 0 5.10 0 0.49 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="178.91 173.91 13.44" speed="13.44 12.02" angle="270.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 136439333 0">
+        <device id="tripinfo_v509" state="E0_J02_1 0.00 13.89 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v510" type="car" depart="346.48" departLane="1" departSpeed="max" route="!v510" distance="0.00 0" speedFactor="1.0932" state="22 347000 0 5.10 0 0.65 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="162.78 157.78 12.89" speed="12.89 13.56" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 134934438 0">
+        <device id="tripinfo_v510" state="N2_J02_1 0.00 13.89 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v511" type="car" depart="347.24" departLane="1" departSpeed="max" route="!v511" distance="0.00 0" speedFactor="0.9760" state="22 348000 0 5.10 0 0.68 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="144.95 139.95 12.38" speed="12.38 12.31" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 -1194255 132228429 0">
+        <device id="tripinfo_v511" state="W0_J00_1 0.00 13.56 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v512" type="car" depart="347.48" departLane="1" departSpeed="max" route="!v512" distance="0.00 0" speedFactor="0.9434" state="22 348000 0 5.10 0 0.69 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="140.26 135.26 12.11" speed="12.11 12.61" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 -2513267 127342336 0">
+        <device id="tripinfo_v512" state="N0_J00_1 0.00 13.10 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v513" type="car" depart="348.18" departLane="1" departSpeed="max" route="!v513" distance="0.00 0" speedFactor="0.9605" state="22 349000 0 5.10 0 1.50 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="118.45 113.45 13.24" speed="13.24 12.01" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 4920355 -6781806 132372248 0">
+        <device id="tripinfo_v513" state="N0_J00_1 0.00 9.59 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v514" type="car" depart="348.45" departLane="1" departSpeed="max" route="!v514" distance="0.00 0" speedFactor="0.9545" state="22 349000 0 5.10 0 0.45 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="131.72 126.72 12.00" speed="12.00 12.18" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 128637107 0">
+        <device id="tripinfo_v514" state="N1_J01_1 0.00 13.26 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v515" type="car" depart="348.64" departLane="1" departSpeed="max" route="!v515" distance="0.00 0" speedFactor="1.0064" state="22 350000 0 5.10 0 1.39 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="110.85 105.85 12.25" speed="12.25 12.42" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 127494115 0">
+        <device id="tripinfo_v515" state="N1_J01_1 0.00 10.74 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v516" type="car" depart="350.91" departLane="0" departSpeed="max" route="!v516" distance="0.00 0" speedFactor="1.0537" state="22 351000 0 5.10 0 0.41 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="110.52 105.52 12.95" speed="12.95 13.06" angle="270.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 135692182 0">
+        <device id="tripinfo_v516" state="E0_J02_0 0.00 13.89 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v517" type="car" depart="351.11" departLane="1" departSpeed="max" route="!v517" distance="0.00 0" speedFactor="1.0544" state="22 352000 0 5.10 0 0.40 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="96.79 91.79 12.60" speed="12.60 13.19" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 135915458 0">
+        <device id="tripinfo_v517" state="S0_J00_1 0.00 13.89 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v518" type="car" depart="352.41" departLane="1" departSpeed="max" route="!v518" distance="0.00 0" speedFactor="0.9244" state="22 353000 0 5.10 0 0.31 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="78.17 73.17 12.23" speed="12.23 12.73" angle="270.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 126813835 0">
+        <device id="tripinfo_v518" state="E0_J02_1 0.00 12.84 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v519" type="car" depart="352.43" departLane="1" departSpeed="max" route="!v519" distance="0.00 0" speedFactor="0.9085" state="22 353000 0 5.10 0 0.72 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="71.74 66.74 12.30" speed="12.30 11.58" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 122956694 0">
+        <device id="tripinfo_v519" state="S0_J00_1 0.00 10.14 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v520" type="car" depart="352.76" departLane="1" departSpeed="max" route="!v520" distance="0.00 0" speedFactor="1.0137" state="22 354000 0 5.10 0 1.16 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="58.45 53.45 12.66" speed="12.66 11.18" angle="270.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 126643249 0">
+        <device id="tripinfo_v520" state="E0_J02_1 0.00 9.89 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v521" type="car" depart="355.08" departLane="1" departSpeed="max" route="!v521" distance="0.00 0" speedFactor="1.0658" state="22 356000 0 5.10 0 0.16 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="44.51 39.51 13.40" speed="13.40 12.86" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="9.00" lcState2="0 0 0 133964588 0">
+        <device id="tripinfo_v521" state="S1_J01_1 0.00 13.89 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v522" type="car" depart="356.54" departLane="1" departSpeed="max" route="!v522" distance="0.00 0" speedFactor="0.9517" state="22 357000 0 5.10 0 0.03 359000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="31.08 26.08 13.08" speed="13.08 12.90" angle="0.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 -2541788 130784145 0">
+        <device id="tripinfo_v522" state="S2_J02_1 0.00 13.22 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v523" type="car" depart="358.60" departLane="1" departSpeed="max" route="!v523" distance="0.00 0" speedFactor="0.9474" state="22 359000 0 5.10 0 0.00 360000 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="5.10 0.10 13.16" speed="13.16 13.16" angle="180.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v523" state="N2_J02_1 0.00 13.16 -5.10 0 0 0 0 -1 -1000 NONE -1.00 0.00 -1.00"/>
+    </vehicle>
+    <vehicle id="v524" type="car" depart="359.41" departLane="1" departSpeed="max" route="!v524" distance="0.00 0" speedFactor="0.9432" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v524"/>
+    </vehicle>
+    <vehicle id="v525" type="car" depart="359.43" departLane="1" departSpeed="max" route="!v525" distance="0.00 0" speedFactor="1.0582" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v525"/>
+    </vehicle>
+    <vehicle id="v526" type="car" depart="359.47" departLane="0" departSpeed="max" route="!v526" distance="0.00 0" speedFactor="1.0288" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v526"/>
+    </vehicle>
+    <vehicle id="v527" type="car" depart="359.71" departLane="1" departSpeed="max" route="!v527" distance="0.00 0" speedFactor="0.9955" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v527"/>
+    </vehicle>
+    <vehicle id="v528" type="car" depart="360.08" departLane="1" departSpeed="max" route="!v528" distance="0.00 0" speedFactor="1.1271" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v528"/>
+    </vehicle>
+    <vehicle id="v529" type="car" depart="360.31" departLane="1" departSpeed="max" route="!v529" distance="0.00 0" speedFactor="0.9777" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v529"/>
+    </vehicle>
+    <vehicle id="v530" type="car" depart="361.49" departLane="1" departSpeed="max" route="!v530" distance="0.00 0" speedFactor="0.9869" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v530"/>
+    </vehicle>
+    <vehicle id="v531" type="car" depart="361.61" departLane="1" departSpeed="max" route="!v531" distance="0.00 0" speedFactor="0.7650" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v531"/>
+    </vehicle>
+    <vehicle id="v532" type="car" depart="361.83" departLane="0" departSpeed="max" route="!v532" distance="0.00 0" speedFactor="0.8977" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v532"/>
+    </vehicle>
+    <vehicle id="v533" type="car" depart="362.16" departLane="1" departSpeed="max" route="!v533" distance="0.00 0" speedFactor="0.6936" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v533"/>
+    </vehicle>
+    <vehicle id="v534" type="car" depart="362.21" departLane="1" departSpeed="max" route="!v534" distance="0.00 0" speedFactor="0.9830" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v534"/>
+    </vehicle>
+    <vehicle id="v535" type="car" depart="362.40" departLane="0" departSpeed="max" route="!v535" distance="0.00 0" speedFactor="0.8968" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v535"/>
+    </vehicle>
+    <vehicle id="v536" type="car" depart="362.85" departLane="1" departSpeed="max" route="!v536" distance="0.00 0" speedFactor="0.8278" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v536"/>
+    </vehicle>
+    <vehicle id="v537" type="car" depart="363.86" departLane="1" departSpeed="max" route="!v537" distance="0.00 0" speedFactor="0.9483" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v537"/>
+    </vehicle>
+    <vehicle id="v538" type="car" depart="364.08" departLane="1" departSpeed="max" route="!v538" distance="0.00 0" speedFactor="0.9860" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v538"/>
+    </vehicle>
+    <vehicle id="v539" type="car" depart="365.23" departLane="1" departSpeed="max" route="!v539" distance="0.00 0" speedFactor="1.0362" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v539"/>
+    </vehicle>
+    <vehicle id="v540" type="car" depart="367.19" departLane="1" departSpeed="max" route="!v540" distance="0.00 0" speedFactor="0.9600" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v540"/>
+    </vehicle>
+    <vehicle id="v541" type="car" depart="368.86" departLane="1" departSpeed="max" route="!v541" distance="0.00 0" speedFactor="1.1568" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v541"/>
+    </vehicle>
+    <vehicle id="v542" type="car" depart="369.96" departLane="1" departSpeed="max" route="!v542" distance="0.00 0" speedFactor="1.1527" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v542"/>
+    </vehicle>
+    <vehicle id="v543" type="car" depart="370.24" departLane="0" departSpeed="max" route="!v543" distance="0.00 0" speedFactor="0.9937" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v543"/>
+    </vehicle>
+    <vehicle id="v544" type="car" depart="370.42" departLane="0" departSpeed="max" route="!v544" distance="0.00 0" speedFactor="0.8928" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v544"/>
+    </vehicle>
+    <vehicle id="v545" type="car" depart="371.20" departLane="1" departSpeed="max" route="!v545" distance="0.00 0" speedFactor="1.1113" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v545"/>
+    </vehicle>
+    <vehicle id="v546" type="car" depart="371.21" departLane="0" departSpeed="max" route="!v546" distance="0.00 0" speedFactor="0.9363" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v546"/>
+    </vehicle>
+    <vehicle id="v547" type="car" depart="372.61" departLane="1" departSpeed="max" route="!v547" distance="0.00 0" speedFactor="1.1173" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v547"/>
+    </vehicle>
+    <vehicle id="v548" type="car" depart="374.51" departLane="0" departSpeed="max" route="!v548" distance="0.00 0" speedFactor="1.1178" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v548"/>
+    </vehicle>
+    <vehicle id="v549" type="car" depart="374.87" departLane="1" departSpeed="max" route="!v549" distance="0.00 0" speedFactor="1.0390" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v549"/>
+    </vehicle>
+    <vehicle id="v550" type="car" depart="375.46" departLane="1" departSpeed="max" route="!v550" distance="0.00 0" speedFactor="0.9522" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v550"/>
+    </vehicle>
+    <vehicle id="v551" type="car" depart="375.51" departLane="0" departSpeed="max" route="!v551" distance="0.00 0" speedFactor="0.9317" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v551"/>
+    </vehicle>
+    <vehicle id="v552" type="car" depart="375.62" departLane="1" departSpeed="max" route="!v552" distance="0.00 0" speedFactor="0.9020" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v552"/>
+    </vehicle>
+    <vehicle id="v553" type="car" depart="375.80" departLane="1" departSpeed="max" route="!v553" distance="0.00 0" speedFactor="0.9542" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v553"/>
+    </vehicle>
+    <vehicle id="v554" type="car" depart="376.03" departLane="1" departSpeed="max" route="!v554" distance="0.00 0" speedFactor="1.1500" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v554"/>
+    </vehicle>
+    <vehicle id="v555" type="car" depart="376.47" departLane="1" departSpeed="max" route="!v555" distance="0.00 0" speedFactor="0.9014" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v555"/>
+    </vehicle>
+    <vehicle id="v556" type="car" depart="376.75" departLane="1" departSpeed="max" route="!v556" distance="0.00 0" speedFactor="1.0196" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v556"/>
+    </vehicle>
+    <vehicle id="v557" type="car" depart="378.41" departLane="1" departSpeed="max" route="!v557" distance="0.00 0" speedFactor="1.1245" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v557"/>
+    </vehicle>
+    <vehicle id="v558" type="car" depart="378.77" departLane="1" departSpeed="max" route="!v558" distance="0.00 0" speedFactor="1.0081" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v558"/>
+    </vehicle>
+    <vehicle id="v559" type="car" depart="378.98" departLane="0" departSpeed="max" route="!v559" distance="0.00 0" speedFactor="0.9330" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v559"/>
+    </vehicle>
+    <vehicle id="v560" type="car" depart="379.91" departLane="0" departSpeed="max" route="!v560" distance="0.00 0" speedFactor="1.0058" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v560"/>
+    </vehicle>
+    <vehicle id="v561" type="car" depart="380.34" departLane="1" departSpeed="max" route="!v561" distance="0.00 0" speedFactor="0.9895" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v561"/>
+    </vehicle>
+    <vehicle id="v562" type="car" depart="380.73" departLane="0" departSpeed="max" route="!v562" distance="0.00 0" speedFactor="1.0117" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v562"/>
+    </vehicle>
+    <vehicle id="v563" type="car" depart="380.87" departLane="1" departSpeed="max" route="!v563" distance="0.00 0" speedFactor="0.8882" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v563"/>
+    </vehicle>
+    <vehicle id="v564" type="car" depart="381.12" departLane="0" departSpeed="max" route="!v564" distance="0.00 0" speedFactor="1.0105" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v564"/>
+    </vehicle>
+    <vehicle id="v565" type="car" depart="381.51" departLane="1" departSpeed="max" route="!v565" distance="0.00 0" speedFactor="1.0760" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v565"/>
+    </vehicle>
+    <vehicle id="v566" type="car" depart="381.67" departLane="1" departSpeed="max" route="!v566" distance="0.00 0" speedFactor="0.8623" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v566"/>
+    </vehicle>
+    <vehicle id="v567" type="car" depart="381.73" departLane="1" departSpeed="max" route="!v567" distance="0.00 0" speedFactor="0.8970" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v567"/>
+    </vehicle>
+    <vehicle id="v568" type="car" depart="383.68" departLane="1" departSpeed="max" route="!v568" distance="0.00 0" speedFactor="0.9175" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v568"/>
+    </vehicle>
+    <vehicle id="v569" type="car" depart="383.83" departLane="1" departSpeed="max" route="!v569" distance="0.00 0" speedFactor="0.9578" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v569"/>
+    </vehicle>
+    <vehicle id="v570" type="car" depart="384.11" departLane="1" departSpeed="max" route="!v570" distance="0.00 0" speedFactor="0.9560" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v570"/>
+    </vehicle>
+    <vehicle id="v571" type="car" depart="386.36" departLane="1" departSpeed="max" route="!v571" distance="0.00 0" speedFactor="0.9248" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v571"/>
+    </vehicle>
+    <vehicle id="v572" type="car" depart="387.53" departLane="1" departSpeed="max" route="!v572" distance="0.00 0" speedFactor="1.0986" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v572"/>
+    </vehicle>
+    <vehicle id="v573" type="car" depart="388.22" departLane="1" departSpeed="max" route="!v573" distance="0.00 0" speedFactor="1.0124" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v573"/>
+    </vehicle>
+    <vehicle id="v574" type="car" depart="388.32" departLane="0" departSpeed="max" route="!v574" distance="0.00 0" speedFactor="1.0277" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v574"/>
+    </vehicle>
+    <vehicle id="v575" type="car" depart="388.53" departLane="1" departSpeed="max" route="!v575" distance="0.00 0" speedFactor="0.9897" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v575"/>
+    </vehicle>
+    <vehicle id="v576" type="car" depart="388.53" departLane="0" departSpeed="max" route="!v576" distance="0.00 0" speedFactor="0.9080" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v576"/>
+    </vehicle>
+    <vehicle id="v577" type="car" depart="389.40" departLane="1" departSpeed="max" route="!v577" distance="0.00 0" speedFactor="0.9097" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v577"/>
+    </vehicle>
+    <vehicle id="v578" type="car" depart="390.42" departLane="1" departSpeed="max" route="!v578" distance="0.00 0" speedFactor="0.8280" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v578"/>
+    </vehicle>
+    <vehicle id="v579" type="car" depart="390.44" departLane="1" departSpeed="max" route="!v579" distance="0.00 0" speedFactor="1.0270" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v579"/>
+    </vehicle>
+    <vehicle id="v580" type="car" depart="391.59" departLane="1" departSpeed="max" route="!v580" distance="0.00 0" speedFactor="0.9797" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v580"/>
+    </vehicle>
+    <vehicle id="v581" type="car" depart="392.11" departLane="1" departSpeed="max" route="!v581" distance="0.00 0" speedFactor="1.1413" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v581"/>
+    </vehicle>
+    <vehicle id="v582" type="car" depart="392.17" departLane="0" departSpeed="max" route="!v582" distance="0.00 0" speedFactor="1.1414" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v582"/>
+    </vehicle>
+    <vehicle id="v583" type="car" depart="392.29" departLane="1" departSpeed="max" route="!v583" distance="0.00 0" speedFactor="0.9796" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v583"/>
+    </vehicle>
+    <vehicle id="v584" type="car" depart="392.50" departLane="1" departSpeed="max" route="!v584" distance="0.00 0" speedFactor="0.9718" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v584"/>
+    </vehicle>
+    <vehicle id="v585" type="car" depart="395.45" departLane="0" departSpeed="max" route="!v585" distance="0.00 0" speedFactor="1.0795" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v585"/>
+    </vehicle>
+    <vehicle id="v586" type="car" depart="395.89" departLane="1" departSpeed="max" route="!v586" distance="0.00 0" speedFactor="1.0600" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v586"/>
+    </vehicle>
+    <vehicle id="v587" type="car" depart="396.94" departLane="1" departSpeed="max" route="!v587" distance="0.00 0" speedFactor="1.1495" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v587"/>
+    </vehicle>
+    <vehicle id="v588" type="car" depart="397.73" departLane="1" departSpeed="max" route="!v588" distance="0.00 0" speedFactor="0.7869" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v588"/>
+    </vehicle>
+    <vehicle id="v589" type="car" depart="397.73" departLane="1" departSpeed="max" route="!v589" distance="0.00 0" speedFactor="1.0017" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v589"/>
+    </vehicle>
+    <vehicle id="v590" type="car" depart="398.24" departLane="1" departSpeed="max" route="!v590" distance="0.00 0" speedFactor="0.9306" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v590"/>
+    </vehicle>
+    <vehicle id="v591" type="car" depart="398.34" departLane="0" departSpeed="max" route="!v591" distance="0.00 0" speedFactor="0.7915" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v591"/>
+    </vehicle>
+    <vehicle id="v592" type="car" depart="398.43" departLane="0" departSpeed="max" route="!v592" distance="0.00 0" speedFactor="0.9607" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v592"/>
+    </vehicle>
+    <vehicle id="v593" type="car" depart="398.53" departLane="0" departSpeed="max" route="!v593" distance="0.00 0" speedFactor="0.9981" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v593"/>
+    </vehicle>
+    <vehicle id="v594" type="car" depart="401.76" departLane="1" departSpeed="max" route="!v594" distance="0.00 0" speedFactor="1.2003" state="22 9223372036854774807 0 -1.00 0 0.00 0 0 0 0 9223372036854774807 9223372036854774807 9223372036854774807" pos="0.00 0.00 0.00" speed="0.00 0.00" angle="90.00" posLat="0.00" waitingTime="100000 0" lcStateBase="0.00" lcState2="0 0 0 0 0">
+        <device id="tripinfo_v594"/>
+    </vehicle>
+    <lane id=":J00_5_0">
+        <vehicles value="v301"/>
+        <link to="J00_W0_0">
+            <approaching id="v301" arrivalTime="359111" arrivalSpeed="13.89" departSpeed="13.89" request="1" arrivalSpeedBraking="12.52" waitingTime="0" distance="15.35"/>
+            <approaching id="v325" arrivalTime="361132" arrivalSpeed="11.76" departSpeed="11.76" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="36.83"/>
+            <approaching id="v327" arrivalTime="362539" arrivalSpeed="12.83" departSpeed="12.83" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="57.19"/>
+        </link>
+    </lane>
+    <lane id=":J01_13_0">
+        <link to="J01_J02_0">
+            <approaching id="v348" arrivalTime="361963" arrivalSpeed="10.68" departSpeed="10.68" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="42.29"/>
+        </link>
+    </lane>
+    <lane id=":J01_13_1">
+        <vehicles value="v334"/>
+        <link to="J01_J02_1">
+            <approaching id="v331" arrivalTime="358259" arrivalSpeed="12.64" departSpeed="12.64" request="1" arrivalSpeedBraking="12.64" waitingTime="0" distance="3.28"/>
+            <approaching id="v334" arrivalTime="360021" arrivalSpeed="11.42" departSpeed="11.42" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="23.09"/>
+            <approaching id="v356" arrivalTime="362660" arrivalSpeed="13.77" departSpeed="13.77" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="59.95"/>
+            <approaching id="v415" arrivalTime="364062" arrivalSpeed="13.28" departSpeed="13.28" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="80.10"/>
+        </link>
+    </lane>
+    <lane id=":J02_12_0">
+        <link to="J02_S2_0">
+            <approaching id="v203" arrivalTime="373565" arrivalSpeed="6.66" departSpeed="6.66" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="210.38"/>
+            <approaching id="v226" arrivalTime="378560" arrivalSpeed="6.78" departSpeed="6.78" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="279.96"/>
+        </link>
+    </lane>
+    <lane id=":J02_13_0">
+        <link to="J02_E0_0">
+            <approaching id="v186" arrivalTime="365396" arrivalSpeed="13.16" departSpeed="13.16" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="97.29"/>
+            <approaching id="v210" arrivalTime="376714" arrivalSpeed="13.44" departSpeed="13.44" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="251.50"/>
+            <approaching id="v221" arrivalTime="377723" arrivalSpeed="13.89" departSpeed="13.89" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="273.94"/>
+            <approaching id="v270" arrivalTime="380664" arrivalSpeed="13.89" departSpeed="13.89" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="314.80"/>
+            <approaching id="v285" arrivalTime="390525" arrivalSpeed="11.06" departSpeed="11.06" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="359.74"/>
+        </link>
+    </lane>
+    <lane id=":J02_15_0">
+        <vehicles value="v164"/>
+        <link to="J02_N2_1">
+            <approaching id="v126" arrivalTime="358767" arrivalSpeed="10.62" departSpeed="10.62" request="1" arrivalSpeedBraking="10.62" waitingTime="0" distance="8.15"/>
+            <approaching id="v164" arrivalTime="360801" arrivalSpeed="9.99" departSpeed="9.99" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="27.98"/>
+            <approaching id="v178" arrivalTime="363639" arrivalSpeed="8.35" departSpeed="8.35" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="68.67"/>
+            <approaching id="v189" arrivalTime="367380" arrivalSpeed="8.71" departSpeed="8.71" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="120.46"/>
+            <approaching id="v235" arrivalTime="369705" arrivalSpeed="10.08" departSpeed="10.08" request="1" arrivalSpeedBraking="0.00" waitingTime="0" distance="160.98"/>
+        </link>
+    </lane>
+    <lane id="E0_J02_0">
+        <vehicles value="v516 v465 v440 v403 v400 v395 v384"/>
+    </lane>
+    <lane id="E0_J02_1">
+        <vehicles value="v520 v518 v509 v502 v498 v462 v458 v434 v430 v425 v422 v421 v416 v377 v375 v364"/>
+    </lane>
+    <lane id="J00_J01_1">
+        <vehicles value="v415 v356 v348"/>
+    </lane>
+    <lane id="J00_N0_0">
+        <vehicles value="v380 v336 v239 v184 v259 v98 v148 v134"/>
+    </lane>
+    <lane id="J00_N0_1">
+        <vehicles value="v211 v74"/>
+    </lane>
+    <lane id="J00_S0_1">
+        <vehicles value="v198 v88"/>
+    </lane>
+    <lane id="J00_W0_0">
+        <vehicles value="v212 v182 v105 v62 v233 v147 v136"/>
+    </lane>
+    <lane id="J00_W0_1">
+        <vehicles value="v128 v115 v79 v75"/>
+    </lane>
+    <lane id="J01_J00_1">
+        <vehicles value="v327 v325"/>
+    </lane>
+    <lane id="J01_J02_0">
+        <vehicles value="v226 v203"/>
+    </lane>
+    <lane id="J01_J02_1">
+        <vehicles value="v331 v285 v270 v221 v210 v235 v189 v186 v178"/>
+    </lane>
+    <lane id="J01_N1_0">
+        <vehicles value="v187 v228 v56"/>
+    </lane>
+    <lane id="J01_N1_1">
+        <vehicles value="v365 v153"/>
+    </lane>
+    <lane id="J01_S1_0">
+        <vehicles value="v262 v359 v335 v230 v289 v206"/>
+    </lane>
+    <lane id="J01_S1_1">
+        <vehicles value="v308 v303"/>
+    </lane>
+    <lane id="J02_E0_0">
+        <vehicles value="v372 v307 v263 v195 v293 v132 v23 v171"/>
+    </lane>
+    <lane id="J02_E0_1">
+        <vehicles value="v108 v244"/>
+    </lane>
+    <lane id="J02_J01_0">
+        <vehicles value="v402 v396 v382 v197"/>
+    </lane>
+    <lane id="J02_J01_1">
+        <vehicles value="v358 v320 v314 v294 v284 v277 v258 v255 v297 v249"/>
+    </lane>
+    <lane id="J02_N2_0">
+        <vehicles value="v273 v85"/>
+    </lane>
+    <lane id="J02_N2_1">
+        <vehicles value="v126 v117"/>
+    </lane>
+    <lane id="J02_S2_0">
+        <vehicles value="v417 v389 v385 v332 v329 v242 v48 v170"/>
+    </lane>
+    <lane id="J02_S2_1">
+        <vehicles value="v165"/>
+    </lane>
+    <lane id="N0_J00_0">
+        <vehicles value="v437"/>
+    </lane>
+    <lane id="N0_J00_1">
+        <vehicles value="v513 v512 v505 v496 v492 v487 v481 v479 v459 v451"/>
+    </lane>
+    <lane id="N1_J01_0">
+        <vehicles value="v473 v452 v446 v443 v439 v383 v374 v355 v351 v349 v343"/>
+    </lane>
+    <lane id="N1_J01_1">
+        <vehicles value="v515 v514 v506 v499 v495 v475 v472 v466 v456 v445 v419 v407 v397 v390 v387 v379 v361 v322 v310 v302 v300 v295"/>
+    </lane>
+    <lane id="N2_J02_0">
+        <vehicles value="v493 v467 v409 v394 v378"/>
+    </lane>
+    <lane id="N2_J02_1">
+        <vehicles value="v523 v510 v501 v490 v483 v480 v477 v469 v464 v448 v420 v414 v399 v393 v392 v371 v368 v352 v345 v340 v337"/>
+    </lane>
+    <lane id="S0_J00_0">
+        <vehicles value="v470 v424 v388 v386 v369 v353"/>
+    </lane>
+    <lane id="S0_J00_1">
+        <vehicles value="v519 v517 v507 v500 v478 v468 v449 v438 v436 v431 v428 v408 v367 v366 v362 v360 v354 v333 v326 v315"/>
+    </lane>
+    <lane id="S1_J01_0">
+        <vehicles value="v494 v491 v455 v454 v450"/>
+    </lane>
+    <lane id="S1_J01_1">
+        <vehicles value="v521 v508 v504 v497 v488 v484 v463 v461 v460 v457 v453 v444 v413"/>
+    </lane>
+    <lane id="S2_J02_0">
+        <vehicles value="v503 v471"/>
+    </lane>
+    <lane id="S2_J02_1">
+        <vehicles value="v522 v489 v485 v474 v447 v441"/>
+    </lane>
+    <lane id="W0_J00_0">
+        <vehicles value="v476"/>
+    </lane>
+    <lane id="W0_J00_1">
+        <vehicles value="v511 v486 v482 v442 v429 v426 v418 v412 v411 v406 v398"/>
+    </lane>
+    <tlLogic id="J00" programID="0" phase="11" duration="2000" until="360000" cycleTime="0" active="0"/>
+    <tlLogic id="J00" programID="online" phase="0" duration="360001" until="86400000" cycleTime="360001" active="1"/>
+    <tlLogic id="J01" programID="0" phase="11" duration="2000" until="360000" cycleTime="0" active="0"/>
+    <tlLogic id="J01" programID="online" phase="0" duration="360001" until="86400000" cycleTime="360001" active="1"/>
+    <tlLogic id="J02" programID="0" phase="11" duration="2000" until="360000" cycleTime="0" active="0"/>
+    <tlLogic id="J02" programID="online" phase="0" duration="360001" until="86400000" cycleTime="360001" active="1"/>
+</snapshot>

@@ -5,3 +5,10 @@ results/drl/work/
 paper/*.tex
 paper/*.pdf
 paper/submission/
+
+# LaTeX build files and local paper backups
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.spl
+paper_keep/
