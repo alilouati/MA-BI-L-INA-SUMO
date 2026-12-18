@@ -29,7 +29,7 @@ para(tf, "University of Tunis, Tunis, Tunisia", 16, False, "5A6473")
 para(tf, "a.louati@psau.edu.sa", 16, False, "5A6473", link="mailto:a.louati@psau.edu.sa")
 # 2
 s = p.slides.add_slide(blank); bar(s)
-para(box(s, 548640, 274320, 10972800, 548640), "Video abstract (92 s, click the video to play)", 20, True, "003D91", first=True)
+para(box(s, 548640, 274320, 10972800, 548640), "Video abstract (113 s, click the video to play)", 20, True, "003D91", first=True)
 s.shapes.add_movie(sys.argv[1], Emu(975207), Emu(868680), Emu(10241280), Emu(5760720), poster_frame_image=sys.argv[2], mime_type="video/mp4")
 tf = box(s, 548640, 6400800, 10972800, 365760)
 pa = para(tf, "If the video does not play: ", 12, False, "5A6473", first=True)
